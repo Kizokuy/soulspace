@@ -8,12 +8,11 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="SoulSpace" />
-  <link rel="manifest" href="./manifest.webmanifest?v=320" />
-  <link rel="icon" href="./icon.svg?v=320" type="image/svg+xml" />
-  <link rel="icon" href="./favicon-32.png?v=320" sizes="32x32" type="image/png" />
-  <link rel="icon" href="./icon-192.png?v=320" sizes="192x192" type="image/png" />
-  <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=320" sizes="180x180" />
-  <link rel="apple-touch-icon-precomposed" href="./apple-touch-icon.png?v=320" />
+  <link rel="manifest" href="./manifest.webmanifest?v=330" />
+  <link rel="icon" href="./favicon-32.png?v=330" sizes="32x32" type="image/png" />
+  <link rel="icon" href="./icon-192.png?v=330" sizes="192x192" type="image/png" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=330" sizes="180x180" />
+  <link rel="apple-touch-icon-precomposed" href="./apple-touch-icon.png?v=330" />
   <title>SoulSpace — Психология, психотерапия и сексология</title>
   <style>
     :root {
@@ -1668,18 +1667,21 @@
     }
     .seg-tab, .btab, .hero-cta-primary, .hero-cta-ghost { border-radius: 999px; }
     .brand-logo { border-radius: 10px; box-shadow: 0 4px 12px rgba(16, 38, 28, 0.30); }
-    .ss-owl {
-      width: 38px;
-      height: 38px;
+    .ss-stag {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      object-fit: cover;
       display: inline-block;
       vertical-align: middle;
       flex-shrink: 0;
-      filter: drop-shadow(0 4px 8px rgba(16, 36, 26, 0.22));
+      border: 1px solid rgba(223, 176, 87, 0.36);
+      box-shadow: 0 4px 12px rgba(14, 34, 24, 0.24);
     }
     @media (max-width: 900px) {
       .card { border-radius: 20px; }
       body, body.dark { background-attachment: scroll; }
-      .ss-owl { width: 32px; height: 32px; }
+      .ss-stag { width: 38px; height: 38px; border-radius: 11px; }
     }
   </style>
 </head>
@@ -1687,7 +1689,7 @@
   <header class="app-header" id="appHeader">
     <div class="header-inner">
       <div class="brand-row" id="brandHomeBtn" title="На главную">
-        <img src="./icon-192.png?v=320" alt="SoulSpace" class="brand-logo" />
+        <img src="./icon-192.png?v=330" alt="SoulSpace" class="brand-logo" />
         <div>
           <div class="brand-title">SoulSpace</div>
           <div class="brand-sub">Психология · Психотерапия · Сексология</div>
@@ -3983,7 +3985,7 @@
         <section class="card hero-banner">
           <div class="hero-main">
             <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
-              <svg class="ss-owl" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 26 L22 12 L30 20 Z" fill="#3a6e54"/><path d="M44 26 L42 12 L34 20 Z" fill="#3a6e54"/><ellipse cx="32" cy="37" rx="16" ry="18" fill="#2b5a44"/><ellipse cx="32" cy="41" rx="10" ry="11" fill="#ebe4d2"/><circle cx="27" cy="29" r="6" fill="#ebe4d2"/><circle cx="37" cy="29" r="6" fill="#ebe4d2"/><circle cx="27" cy="29" r="2.5" fill="#162820"/><circle cx="37" cy="29" r="2.5" fill="#162820"/><circle cx="26.2" cy="28.1" r="0.9" fill="#fffaf0"/><circle cx="36.2" cy="28.1" r="0.9" fill="#fffaf0"/><path d="M29.8 32.5 L34.2 32.5 L32 36.2 Z" fill="#dfa94e"/><rect x="26" y="53" width="5" height="2.4" rx="1.2" fill="#dfa94e"/><rect x="33" y="53" width="5" height="2.4" rx="1.2" fill="#dfa94e"/></svg>
+              <img src="./icon-192.png?v=330" class="ss-stag" alt="SoulSpace" />
               <div class="hero-eyebrow" style="margin-bottom:0;">
                 <span class="hero-eyebrow-dot" style="background:${curCol};box-shadow:0 0 0 3px ${curCol}2c;"></span>
                 <span>${t("moduleLabel")} ${curIdx + 1} / ${MODULES.length} · ${curStats.readsDone}/${curStats.readsTotal}</span>
@@ -5307,7 +5309,7 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.2.0)",
+        aboutLogSum: "История изменений (v3.3.0)",
         aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)"
       },
       uk: {
@@ -5391,7 +5393,7 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.2.0)",
+        aboutLogSum: "Історія змін (v3.3.0)",
         aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)"
       },
       en: {
@@ -5475,7 +5477,7 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.2.0)",
+        aboutLogSum: "Changelog (v3.3.0)",
         aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)"
       },
       ko: {
@@ -5559,7 +5561,7 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.2.0)",
+        aboutLogSum: "변경 이력 (v3.3.0)",
         aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)"
       },
       fr: {
@@ -5643,7 +5645,7 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.2.0)",
+        aboutLogSum: "Historique des versions (v3.3.0)",
         aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)"
       }
     };
@@ -5866,7 +5868,7 @@
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.2.0 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.3.0 · 27.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -5892,6 +5894,7 @@
             <summary>${tx("aboutLogSum")}</summary>
             <div class="about-details-body">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.3.0</strong> — новый благородный мифический маскот <strong>лесной дух-олень</strong> с золотистыми рогами и полумесяцем (в стиле книжной гравюры) во всех иконках, ярлыке и главном блоке; текущая глубокая зелёно-золотая палитра и зернистость сохранены без изменений.</li>
                 <li><strong>v3.2.0</strong> — более глубокая и тёмная зелёно-золотая палитра (вдохновлена мягким зелёным оттенком с тёплым медово-жёлтым акцентом), заметная тактильная зернистость и новый спокойный маскот-совёнок в иконке и главном блоке.</li>
                 <li><strong>v3.1.0</strong> — приглушённая, тёмная и мягкая для глаз палитра тёплого шалфея (и в светлой, и в тёмной темах), новый лаконичный логотип-лотос вместо облачка, обновлённый репозиторий и ссылка GitHub Pages (<code>kizokuy.github.io/soulspace</code>).</li>
                 <li><strong>v3.0.0</strong> — полный ребрендинг в <strong>SoulSpace</strong>: тёплая уютная палитра (терракота, мёд, шалфей, лён / тёплый эспрессо без холодного синего), мягкая тактильная зернистость, пушистый маскот-облачко в иконке и главном блоке.</li>
