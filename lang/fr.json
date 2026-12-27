@@ -1274,5 +1274,234 @@
       ]
     },
     "script": "[SCRIPT POUR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 6, ~4.5 MIN.]\n\nThème : Dysfonctions sexuelles — diagnostic des causes et algorithme de sexothérapie.\n\n[Introduction — 0:00–0:40]\nDans ce sixième et dernier module, nous assemblons toutes les pièces : comment distinguer une cause biologique ou médicamenteuse d'une cause psychologique, et comment fonctionne l'un des protocoles les plus solidement validés en sexothérapie — le Sensate Focus.\n\n[Bloc 1. Organique, médicamenteux ou psychologique ? — 0:40–1:55]\nPremière règle de sécurité : la différenciation biopsychosociale. Un début progressif, un caractère généralisé (y compris lors de la masturbation), la disparition des érections matinales et la présence d'un diabète, d'une hypertension ou d'un tabagisme pointent vers une contribution organique ; la dysfonction érectile peut même constituer un signal d'alerte cardiovasculaire précoce. On vérifie toujours les médicaments — surtout les ISRS et les bêtabloquants. Si, au contraire, le trouble est situationnel et que les réactions matinales sont préservées, la composante psychogène passe au premier plan.\n\n[Bloc 2. Le piège du spectatoring et du SIS1 — 1:55–3:05]\nDans la boucle psychogène, le rôle central revient à un SIS1 élevé — l'anxiété d'évaluation. La personne se mue en critique observant son propre corps de l'extérieur. Cela déclenche la réaction sympathique de défense — et le corps bloque littéralement l'excitation, renforçant la peur de la fois suivante.\n\n[Bloc 3. Sensate Focus — 3:05–4:30]\nLa méthode classique pour rompre cette boucle est le Sensate Focus de Masters et Johnson, revisité en pleine conscience par Weiner et Avery-Clark. À la première étape, on suspend temporairement la pénétration et le toucher génital : les partenaires s'offrent tour à tour des caresses sans exigence, concentrés uniquement sur leurs propres sensations tactiles — température, texture, pression. Quand la pression de « produire un résultat » s'efface, le frein se relâche, et la deuxième étape réintroduit progressivement caresses génitales et intimité. C'est l'illustration concrète de la synergie entre physiologie, sciences cognitives et pleine conscience."
+  },
+  {
+    "id": "m7",
+    "num": "Module 7",
+    "shortTitle": "Psychodynamique et psychologie des profondeurs",
+    "title": "Psychodynamique pratique : défenses, scénarios et approche fondée sur les preuves",
+    "duration": "12–16 heures",
+    "languages": "RU · UK · EN · KO · FR",
+    "goal": "Apprendre à repérer les scénarios relationnels répétitifs, distinguer les réactions défensives des réponses matures, comprendre le transfert et l'Ombre sans mysticisme — et voir les limites honnêtes entre auto-analyse, TCC et thérapie psychodynamique.",
+    "sources": [
+      {
+        "title": "Jonathan Shedler — The Efficacy of Psychodynamic Psychotherapy (American Psychologist, 2010)",
+        "format": "PubMed / PDF",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20141265/",
+        "note": "Revue méta-analytique majeure sur l'efficacité empirique de la psychothérapie psychodynamique moderne."
+      },
+      {
+        "title": "NCBI Bookshelf / StatPearls — Defense Mechanisms (NBK559106)",
+        "format": "Manuel ouvert",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK559106/",
+        "note": "Classification des défenses primitives, névrotiques et matures selon Vaillant et McWilliams."
+      },
+      {
+        "title": "NCBI Bookshelf / StatPearls — Transference and Countertransference (NBK570565)",
+        "format": "Manuel ouvert",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK570565/",
+        "note": "Analyse clinique du transfert, du contre-transfert et de la réactivation des attentes passées."
+      },
+      {
+        "title": "Nancy McWilliams — Psychoanalytic Diagnosis (2nd ed.) & George Vaillant — Ego Mechanisms of Defense",
+        "format": "Monographie de référence",
+        "url": "https://www.guilford.com/books/Psychoanalytic-Diagnosis/Nancy-McWilliams/9781462543694",
+        "note": "Carte fondamentale des mécanismes de défense et des niveaux d'organisation de la personnalité."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m7_c1",
+        "text": "Repérer ses propres mécanismes de défense automatiques (primitifs, névrotiques, matures)",
+        "detail": "Distinguer un réflexe défensif (dévalorisation, intellectualisation) d'un choix conscient."
+      },
+      {
+        "id": "m7_c2",
+        "text": "Reconnaître le transfert et les scénarios relationnels répétitifs",
+        "detail": "Se demander : « Suis-je en colère contre cette personne ou contre une vieille blessure qu'elle a effleurée ? »"
+      },
+      {
+        "id": "m7_c3",
+        "text": "Comprendre le sens pratique du « suffisamment bon », de la contenance et de l'Ombre",
+        "detail": "Traduire Winnicott, Bion et Jung en compétences concrètes d'accueil de l'imperfection et des émotions."
+      },
+      {
+        "id": "m7_c4",
+        "text": "Connaître les 7 axes de la thérapie psychodynamique moderne selon Shedler",
+        "detail": "Voir que la psychodynamique du XXIe siècle dépasse largement le divan et le « tout est la faute des parents »."
+      },
+      {
+        "id": "m7_c5",
+        "text": "Distinguer auto-analyse saine et rumination sans fin",
+        "detail": "Identifier le moment où fouiller le passé n'aide plus et où une action présente s'impose."
+      },
+      {
+        "id": "m7_c6",
+        "text": "Savoir quand privilégier TCC/TCD vs thérapie psychodynamique",
+        "detail": "Adapter l'outil au besoin : symptômes aigus vs schémas relationnels chroniques."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. Du Freud classique à la psychodynamique fondée sur les preuves",
+        "body": "La culture populaire réduit souvent la psychanalyse à une caricature : le divan, les lapsus et l'enfance coupable de tout. La thérapie psychodynamique moderne (Shedler, 2010 ; MBT de Fonagy & Bateman ; TFP de Kernberg) a dépassé ces dogmes : son but est d'aider la personne à <strong>voir ses scénarios inconscients, émotions, défenses et attentes relationnelles</strong> afin d'élargir sa liberté de choix ici et maintenant.",
+        "bullets": [
+          "<strong>7 repères sans dogme (Shedler) :</strong> affects et évitement émotionnel, thèmes récurrents, passé (comme prisme du présent), relations interpersonnelles, lien thérapeutique et vie fantasmatique.",
+          "<strong>Ce que montrent les études :</strong> des tailles d'effet comparables aux TCC, avec une particularité — <em>des bénéfices qui continuent souvent à progresser après la fin de la thérapie</em>.",
+          "<strong>Limite honnête :</strong> les stades psychosexuels littéraux de Freud, le schéma œdipien et la symbolique universelle des rêves ne sont pas des faits scientifiques prouvés."
+        ]
+      },
+      {
+        "heading": "2. La carte des mécanismes de défense (Vaillant & McWilliams)",
+        "body": "Une défense psychologique n'est ni une faiblesse ni une ruse, mais un bouclier automatique contre une angoisse, une honte ou une impuissance écrasantes. On les classe en trois étages : plus le stress et l'épuisement augmentent, plus le réflexe automatique descend.",
+        "bullets": [
+          "<strong>Défenses primitives (précoces) :</strong> <em>clivage</em> (« parfait ou monstrueux »), <em>projection</em> (attribuer à l'autre ses propres sentiments), <em>déni</em>, <em>identification projective</em>.",
+          "<strong>Défenses névrotiques (intermédiaires) :</strong> <em>refoulement</em>, <em>intellectualisation</em> (analyse froide à la place de la peine), <em>rationalisation</em>, <em>déplacement</em> (s'emporter contre un proche au lieu d'un chef), <em>formation réactionnelle</em>.",
+          "<strong>Défenses matures :</strong> <em>humour</em> (chaleureux), <em>sublimation</em> (canaliser la colère ou la douleur dans la création, le sport, l'aide), <em>suppression consciente</em> (reporter un souci à ce soir), <em>altruisme</em>, <em>anticipation</em>."
+        ]
+      },
+      {
+        "heading": "3. Transfert, relations d'objet et Ombre pratique",
+        "body": "Le cerveau économise son énergie en projetant d'anciennes « cartes relationnelles » sur les nouvelles personnes. Si la critique signifiait autrefois risque de rejet, une remarque neutre déclenche une alarme disproportionnée : c'est le <strong>transfert au quotidien</strong>. Winnicott, Bion, Klein et Jung offrent un vocabulaire concret pour ces conflits intérieurs.",
+        "bullets": [
+          "<strong>Relations d'objet :</strong> nous interagissons non seulement avec des personnes réelles, mais aussi avec leurs images intériorisées (« la voix sévère », « le parent fragile à ne pas blesser »).",
+          "<strong>Contenance (Bion) et « suffisamment bon » (Winnicott) :</strong> accueillir une émotion forte sans panique ni contre-attaque, pour la rendre progressivement digeste.",
+          "<strong>L'Ombre pratique (Jung) :</strong> non pas du mysticisme, mais des traits « gênants » refoulés — colère, ambition, vulnérabilité, envie. Interdite, l'Ombre déborde en crises ou auto-sabotage ; reconnue, elle devient énergie et limites saines."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Quelle est la principale différence entre projection et transfert ?",
+        "options": [
+          "La projection attribue immédiatement ses propres émotions à l'autre ; le transfert rejoue d'anciennes attentes et rôles issus de relations passées sur une nouvelle personne",
+          "Ce sont deux synonymes strictement identiques",
+          "Le transfert ne concerne que les analystes, la projection que les enfants",
+          "La projection est toujours mature et le transfert un trouble mental"
+        ],
+        "correct": 0,
+        "explanation": "La projection est ponctuelle (« tu me détestes » alors que c'est moi qui suis en colère), tandis que le transfert réactive un scénario relationnel entier."
+      },
+      {
+        "q": "Quelle défense est la plus mature dans la hiérarchie de George Vaillant ?",
+        "options": [
+          "Le déni",
+          "Le clivage",
+          "La sublimation",
+          "L'agressivité passive"
+        ],
+        "correct": 2,
+        "explanation": "La sublimation, l'humour, l'anticipation, l'altruisme et la suppression consciente permettent de traverser des émotions difficiles sans déformer la réalité."
+      },
+      {
+        "q": "Après une rupture douloureuse, quelqu'un dit froidement : « D'un point de vue évolutionniste, la séparation est statistiquement normale », sans réussir à dormir. Quelle défense est active ?",
+        "options": [
+          "La sublimation",
+          "L'intellectualisation",
+          "Le clivage",
+          "L'humour"
+        ],
+        "correct": 1,
+        "explanation": "L'intellectualisation se réfugie dans l'analyse abstraite pour éviter la douleur brute et la vulnérabilité."
+      },
+      {
+        "q": "Quand vaut-il mieux commencer par les TCC/TCD plutôt que par une exploration psychodynamique ?",
+        "options": [
+          "Jamais — la psychanalyse est toujours plus rapide",
+          "En cas de panique aiguë, d'insomnie, de vérifications compulsives ou de crise nécessitant des outils de stabilisation immédiats",
+          "Seulement avant 18 ans",
+          "TCC et psychodynamique sont incompatibles"
+        ],
+        "correct": 1,
+        "explanation": "Les symptômes aigus relèvent d'abord des protocoles structurés (TCC, TCC-I, TCD, PFA) ; la psychodynamique excelle pour les schémas relationnels chroniques."
+      }
+    ],
+    "reflection": {
+      "title": "Inventaire d'un scénario et d'une défense",
+      "prompt": "Repensez à une situation récente où votre réaction a dépassé la taille de l'événement. (1) Quelle scène passée le ton de l'autre a-t-il évoquée (transfert possible) ? (2) Quelle défense s'est activée en premier — dévalorisation, froideur, intellectualisation, sauvetage, rancune ? (3) Quelle alternative un peu plus mature pourriez-vous tester la prochaine fois ?"
+    },
+    "clinicalCase": {
+      "scenario": "Anna (32 ans) constate que toutes ses relations suivent le même cycle : au début, son partenaire semble « parfait », puis après 3–4 mois, sa fatigue ou son besoin d'être seul sont vécus comme une trahison. Elle devient aussitôt glaciale, le dévalorise (« égoïste et vide ») et part la première pour « ne pas être abandonnée ».",
+      "question": "Quels mécanismes psychodynamiques apparaissent ici et comment sortir en douceur de ce cycle ?",
+      "answer": "Trois mécanismes se combinent : (1) le <strong>clivage</strong> (bascule « idéal → affreux »), (2) le <strong>transfert / attente d'abandon</strong> (une pause est lue comme un rejet), et (3) la <strong>dévalorisation et le départ préventif</strong> comme armure. Piste concrète : repérer le « déclic » corporel, restaurer les nuances de gris (« il est fatigué ce soir, il ne m'abandonne pas »), nommer la peur au lieu de geler le contact, et envisager MBT, TFP ou thérapie psychodynamique si le cycle se répète depuis des années."
+    },
+    "readings": [
+      {
+        "title": "Transfert et contre-transfert au quotidien (et pourquoi les distinguer)",
+        "source": "StatPearls NBK570565 · Psychodynamique clinique",
+        "readTime": "6 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK570565/",
+        "content": "<p>Le <strong>transfert</strong> n'est pas un phénomène réservé au divan, mais une propriété ordinaire de la mémoire. Le cerveau prédit le monde à partir du passé : si la proximité rimait autrefois avec critique, contrôle ou froideur soudaine, le système nerveux retient la règle <em>« baisser la garde est dangereux »</em>.</p><p>Quand un nouveau partenaire, supérieur ou ami répète un minuscule indice (soupir, silence, ton sec), une double image apparaît : la personne réelle recouverte d'un « vieux film ». C'est pourquoi la colère ou l'angoisse semblent démesurées — vous réagissez à 10 % d'aujourd'hui et 90 % d'histoire accumulée.</p><p>Le <strong>contre-transfert</strong> désigne la réponse émotionnelle du clinicien face au patient. Au quotidien, un écho similaire survient lorsqu'un bref échange déclenche une irritation inexplicable, une envie urgente de sauver l'autre ou de fuir. Le repérer <em>avant</em> d'agir évite bien des conflits impulsifs.</p><p><strong>Filtre pratique en 3 questions :</strong></p><ul><li>« Quel est le fait objectif, sans mon interprétation ? »</li><li>« Quelle part appartient à aujourd'hui vs au passé ? »</li><li>« Sans la peur de l'ancien scénario, comment répondrais-je ? »</li></ul>"
+      },
+      {
+        "title": "Carte des défenses : du clivage à la résilience mature",
+        "source": "StatPearls NBK559106 · Vaillant & McWilliams",
+        "readTime": "7 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK559106/",
+        "content": "<p>L'erreur la plus fréquente est de vouloir arracher ses défenses ou d'en avoir honte. Elles vous ont autrefois <strong>aidé(e) à survivre et tenir debout</strong>. L'objectif n'est pas de jeter le bouclier, mais de le rendre plus souple face à la réalité d'aujourd'hui.</p><p><strong>1. Défenses primitives :</strong> <em>clivage</em> (« tout bon / tout mauvais »), <em>projection</em>, <em>déni</em> d'un danger ou d'une perte. Elles simplifient vite, mais déforment le réel et fragilisent les liens.</p><p><strong>2. Défenses névrotiques :</strong> <em>intellectualisation</em> (disserter au lieu de pleurer), <em>rationalisation</em> (« je n'en voulais même pas »), <em>déplacement</em> (passer sa colère sur un proche), <em>refoulement</em>, retournement contre soi.</p><p><strong>3. Défenses matures</strong> (George Vaillant) : <em>sublimation</em>, <em>humour</em> (bienveillant), <em>altruisme</em>, <em>anticipation</em> et <em>suppression consciente</em> (« j'y reviendrai demain à 18 h, maintenant je dors »).</p><p><strong>Repère utile :</strong> ne visez pas le zen immédiat. Si vous surprenez votre envie de dévaloriser l'autre et prenez 20 minutes de pause au lieu d'exploser, vous avez déjà monté d'un étage.</p>"
+      },
+      {
+        "title": "Relations d'objet, contenance et Ombre pratique (Winnicott, Bion, Jung)",
+        "source": "Nancy McWilliams · Relations d'objet et psychologie analytique",
+        "readTime": "6 min",
+        "url": "https://www.guilford.com/books/Psychoanalytic-Diagnosis/Nancy-McWilliams/9781462543694",
+        "content": "<p><strong>Le « suffisamment bon » (Donald Winnicott)</strong> est l'une des idées les plus libératrices du XXe siècle. L'accord parfait sans frustration n'est ni possible ni souhaitable : la résilience naît de ruptures surmontables suivies de <em>reconnaissance et réparation</em>.</p><p><strong>La contenance (Wilfred Bion)</strong> ne consiste pas à subir des insultes en silence, mais à tolérer une émotion intense (la sienne ou celle d'un proche) sans panique ni contre-attaque. Peu à peu, le « contenant » intérieur s'élargit.</p><p><strong>L'Ombre pratique (Carl Jung)</strong> n'a rien d'ésotérique : les parts interdites (« la colère est mal », « la faiblesse est interdite ») ne disparaissent pas, elles se réfugient dans l'Ombre. Au quotidien, cela se voit dans l'agacement soudain envers les personnes libres ou sûres d'elles.</p><p><strong>Exercice d'une semaine :</strong> quand quelqu'un vous irrite fortement sans vous nuire, demandez-vous : <em>« Quelle qualité ou permission cette personne s'autorise-t-elle que je me suis strictement interdite ? »</em></p>"
+      },
+      {
+        "title": "Preuves de la psychodynamique (Shedler, MBT, TFP) et limites honnêtes",
+        "source": "Shedler (2010), PubMed 20141265",
+        "readTime": "6 min",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20141265/",
+        "content": "<p>La guerre « TCC contre psychanalyse » est dépassée. La revue de Jonathan Shedler (<em>American Psychologist</em>, 2010) montre l'<strong>efficacité démontrée</strong> de la thérapie psychodynamique moderne pour la dépression, l'anxiété, les symptômes somatiques et les difficultés de personnalité — avec des gains qui se renforcent souvent après la fin du suivi.</p><p>Deux protocoles structurés se distinguent : la <strong>MBT</strong> (<em>Mentalization-Based Treatment</em>, Bateman & Fonagy) et la <strong>TFP</strong> (<em>Transference-Focused Psychotherapy</em>, Kernberg).</p><p><strong>Là où l'auto-analyse aide — et là où elle piège :</strong></p><ul><li><strong>Aide :</strong> repérer ses schémas, réduire la honte, affiner ses limites et ses choix relationnels.</li><li><strong>Piège :</strong> tourner en rond sur « pourquoi à 6 ans ? » sans action au présent, ou s'étiqueter (« je suis narcissique »).</li><li><strong>Règle d'or :</strong> calmez d'abord la panique, l'insomnie ou la crise avec les outils <strong>d'Auto-aide (TCC/TCD/respiration)</strong> ; une fois le feu apaisé, utilisez le <strong>regard psychodynamique</strong> pour comprendre ce qui rallume l'incendie.</li></ul>"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Mécanisme de défense",
+          "simple": "Un airbag mental automatique qui amortit l'angoisse ou la honte — parfois en déformant un peu la réalité."
+        },
+        {
+          "term": "Transfert",
+          "simple": "Quand une nouvelle personne appuie par hasard sur un vieux bouton et déclenche une réaction à la taille du passé."
+        },
+        {
+          "term": "Contre-transfert",
+          "simple": "L'émotion suscitée en vous (ou chez le thérapeute) par l'attitude de l'autre — souvent un indice précieux."
+        },
+        {
+          "term": "Clivage",
+          "simple": "Vision noir/blanc des gens : « sauveur idéal ou traître », sans nuances de gris."
+        },
+        {
+          "term": "Contenance",
+          "simple": "Capacité à accueillir une émotion forte sans paniquer, fuir ni contre-attaquer."
+        },
+        {
+          "term": "Ombre (sens pratique)",
+          "simple": "Vos envies, colères, vulnérabilités ou ambitions cachées parce que vous avez décidé qu'elles étaient « interdites »."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Une dispute de vaisselle à 90 % de transfert",
+          "text": "Votre partenaire soupire : « Tu as encore laissé la tasse ». Une rage éclate comme à 10 ans face aux reproches. Repérer ce saut permet de répondre à propos de la tasse, pas de l'ancienne blessure."
+        },
+        {
+          "title": "Intellectualisation après une rupture",
+          "text": "Lire des articles sur l'attachement pendant des heures en analysant son ex, sans pleurer 5 minutes. La tête sert d'armure contre la peine."
+        },
+        {
+          "title": "L'Ombre face à un collègue",
+          "text": "Être très irrité(e) par un collègue qui refuse les heures sup et part à 18 h pile : souvent un rappel de ce que vous vous interdisez."
+        }
+      ],
+      "footnotes": [
+        "La symbolique fixe des rêves (« un escalier signifie toujours X ») n'est pas validée scientifiquement ; on travaille à partir des associations propres à la personne.",
+        "Qualifier chaque désaccord de « projection » ou de « gaslighting » est un abus de jargon. La psychodynamique sert d'abord à s'observer soi-même.",
+        "L'auto-analyse ne remplace pas une thérapie face aux traumas ou aux schémas douloureux installés : nos angles morts deviennent souvent visibles dans une relation réelle et sûre."
+      ]
+    },
+    "script": "Algorithme d'auto-analyse bienveillante (5 minutes, sans culpabilité) :\n\n1. FAIT SANS JUGEMENT : Que s'est-il passé littéralement (ce qu'une caméra aurait filmé) ?\n2. INTENSITÉ : De 0 à 10, quelle a été ma réaction ? Est-elle proportionnelle ?\n3. VIEILLE TRACE (TRANSFERT) : À quelle scène ou peur ancienne cela ressemble-t-il ? (« On m'ignore / m'abandonne / me juge encore »)\n4. DÉFENSE ACTIVE : Clivage / rancune / froideur / dévalorisation / sur-analyse / déplacement / auto-blâme ?\n5. BESOIN SOUS-JACENT : Qu'est-ce que je protège (respect, sécurité, droit à l'erreur, proximité) ?\n6. UN ÉTAGE PLUS HAUT : Quel petit geste ou phrase serait un peu plus mature et honnête aujourd'hui ?\n\nRappel : le but n'est PAS d'accuser le passé ni de se coller une étiquette, mais de repérer le scénario automatique pour retrouver du choix au présent."
   }
 ]
