@@ -293,12 +293,69 @@
     }
     .drawer-ch-btn:hover { background: var(--accent-soft); color: var(--accent); }
     .drawer-ch-btn.read { color: var(--ok); }
+    .drawer-settings-group {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface-alt);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
     .drawer-settings-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 7px;
-      margin-top: 4px;
+      gap: 8px;
     }
+    .drawer-btn-full { width: 100%; justify-content: center; padding: 10px 12px; }
+    .drawer-btn-danger {
+      width: 100%;
+      justify-content: center;
+      padding: 10px 12px;
+      color: var(--err);
+      border-color: rgba(225, 29, 72, 0.28);
+      background: var(--err-soft);
+    }
+    .drawer-btn-danger:hover { border-color: var(--err); background: var(--err-soft); }
+    .drawer-tabs-bar {
+      padding: 10px 14px 8px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-solid);
+    }
+    .drawer-panel { display: none; flex-direction: column; gap: 10px; }
+    .drawer-panel.active { display: flex; }
+    .drawer-scroll {
+      padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+    }
+    .drawer-ch-summary {
+      list-style: none;
+      cursor: pointer;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      font-weight: 620;
+      padding: 4px 2px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .drawer-ch-summary::-webkit-details-marker { display: none; }
+    .drawer-playbook-card {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid rgba(16, 185, 129, 0.30);
+      background: var(--ok-soft);
+      color: var(--ok);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .drawer-playbook-card span.sub { font-size: 0.73rem; font-weight: 500; opacity: 0.85; display: block; color: var(--text-muted); }
     .chapter-jump-bar {
       display: flex;
       flex-wrap: wrap;
@@ -1192,28 +1249,53 @@
   <div class="drawer-backdrop" id="drawerBackdrop"></div>
   <aside class="chapter-drawer" id="chapterDrawer" aria-label="Быстрая навигация по модулям и главам">
     <div class="drawer-head">
-      <strong>Навигация по главам</strong>
+      <strong id="drawerMainTitle">Меню</strong>
       <button class="btn btn-sm" id="closeDrawerBtn" type="button" aria-label="Закрыть меню">✕</button>
     </div>
+    <div class="drawer-tabs-bar">
+      <div class="segmented-tabs" style="grid-template-columns:1fr 1fr;">
+        <button type="button" class="seg-tab active" data-drawer-tab="chapters"><span id="drawerTabChLbl">Главы</span></button>
+        <button type="button" class="seg-tab" data-drawer-tab="settings"><span id="drawerTabSetLbl">Настройки</span></button>
+      </div>
+    </div>
     <div class="drawer-scroll">
-      <div class="drawer-section-label">Модули и быстрый переход к главам</div>
-      <div id="drawerModulesList" style="display:flex;flex-direction:column;gap:8px;"></div>
-      <div class="drawer-section-label">Настройки</div>
-      <div class="drawer-settings-grid">
-        <select class="lang-select" id="langSelectMob" aria-label="Language" style="grid-column:1/-1;width:100%;padding:8px 10px;">
-          <option value="ru">Русский (RU)</option>
-          <option value="uk">Українська (UK)</option>
-          <option value="en">English (EN)</option>
-          <option value="ko">한국어 (KO)</option>
-          <option value="fr">Français (FR)</option>
-        </select>
-        <button class="btn btn-sm" id="humorToggleMob" type="button">Шутки: вкл</button>
-        <button class="btn btn-sm" id="themeToggleMob" type="button">Тема</button>
-        <button class="btn btn-primary btn-sm" id="installGuideBtnMob" type="button">На телефон</button>
-        <button class="btn btn-sm" type="button" data-dgo="playbook" style="grid-column:1/-1;"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Самопомощь (инструкции)</button>
-        <button class="btn btn-sm" type="button" data-dgo="about"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>О курсе</button>
-        <button class="btn btn-sm" id="exportProgressBtnMob" type="button">Экспорт</button>
-        <button class="btn btn-sm" id="resetProgressBtnMob" type="button">Сброс</button>
+      <div class="drawer-panel active" id="drawerPanelChapters">
+        <button class="drawer-playbook-card" type="button" data-dgo="playbook">
+          <span style="display:flex;align-items:center;gap:9px;text-align:left;">
+            <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span><strong id="drawerPlaybookTitle">Самопомощь</strong><span class="sub">11 протоколов · дыхание 4–6 · ABCDE</span></span>
+          </span>
+          <span>→</span>
+        </button>
+        <div class="drawer-section-label">Модули и главы</div>
+        <div id="drawerModulesList" style="display:flex;flex-direction:column;gap:8px;"></div>
+      </div>
+
+      <div class="drawer-panel" id="drawerPanelSettings">
+        <div class="drawer-section-label">Отображение и язык</div>
+        <div class="drawer-settings-group">
+          <select class="lang-select" id="langSelectMob" aria-label="Language" style="width:100%;padding:9px 11px;">
+            <option value="ru">Русский (RU)</option>
+            <option value="uk">Українська (UK)</option>
+            <option value="en">English (EN)</option>
+            <option value="ko">한국어 (KO)</option>
+            <option value="fr">Français (FR)</option>
+          </select>
+          <div class="drawer-settings-grid">
+            <button class="btn btn-sm" id="humorToggleMob" type="button" style="padding:9px 8px;">Шутки: вкл</button>
+            <button class="btn btn-sm" id="themeToggleMob" type="button" style="padding:9px 8px;">Тема</button>
+          </div>
+        </div>
+
+        <div class="drawer-section-label">Приложение и данные</div>
+        <div class="drawer-settings-group">
+          <button class="btn btn-primary btn-sm drawer-btn-full" id="installGuideBtnMob" type="button">На телефон / ПК</button>
+          <div class="drawer-settings-grid">
+            <button class="btn btn-sm" type="button" data-dgo="about" style="padding:9px 8px;"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>О курсе</button>
+            <button class="btn btn-sm" id="exportProgressBtnMob" type="button" style="padding:9px 8px;">Экспорт</button>
+          </div>
+          <button class="btn btn-sm drawer-btn-danger" id="resetProgressBtnMob" type="button">Сбросить прогресс</button>
+        </div>
       </div>
     </div>
   </aside>
@@ -3067,7 +3149,7 @@
               <button type="button" class="drawer-pill" data-dmod="${m.id}" data-dtab="practice">${t("tabPractice")}</button>
             </div>
             <details ${isCurrent ? "open" : ""}>
-              <summary style="cursor:pointer;font-size:0.75rem;color:var(--text-muted);font-weight:600;padding:2px 0;">Главы хрестоматии (${(m.readings || []).length}) ▾</summary>
+              <summary class="drawer-ch-summary"><span>Главы хрестоматии (${(m.readings || []).length})</span><span>▾</span></summary>
               <div class="drawer-ch-list">
                 ${(m.readings || []).map((r, ri) => {
                   const isRead = !!(state.reads && state.reads[`${m.id}_r${ri}`]);
@@ -4050,7 +4132,7 @@
             </div>
             <div class="theory-block">
               <h4>Отказ от ответственности</h4>
-              <p>Курс подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации профильного врача/психотерапевта. Версия приложения: <strong>PWA v10</strong> · Последнее обновление: <strong>27.12.2026</strong>.</p>
+              <p>Курс подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации профильного врача/психотерапевта. Версия приложения: <strong>v2.0</strong> · Последнее обновление: <strong>27.12.2026</strong>.</p>
             </div>
           </div>
         </section>
@@ -4074,6 +4156,12 @@
     menuToggleBtn.addEventListener("click", openDrawer);
     document.getElementById("closeDrawerBtn").addEventListener("click", closeDrawer);
     document.getElementById("drawerBackdrop").addEventListener("click", closeDrawer);
+    document.querySelectorAll("[data-drawer-tab]").forEach(btn => btn.addEventListener("click", () => {
+      const target = btn.dataset.drawerTab;
+      document.querySelectorAll("[data-drawer-tab]").forEach(b => b.classList.toggle("active", b.dataset.drawerTab === target));
+      document.getElementById("drawerPanelChapters").classList.toggle("active", target === "chapters");
+      document.getElementById("drawerPanelSettings").classList.toggle("active", target === "settings");
+    }));
     document.querySelectorAll("[data-dgo]").forEach(b => b.addEventListener("click", () => { closeDrawer(); go(b.dataset.dgo); }));
     window.addEventListener("scroll", () => {
       appHeader.classList.toggle("scrolled", window.scrollY > 36);
@@ -4088,10 +4176,12 @@
       const bs = document.querySelector(".brand-sub"); if (bs) bs.textContent = t("brandSub");
       const tn = document.querySelector(".tiny-top-note"); if (tn) tn.textContent = t("topNote");
       const ft = document.querySelector("footer.site-disclaimer"); if (ft) ft.innerHTML = t("disclaimer");
-      const dh = document.querySelector(".drawer-head strong"); if (dh) dh.textContent = t("drawerTitle");
+      const dh = document.getElementById("drawerMainTitle"); if (dh) dh.textContent = { ru: "Меню", uk: "Меню", en: "Menu", ko: "메뉴", fr: "Menu" }[state.lang] || "Меню";
+      const dtc = document.getElementById("drawerTabChLbl"); if (dtc) dtc.textContent = { ru: "Главы", uk: "Глави", en: "Chapters", ko: "챕터", fr: "Chapitres" }[state.lang] || "Главы";
+      const dts = document.getElementById("drawerTabSetLbl"); if (dts) dts.textContent = t("drawerSettings");
+      const dpt = document.getElementById("drawerPlaybookTitle"); if (dpt) dpt.textContent = playbookLabel();
       const labels = document.querySelectorAll(".drawer-section-label");
       if (labels[0]) labels[0].textContent = t("drawerMods");
-      if (labels[1]) labels[1].textContent = t("drawerSettings");
       const mapViewLbl = { home: t("home"), module: t("course"), glossary: t("glossary"), library: t("library"), about: t("about"), playbook: playbookLabel() };
       document.querySelectorAll("#bottomTabs .btab span").forEach(sp => {
         const v = sp.closest(".btab").dataset.view;
