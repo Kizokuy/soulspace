@@ -1070,6 +1070,81 @@
       color: var(--text);
       font-size: 0.82rem;
     }
+  
+    /* === Self-Help Playbook === */
+    .pacer-box {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 16px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(16,185,129,0.12), rgba(37,99,235,0.10));
+      border: 1px solid var(--border);
+    }
+    .pacer-circle-wrap {
+      width: 112px;
+      height: 112px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .pacer-circle {
+      width: 68px;
+      height: 68px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 35% 35%, #60a5fa, #10b981);
+      box-shadow: 0 0 0 10px rgba(16, 185, 129, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 760;
+      font-size: 0.92rem;
+      transition: transform 4s ease-in-out;
+    }
+    .pacer-circle.inhale { transform: scale(1.42); transition-duration: 4s; }
+    .pacer-circle.exhale { transform: scale(0.92); transition-duration: 6s; }
+    .playbook-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 12px;
+    }
+    .abcde-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .abcde-grid label {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.82rem;
+      font-weight: 650;
+      color: var(--text-muted);
+    }
+    .abcde-grid input, .abcde-grid textarea {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-solid);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.89rem;
+    }
+    .abcde-entry {
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 11px 13px;
+      background: var(--surface-alt);
+      font-size: 0.85rem;
+      margin-top: 8px;
+    }
+    @media (max-width: 720px) {
+      .abcde-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -1135,6 +1210,7 @@
         <button class="btn btn-sm" id="humorToggleMob" type="button">Шутки: вкл</button>
         <button class="btn btn-sm" id="themeToggleMob" type="button">Тема</button>
         <button class="btn btn-primary btn-sm" id="installGuideBtnMob" type="button">На телефон</button>
+        <button class="btn btn-sm" type="button" data-dgo="playbook" style="grid-column:1/-1;"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Самопомощь (инструкции)</button>
         <button class="btn btn-sm" type="button" data-dgo="about"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>О курсе</button>
         <button class="btn btn-sm" id="exportProgressBtnMob" type="button">Экспорт</button>
         <button class="btn btn-sm" id="resetProgressBtnMob" type="button">Сброс</button>
@@ -1179,7 +1255,7 @@
       </div>
       <div class="install-step-box">
         <strong>iPhone / iPad (Safari)</strong>
-        Откройте <code>https://psy-sexology-course.netlify.app</code> напрямую в <em>Safari</em> (не внутри Telegram) → «Поделиться» → <strong>«На экран “Домой”»</strong>.
+        Откройте <code>https://kizokuy.github.io/psykurs/</code> напрямую в <em>Safari</em> (не внутри Telegram) → «Поделиться» → <strong>«На экран “Домой”»</strong>.
       </div>
       <div class="install-step-box">
         <strong>Android (Chrome)</strong>
@@ -1206,7 +1282,7 @@
       m6: "#7c3aed"
     };
 
-    const MODULES = [
+    let MODULES = [
       {
         id: "m1",
         num: "Модуль 1",
@@ -2587,7 +2663,7 @@
         glossaryPlaceholder: "Наприклад: TIPP, розщеплення, безсоння, SIS1…",
         topNote: "Ознайомчий матеріал (підготовлено за участі ШІ) · Не замінює консультацію лікаря або психотерапевта",
         disclaimer: "<strong>Відмова від відповідальності:</strong> матеріали підготовлено за участі ШІ на основі відкритих академічних джерел і призначено виключно для самоосвіти. Курс <strong>не є</strong> офіційною навчальною програмою, діагностикою чи психотерапією.",
-        contentLangNote: "Інтерфейс і назви модулів перекладено українською. Повні тексти конспектів, хрестоматії та тестів наразі залишаються російською мовою.",
+        contentLangNote: "",
         modShort: {
           m1: "Вступ і загальна психологія",
           m2: "Нейронаука, розвиток і соцпсихологія",
@@ -2653,7 +2729,7 @@
         glossaryPlaceholder: "Search terms: TIPP, splitting, insomnia, SIS1…",
         topNote: "Educational overview (AI-assisted) · Not a substitute for a licensed clinician or physician",
         disclaimer: "<strong>Disclaimer:</strong> content is prepared with AI assistance from open academic sources strictly for general self-education. This course is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or replacement for professional care.",
-        contentLangNote: "UI and module titles are in English. Full lesson texts, readings, and quizzes are currently stored in Russian.",
+        contentLangNote: "",
         modShort: {
           m1: "Intro & General Psychology",
           m2: "Neuroscience, Lifespan & Social",
@@ -2719,7 +2795,7 @@
         glossaryPlaceholder: "예: TIPP, 불면증, SIS1…",
         topNote: "AI 보조 학습용 참고 자료 · 전문의 또는 심리치료사의 진료를 대체하지 않습니다",
         disclaimer: "<strong>면책 조항:</strong> 본 자료는 공개 학술 자료를 바탕으로 AI의 도움을 받아 제작된 일반 자기학습용 참고 콘텐츠입니다. 공식 교육과정이나 의학적 진단·치료를 <strong>대체하지 않습니다</strong>.",
-        contentLangNote: "인터페이스와 모듈 제목은 한국어로 표시됩니다. 본문 이론·읽기 자료·퀴즈는 현재 러시아어 원문으로 제공됩니다.",
+        contentLangNote: "",
         modShort: {
           m1: "기초 및 일반심리학",
           m2: "신경과학·발달·사회심리학",
@@ -2785,7 +2861,7 @@
         glossaryPlaceholder: "Ex. : TIPP, clivage, insomnie, SIS1…",
         topNote: "Support éducatif (assisté par IA) · Ne remplace pas un médecin ni un psychothérapeute",
         disclaimer: "<strong>Avertissement :</strong> contenu élaboré avec l'aide de l'IA à partir de sources académiques ouvertes à des fins d'auto-formation générale. Ce cours <strong>n'est pas</strong> un programme officiel, un diagnostic médical ni une psychothérapie.",
-        contentLangNote: "L'interface et les titres des modules sont en français. Les textes détaillés, lectures et quiz restent actuellement en russe.",
+        contentLangNote: "",
         modShort: {
           m1: "Introduction et psychologie générale",
           m2: "Neurosciences, développement et social",
@@ -2818,6 +2894,7 @@
         practice: {},
         quiz: {},
         notes: {},
+        abcde: [],
         dark: false,
         humor: true,
         streak: { count: 1, lastDay: todayKey() }
@@ -2910,6 +2987,7 @@
         <button type="button" class="nav-item ${state.view === "home" ? "active" : ""}" data-go="home"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg><span>${t("home")}</span></button>
         <button type="button" class="nav-item ${state.view === "glossary" ? "active" : ""}" data-go="glossary"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>${t("glossaryFull")}</span></button>
         <button type="button" class="nav-item ${state.view === "library" ? "active" : ""}" data-go="library"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>${t("libraryFull")}</span></button>
+        <button type="button" class="nav-item ${state.view === "playbook" ? "active" : ""}" data-go="playbook"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>${playbookLabel()}</span></button>
         <button type="button" class="nav-item ${state.view === "about" ? "active" : ""}" data-go="about"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg><span>${t("aboutFull")}</span></button>
         <div class="sidebar-label" style="margin-top:8px;">${t("modsLabel")}</div>
         ${MODULES.map((m, idx) => {
@@ -3347,6 +3425,7 @@
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
               <button type="button" class="btn btn-primary" id="continueCourseBtn">${t("continueBtn")}</button>
               <button type="button" class="btn" id="openGlossaryBtn">${t("quickGlossaryBtn")}</button>
+              <button type="button" class="btn" id="openPlaybookBtn">${playbookLabel()}</button>
             </div>
           </div>
           <div class="ring-wrap">
@@ -3389,6 +3468,7 @@
       `;
       document.getElementById("continueCourseBtn").addEventListener("click", () => go("module", curMod.id, state.moduleTab));
       document.getElementById("openGlossaryBtn").addEventListener("click", () => go("glossary"));
+      document.getElementById("openPlaybookBtn").addEventListener("click", () => go("playbook"));
       container.querySelectorAll("[data-open-mod]").forEach(c => c.addEventListener("click", () => go("module", c.dataset.openMod, "theory")));
     }
 
@@ -3786,6 +3866,170 @@
       if (goLib) goLib.addEventListener("click", () => go("library"));
     }
 
+
+    function playbookLabel() {
+      const m = { ru: "Самопомощь", uk: "Самодопомога", en: "Self-Help", ko: "자조 가이드", fr: "Auto-aide" };
+      return m[state.lang] || m.ru;
+    }
+
+    const PLAYBOOK_DATA = {
+      ru: {
+        title: "Инструкции самопомощи: что делать прямо сейчас",
+        sub: "Пошаговые алгоритмы на основе КПТ, DBT, ACT, CBT-I, модели Готтмана/NVC и доказательной секс-терапии.",
+        pacerTitle: "Таймер дыхания 4–6 (сброс симпатики)",
+        pacerDesc: "Вдох 4 секунды → плавный выдох 6 секунд. Удлинённый выдох активирует блуждающий нерв и мягко замедляет пульс.",
+        pacerStart: "Запустить дыхание",
+        pacerStop: "Остановить",
+        pacerReady: "Готов",
+        pacerIn: "Вдох",
+        pacerOut: "Выдох",
+        abcTitle: "Личный дневник ABCDE (КПТ)",
+        abcSub: "Сохраняется локально в вашем браузере — удобно разбирать тревогу, подавленность и самокритику.",
+        abcSave: "Сохранить разбор",
+        abcEmpty: "Записей пока нет — разберите первую неприятную ситуацию выше.",
+        items: [
+          { cat: "life", tag: "Выступления", mod: "m1", title: "Боязнь сцены и публичных выступлений", steps: ["Переименуйте адреналин: учащённый пульс и дрожь — это не провал, а «режим энергии» тела перед важной задачей.", "Сделайте 3 цикла дыхания 4–6 за минуту до выхода (успокоит голос и снизит дрожь).", "Снимите «наблюдателя»: переведите внимание с «как я выгляжу?» на 2–3 дружелюбных лица в зале и на смысл того, чем делитесь.", "Градуированная экспозиция: тренируйтесь по лесенке (речь перед зеркалом → аудио другу → вопрос в чате → короткий тост/выступление)."], flag: "Если страх блокирует учёбу или работу месяцами — КПТ социальной тревоги (экспозиции с психотерапевтом)." },
+          { cat: "life", tag: "Тревога / паника", mod: "m4", title: "Острая паника или накал эмоций (8–10/10)", steps: ["Охладите лицо прохладной водой 20–30 сек (рефлекс ныряльщика, TIPP).", "Запустите таймер дыхания 4–6 выше на 2–3 минуты.", "Оглянитесь и выполните заземление 5–4–3–2–1 (предметы, касания, звуки).", "Сделайте паузу STOP: не принимайте решений и не пишите импульсивных сообщений, пока пульс не спадёт ниже 6/10."], flag: "Впервые сильная боль в груди, одышка или обморок → исключить кардиальную причину у врача." },
+          { cat: "life", tag: "Настроение", mod: "m4", title: "Подавленность, депрессивный фон, нет сил", steps: ["Проверьте физический минимум сегодня: еда, вода, 10–15 мин дневного света, время подъёма.", "Поведенческая активация: не ждите мотивации — выберите 1 крошечное действие на 5 минут (душ, выход до угла, сообщение другу).", "Выпишите главную мрачную мысль в дневник ABCDE и проверьте факты «за/против».", "Разрешите себе минимум вместо перфекционизма («сделаю на 30%» лучше, чем ноль)."], flag: "Стойкий спад ≥ 2 недель, утрата удовольствия, бессонница или суицидальные мысли → срочно психиатр / кризисная линия." },
+          { cat: "life", tag: "Сон", mod: "m1", title: "Бессонница или мысли по кругу в 02:30", steps: ["Не смотрите на часы и не считайте, сколько осталось спать.", "Правило 20 минут: если не уснули — встаньте, перейдите в полутёмную комнату с бумажной книгой без экрана и вернитесь только при сонливости.", "Утром держите единое время подъёма (+15 мин яркого света в первый час).", "Уберите кофеин за 8–10 часов до сна и не используйте алкоголь как снотворное."], flag: "Храп с остановками дыхания или бессонница дольше 3 месяцев → консультация сомнолога/врача." },
+          { cat: "life", tag: "Продуктивность", mod: "m1", title: "Прокрастинация и выгорание", steps: ["Назовите эмоцию, от которой убегаете (скука, страх ошибки, неопределённость).", "Разбейте задачу до порога входа 5 минут («открыть файл и написать 3 строки»).", "Поставьте намерение «если—то» и уберите телефон в другую комнату.", "Для выгорания: отделите пассивный скроллинг от реального восстановления (сон, движение, живой контакт без рабочих чатов)."], flag: "Полное истощение + соматические симптомы → проверьте ТТГ, ОАК, ферритин, B12, витамин D." },
+          { cat: "life", tag: "Отношения", mod: "m2", title: "Ссора, обида или напряжение в паре", steps: ["Если пульс зашкалил — согласованный тайм-аут 20–30 мин с точным временем возврата («вернусь в 20:00»).", "Замените критику на мягкое начало + 4 шага NVC: факт → чувство → потребность → конкретная просьба.", "Проверьте фундаментальную ошибку атрибуции: назовите 3 ситуативные причины поведения партнёра.", "Формулируйте границу через своё действие, а не ультиматум."], flag: "Насилие, запугивание или принуждение — это не коммуникативная проблема; приоритет — личная безопасность." },
+          { cat: "life", tag: "Травма / стыд", mod: "m5", title: "Флешбэк, оцепенение или токсический стыд", steps: ["Вернитесь в окно толерантности: медленно осмотрите комнату (orienting), почувствуйте стопы на полу.", "Двойное осознание: «Часть меня помнит прошлую опасность, но сегодня я в безопасной комнате».", "Разделите вину (о поступке: «как поправить?») и токсический стыд (о личности: «я плохой»).", "Обратитесь к себе тоном поддержки, как к близкому другу (самосострадание по Нефф)."], flag: "Регулярные флешбэки, диссоциация или ночные кошмары → травма-ориентированный психотерапевт (EMDR / TF-CBT)." },
+          { cat: "sex", tag: "Стеснение", mod: "m5", title: "Стеснение, скованность и неловкость при сексе", steps: ["Нормализуйте это: тревога тела и «как я выгляжу» есть у большинства людей — порно-стандарты не имеют отношения к реальности.", "Уберите зрительный стресс: приглушённый свет, постепенное раздевание, акцент на запахе, тепле и дыхании.", "Начните с короткого разговора до близости: «Я немного волнуюсь, давай пойдём медленно, без спешки».", "Если всплывают мысли-оценки — возвращайте внимание в ощущения ладоней и кожи (мини-Sensate Focus)."], flag: "Если стыд связан с прошлым насилием или травмой → бережная работа с травма-ориентированным терапевтом." },
+          { cat: "sex", tag: "Эрекция / SIS1", mod: "m6", title: "Сексуальный сбой, ЭД или тревога ожидания", steps: ["30-сек фильтр: проверьте утренние реакции, лекарства (СИОЗС, бета-блокаторы), диабет/давление и усталость.", "Если в одиночестве или без давления всё работает — поймайте «наблюдателя» (spectatoring / SIS1).", "Обсудите с партнёром вне постели временный Sensate Focus 1: 2–3 недели без требования оргазма/пенетрации, фокус на своих тактильных ощущениях.", "Возвращайтесь к пенетрации только после угасания страха провала (SF2)."], flag: "Постепенное ухудшение, пропажа утренних эрекций, диабет/гипертония → обязательно уролог/эндокринолог. Не отменяйте СИОЗС сами." },
+          { cat: "sex", tag: "Желание", mod: "m5", title: "Сниженное или разное желание в паре", steps: ["Уберите ярлык «сломан(а)»: в долгих отношениях норма — реактивное желание (Бассон), которое рождается уже в тёплом процессе.", "Проверьте педаль тормоза (SIS): недосып, бытовая перегрузка, обиды, лекарства (СИОЗС, гормональная контрацепция).", "Создавайте «мосты» к близости: объятия, массаж, совместный отдых без обязательного требования секса.", "Договаривайтесь о разных форматах близости, а не о «обязательной частоте»."], flag: "Резкий спад желания + усталость/набор веса/сбой цикла → проверьте ТТГ, пролактин, железо/ферритин, гормональный профиль у врача." },
+          { cat: "sex", tag: "Боль / ПЭ", mod: "m6", title: "Боль при близости (HA20/GPPPD) или ПЭ", steps: ["При боли/спазме: остановите проникновение через боль (она закрепляет рефлекс спазма) и исключите инфекции/дерматозы у гинеколога.", "Мультидисциплинарно: расслабление тазового дна + градуированная десенсибилизация (в полном контроле самой пациентки).", "При ПЭ: тренируйте распознавание уровня 7–8/10 техникой «старт—стоп» или сжатием (сначала индивидуально, затем в паре).", "Снижайте стыд: обсуждайте темп и комфорт с партнёром днём, используя принцип согласия FRIES."], flag: "Любая стойкая боль, жжение или кровь → сначала очный осмотр гинеколога/уролога." }
+        ]
+      }
+    };
+
+    let pacerTimer = null;
+    function stopPacer() {
+      if (pacerTimer) { clearInterval(pacerTimer); pacerTimer = null; }
+    }
+
+    function renderPlaybook(container) {
+      stopPacer();
+      const d = PLAYBOOK_DATA.ru;
+      const entries = Array.isArray(state.abcde) ? state.abcde : [];
+      container.innerHTML = `
+        <section class="card fade-in">
+          <h2 style="margin:0 0 6px;font-size:1.35rem;">${d.title}</h2>
+          <p style="margin:0 0 14px;font-size:0.89rem;color:var(--text-muted);">${d.sub}</p>
+          ${state.lang && state.lang !== "ru" ? `<div class="lang-banner" style="margin-bottom:12px;">UI: ${state.lang.toUpperCase()} · Playbook protocols are currently provided in Russian until the full ${state.lang.toUpperCase()} pack finishes.</div>` : ""}
+          <div class="pacer-box">
+            <div class="pacer-circle-wrap"><div class="pacer-circle" id="pacerCircle">${d.pacerReady}</div></div>
+            <div style="flex:1;min-width:200px;">
+              <strong style="font-size:0.96rem;">${d.pacerTitle}</strong>
+              <p style="margin:4px 0 10px;font-size:0.85rem;color:var(--text-muted);">${d.pacerDesc}</p>
+              <button type="button" class="btn btn-primary btn-sm" id="pacerToggleBtn">${d.pacerStart}</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="segmented-tabs" style="grid-template-columns:repeat(3,1fr);">
+          <button type="button" class="seg-tab ${(state.playCat||"all")==="all"?"active":""}" data-pcat="all"><span>Все</span><span class="sub">${d.items.length}</span></button>
+          <button type="button" class="seg-tab ${state.playCat==="life"?"active":""}" data-pcat="life"><span>Обычные</span><span class="sub">${d.items.filter(x=>x.cat==="life").length}</span></button>
+          <button type="button" class="seg-tab ${state.playCat==="sex"?"active":""}" data-pcat="sex"><span>Сексуальные</span><span class="sub">${d.items.filter(x=>x.cat==="sex").length}</span></button>
+        </div>
+
+        <section class="playbook-grid fade-in">
+          ${d.items.filter(it => !state.playCat || state.playCat === "all" || it.cat === state.playCat).map(it => `
+            <div class="card" style="padding:16px;display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                <span class="badge" style="background:${MOD_COLORS[it.mod]}22;color:${MOD_COLORS[it.mod]}">${it.tag}</span>
+                <button type="button" class="btn btn-sm" style="padding:3px 8px;font-size:0.74rem;" data-pjump="${it.mod}">Теория →</button>
+              </div>
+              <strong style="font-size:0.96rem;line-height:1.3;">${it.title}</strong>
+              <ol style="margin:2px 0 4px;padding-left:18px;font-size:0.86rem;line-height:1.52;">
+                ${it.steps.map(s => `<li style="margin-bottom:4px;">${s}</li>`).join("")}
+              </ol>
+              <div class="footnote-box" style="margin-top:auto;"><strong>Когда к врачу:</strong> ${it.flag}</div>
+            </div>
+          `).join("")}
+        </section>
+
+        <section class="card fade-in">
+          <h3 style="margin:0 0 4px;font-size:1.05rem;">${d.abcTitle}</h3>
+          <p style="margin:0 0 12px;font-size:0.84rem;color:var(--text-muted);">${d.abcSub}</p>
+          <div class="abcde-grid">
+            <label>A — Факт / ситуация (без оценок)<input id="abcA" placeholder="Например: руководитель не ответил на письмо 4 часа" /></label>
+            <label>B — Автоматическая мысль (0–100%)<input id="abcB" placeholder="«Я облажался, меня уволят» (80%)" /></label>
+            <label>C — Эмоция и интенсивность<input id="abcC" placeholder="Тревога 75%, стыд 40%" /></label>
+            <label>D — Реалистичная альтернатива<input id="abcD" placeholder="«Он на совещаниях; прошлые 10 писем были ок»" /></label>
+            <label style="grid-column:1/-1;">E — Новое чувство и маленький шаг<input id="abcE" placeholder="Тревога 25%; спокойно занимаюсь следующей задачей" /></label>
+          </div>
+          <div style="margin-top:10px;display:flex;gap:8px;">
+            <button type="button" class="btn btn-primary btn-sm" id="abcSaveBtn">${d.abcSave}</button>
+          </div>
+          <div id="abcHistory" style="margin-top:12px;">
+            ${entries.length ? entries.map((e, i) => `
+              <div class="abcde-entry">
+                <div style="display:flex;justify-content:space-between;gap:8px;margin-bottom:4px;">
+                  <strong>${escHtml(e.date)}</strong>
+                  <button type="button" class="btn btn-sm" style="padding:1px 7px;font-size:0.72rem;" data-del-abc="${i}">✕</button>
+                </div>
+                <div><strong>A:</strong> ${escHtml(e.a)} | <strong>B:</strong> ${escHtml(e.b)}</div>
+                <div><strong>C:</strong> ${escHtml(e.c)} → <strong>D:</strong> ${escHtml(e.d)}</div>
+                <div><strong>E:</strong> ${escHtml(e.e)}</div>
+              </div>
+            `).join("") : `<div style="font-size:0.84rem;color:var(--text-muted);">${d.abcEmpty}</div>`}
+          </div>
+        </section>
+      `;
+
+      // Breathing pacer 4s in / 6s out
+      let running = false;
+      const circle = document.getElementById("pacerCircle");
+      const pBtn = document.getElementById("pacerToggleBtn");
+      const runCycle = () => {
+        circle.textContent = d.pacerIn + " 4с";
+        circle.classList.remove("exhale");
+        circle.classList.add("inhale");
+        setTimeout(() => {
+          if (!running) return;
+          circle.textContent = d.pacerOut + " 6с";
+          circle.classList.remove("inhale");
+          circle.classList.add("exhale");
+        }, 4000);
+      };
+      pBtn.addEventListener("click", () => {
+        running = !running;
+        if (running) {
+          pBtn.textContent = d.pacerStop;
+          runCycle();
+          pacerTimer = setInterval(runCycle, 10000);
+        } else {
+          stopPacer();
+          circle.classList.remove("inhale", "exhale");
+          circle.textContent = d.pacerReady;
+          pBtn.textContent = d.pacerStart;
+        }
+      });
+
+      container.querySelectorAll("[data-pcat]").forEach(b => b.addEventListener("click", () => { state.playCat = b.dataset.pcat; saveState(); renderPlaybook(container); }));
+      container.querySelectorAll("[data-pjump]").forEach(b => b.addEventListener("click", () => go("module", b.dataset.pjump, "theory")));
+
+      document.getElementById("abcSaveBtn").addEventListener("click", () => {
+        const a = document.getElementById("abcA").value.trim();
+        const b = document.getElementById("abcB").value.trim();
+        const c = document.getElementById("abcC").value.trim();
+        const dv = document.getElementById("abcD").value.trim();
+        const e = document.getElementById("abcE").value.trim();
+        if (!a && !b) { showToast("Заполните хотя бы A и B"); return; }
+        if (!Array.isArray(state.abcde)) state.abcde = [];
+        state.abcde.unshift({ date: new Date().toLocaleString("ru-RU"), a, b, c, d: dv, e });
+        saveState();
+        renderPlaybook(container);
+        showToast("Разбор сохранён локально");
+      });
+      container.querySelectorAll("[data-del-abc]").forEach(btn => btn.addEventListener("click", () => {
+        state.abcde.splice(Number(btn.dataset.delAbc), 1);
+        saveState();
+        renderPlaybook(container);
+      }));
+    }
+
     function renderAbout(container) {
       container.innerHTML = `
         <section class="card fade-in">
@@ -3814,10 +4058,12 @@
     }
 
     function renderView() {
+      if (typeof stopPacer === "function") stopPacer();
       const c = document.getElementById("mainContent");
       if (state.view === "home") renderHome(c);
       else if (state.view === "glossary") renderGlossary(c);
       else if (state.view === "library") renderLibrary(c);
+      else if (state.view === "playbook") renderPlaybook(c);
       else if (state.view === "about") renderAbout(c);
       else renderModule(c, state.activeModule || "m1");
     }
@@ -3846,7 +4092,7 @@
       const labels = document.querySelectorAll(".drawer-section-label");
       if (labels[0]) labels[0].textContent = t("drawerMods");
       if (labels[1]) labels[1].textContent = t("drawerSettings");
-      const mapViewLbl = { home: t("home"), module: t("course"), glossary: t("glossary"), library: t("library"), about: t("about") };
+      const mapViewLbl = { home: t("home"), module: t("course"), glossary: t("glossary"), library: t("library"), about: t("about"), playbook: playbookLabel() };
       document.querySelectorAll("#bottomTabs .btab span").forEach(sp => {
         const v = sp.closest(".btab").dataset.view;
         if (mapViewLbl[v]) sp.textContent = mapViewLbl[v];
@@ -3869,12 +4115,52 @@
       ["humorToggle", "humorToggleMob"].forEach(id => { const el = document.getElementById(id); if (el) el.textContent = hTxt; });
       applyStaticChrome();
     };
-    const setLang = (val) => {
+    const LANG_CACHE = { ru: MODULES };
+    let RU_MODULES = MODULES;
+    let activeLoadedLang = "ru";
+
+    async function ensureLangPack(lang) {
+      const target = I18N[lang] ? lang : "ru";
+      if (target === "ru") {
+        MODULES = RU_MODULES;
+        activeLoadedLang = "ru";
+        return true;
+      }
+      if (LANG_CACHE[target]) {
+        MODULES = LANG_CACHE[target];
+        activeLoadedLang = target;
+        return true;
+      }
+      try {
+        const res = await fetch(`./lang/${target}.json`, { cache: "no-cache" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        if (Array.isArray(data) && data.length === 6) {
+          LANG_CACHE[target] = data;
+          MODULES = data;
+          activeLoadedLang = target;
+          return true;
+        }
+      } catch (e) {
+        MODULES = RU_MODULES;
+        activeLoadedLang = "ru";
+      }
+      return false;
+    }
+
+    const setLang = async (val) => {
       state.lang = I18N[val] ? val : "ru";
       saveState();
       syncButtons();
+      if (state.lang !== "ru" && !LANG_CACHE[state.lang]) {
+        showToast("Загрузка перевода...");
+      }
+      await ensureLangPack(state.lang);
       renderNav();
       renderView();
+      if (state.lang !== "ru" && activeLoadedLang === state.lang) {
+        showToast("✓ " + state.lang.toUpperCase());
+      }
     };
     ["langSelect", "langSelectMob"].forEach(id => {
       const el = document.getElementById(id);
@@ -3923,6 +4209,11 @@
     updateOverallProgress();
     renderNav();
     renderView();
+    if (state.lang && state.lang !== "ru") {
+      ensureLangPack(state.lang).then((ok) => {
+        if (ok) { updateOverallProgress(); renderNav(); renderView(); }
+      });
+    }
   </script>
 </body>
 </html>
