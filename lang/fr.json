@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "m1",
+    "num": "Module 1",
+    "shortTitle": "Introduction et psychologie générale",
+    "title": "Introduction à la psychologie scientifique et psychologie générale",
+    "duration": "14–18 heures",
+    "languages": "EN / UA / RU",
+    "goal": "Maîtriser la méthodologie de la recherche psychologique (corrélation vs causalité, opérationnalisation, reproductibilité), les bases neurobiologiques du psychisme ainsi que les lois de la perception, de l'apprentissage, de la mémoire et de la pensée.",
+    "sources": [
+      {
+        "title": "OpenStax: Psychology 2e (Spielman, Jenkins, Lovett)",
+        "format": "Manuel en ligne en libre accès + PDF direct (CC BY-NC-SA)",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "note": "Alternative en libre accès à Gerrig & Zimbardo (ch. 1–2, 4–8) et à la base de Maksymenko — inclut le ch. 4 (sommeil et conscience)."
+      },
+      {
+        "title": "Gerrig & Zimbardo — Psychology and Life",
+        "format": "Catalogue / emprunt Open Library (protégé par droit d'auteur)",
+        "url": "https://openlibrary.org/works/OL15598581W/Psychology_and_Life",
+        "note": "Repères : ch. 1–2 (méthodologie, biologie), ch. 4–8 (perception, conscience, apprentissage, mémoire, pensée)."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m1_1",
+        "text": "OpenStax Psychology 2e → Ch. 1 (Introduction to Psychology)",
+        "detail": "Histoire des courants, objet de la psychologie, cadre biopsychosocial (équivalent de Maksymenko, sect. 1)."
+      },
+      {
+        "id": "m1_2",
+        "text": "OpenStax Psychology 2e → Ch. 2 (Psychological Research)",
+        "detail": "Expérimentation, randomisation, plans en aveugle, effet placebo, significativité statistique et clinique."
+      },
+      {
+        "id": "m1_3",
+        "text": "OpenStax Psychology 2e → Ch. 5 (Sensation and Perception)",
+        "detail": "Seuils absolu et différentiel, théorie de détection du signal, traitement descendant et ascendant."
+      },
+      {
+        "id": "m1_4",
+        "text": "OpenStax Psychology 2e → Ch. 6 (Learning)",
+        "detail": "Conditionnement classique (Pavlov) et opérant (Skinner), programmes de renforcement, extinction."
+      },
+      {
+        "id": "m1_5",
+        "text": "OpenStax Psychology 2e → Ch. 7–8 (Thinking, Intelligence & Memory)",
+        "detail": "Mémoire de travail, épisodique et procédurale ; consolidation ; heuristiques et biais cognitifs."
+      },
+      {
+        "id": "m1_6",
+        "text": "Travaux pratiques : Sommeil, rythmes circadiens et TCC-I (OpenStax ch. 4)",
+        "detail": "Modèle à deux processus, règle des 20 minutes, heure de lever fixe et effets de la caféine/de l'alcool."
+      },
+      {
+        "id": "m1_7",
+        "text": "Travaux pratiques : Habitudes, procrastination et épuisement professionnel",
+        "detail": "Renforcement négatif de l'évitement, « si—alors », TAD (SDT) et récupération réelle."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. Rigueur méthodologique et inférence causale",
+        "body": "La psychologie scientifique repose sur la réfutabilité des hypothèses et l'opérationnalisation des construits (traduire une notion abstraite comme l'« anxiété » en variable mesurable). Le plan corrélationnel établit la force et le sens d'un lien (coefficient r), mais ne prouve jamais la causalité en raison du problème de la troisième variable et de la causalité inverse. L'inférence causale n'est possible que dans un plan expérimental comportant la manipulation d'une variable indépendante, un groupe témoin et une répartition aléatoire (randomisation).",
+        "bullets": [
+          "<strong>Validité interne :</strong> certitude que la modification de la variable dépendante est bien due à l'intervention.",
+          "<strong>Validité externe :</strong> transférabilité du résultat à la population et aux conditions réelles.",
+          "<strong>Théorie de détection du signal (SDT) :</strong> la perception d'un stimulus faible ne dépend pas seulement de la sensibilité sensorielle (d'), mais aussi du critère de décision (propension à la fausse alarme)."
+        ]
+      },
+      {
+        "heading": "2. Apprentissage associatif et opérant comme socle clinique",
+        "body": "Les mécanismes d'apprentissage expliquent directement la formation et le maintien des symptômes (phobies, évitement panique, compulsions).",
+        "bullets": [
+          "<strong>Conditionnement classique :</strong> un stimulus neutre (CS) associé à un stimulus inconditionnel (US) finit par déclencher une réponse conditionnelle (CR). L'extinction n'efface pas la trace mnésique : elle crée un nouvel apprentissage inhibiteur.",
+          "<strong>Conditionnement opérant :</strong> le comportement est maintenu par ses conséquences. Le <em>renforcement négatif</em> (apaisement de l'anxiété grâce à l'évitement) est le principal moteur de chronicisation des troubles anxieux.",
+          "<strong>Programmes de renforcement :</strong> les régimes à intervalle variable et à ratio variable forgent les habitudes et addictions les plus résistantes."
+        ]
+      },
+      {
+        "heading": "3. Architecture de la mémoire et biais cognitifs",
+        "body": "La mémoire n'est pas un enregistrement vidéo, mais un processus reconstructif. La mémoire de travail est de capacité limitée et retient les informations pour les opérations en cours ; la mémoire à long terme se divise en mémoire déclarative (épisodique et sémantique) et non déclarative (procédurale, amorçage). À chaque rappel, la trace mnésique subit une reconsolidation et peut être altérée par l'état émotionnel présent ou par des questions inductives.",
+        "bullets": [
+          "<strong>Heuristique de disponibilité :</strong> surestimation de la probabilité des événements les plus faciles à se remémorer.",
+          "<strong>Biais de confirmation :</strong> recherche sélective d'informations confirmant la croyance initiale."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Chez un patient atteint d'agoraphobie, pourquoi l'évitement des lieux publics n'affaiblit-il pas la peur mais la renforce-t-il ?",
+        "options": [
+          "À cause d'un affaiblissement de l'adaptation sensorielle dans l'appareil vestibulaire",
+          "À cause du renforcement négatif : la baisse rapide de l'anxiété après l'évitement renforce la conduite d'évitement et empêche l'extinction inhibitrice",
+          "Parce que le conditionnement classique est impossible sans renforcement positif",
+          "En raison d'une perte de mémoire sémantique concernant les lieux sûrs"
+        ],
+        "correct": 1,
+        "explanation": "L'évitement supprime immédiatement l'inconfort (renforcement négatif) : le cerveau ne reçoit donc pas l'expérience correctrice (violation de l'attente de catastrophe) indispensable à l'extinction de la réponse conditionnelle de peur."
+      },
+      {
+        "q": "Une étude observe une corrélation r = 0,62 entre niveau de stress et insomnie. Quelle conclusion est méthodologiquement correcte ?",
+        "options": [
+          "Le stress est l'unique cause de l'insomnie",
+          "L'insomnie provoque directement le stress",
+          "Les variables sont statistiquement associées, mais sans expérimentation ni suivi longitudinal on ne peut exclure une causalité inverse ou des troisièmes variables",
+          "On observe un effet placebo"
+        ],
+        "correct": 2,
+        "explanation": "La corrélation mesure la covariation, mais pas le sens causal (une affection somatique ou la caféine peuvent, par exemple, influencer les deux variables)."
+      },
+      {
+        "q": "Comment la théorie de détection du signal explique-t-elle qu'une personne anxieuse « repère » plus souvent des sensations corporelles jugées dangereuses ?",
+        "options": [
+          "Ses récepteurs sensoriels sont physiquement lésés",
+          "Son critère de décision se déplace vers la détection d'une menace potentielle (augmentation du taux de fausses alarmes)",
+          "Son seuil absolu de perception augmente",
+          "Le traitement cognitif descendant disparaît"
+        ],
+        "correct": 1,
+        "explanation": "L'anxiété abaisse le seuil d'alerte : le coût d'un « oubli » est perçu comme catastrophique, ce qui déplace le critère et amène à interpréter un simple bruit corporel comme un signal de danger."
+      }
+    ],
+    "reflection": {
+      "title": "Exercice pratique : Opérationnalisation et journal de renforcement",
+      "prompt": "Choisissez l'une de vos habitudes tenaces (souhaitée ou non). Opérationnalisez-la (mesurez sa fréquence, sa durée, son contexte), décrivez le stimulus déclencheur (antecedent), le comportement (behavior) et la conséquence immédiate (consequence). Déterminez s'il s'agit d'un renforcement positif ou négatif, puis proposez une modification expérimentale de l'environnement."
+    },
+    "clinicalCase": {
+      "scenario": "Un client de 29 ans se plaint de « trous de mémoire » et se dit convaincu de développer une démence. L'anamnèse révèle qu'il dort 5 heures par nuit, passe constamment d'une messagerie à l'autre au travail et consulte des forums anxiogènes sur les maladies neurodégénératives. Le dépistage cognitif objectif est normal.",
+      "question": "Quels mécanismes de psychologie générale expliquent le sentiment subjectif de « trous de mémoire » et la conviction d'être gravement malade ?",
+      "answer": "<strong>Analyse de référence :</strong> (1) <em>Déficit d'attention et de mémoire de travail :</em> le multitâche et la privation de sommeil perturbent l'étape d'<strong>encodage</strong> ; l'information ne passe donc pas en mémoire à long terme — il ne s'agit pas d'une démence, mais d'une défaillance attentionnelle. (2) <em>Heuristique de disponibilité et biais de confirmation :</em> la lecture des forums rend l'idée de maladie hyper-accessible, et chaque oubli banal est interprété sélectivement comme une « preuve ». (3) <em>Intervention :</em> psychoéducation sur la distinction entre encodage et oubli, hygiène du sommeil, travail monotâche et expérience comportementale visant à réduire la vérification des symptômes."
+    },
+    "readings": [
+      {
+        "title": "Méthodes de recherche psychologique, causalité et éthique",
+        "source": "OpenStax Psychology 2e — Ch. 2 (CC BY-NC-SA)",
+        "readTime": "5 min",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "content": "\n<h5>De l'observation naïve à l'hypothèse scientifique</h5>\n<p>L'observation intuitive est exposée à des biais systématiques : nous remarquons les coïncidences frappantes, négligeons le taux de base des événements et avons tendance à réécrire l'histoire après coup (<em>biais rétrospectif</em>, <em>hindsight bias</em>). La psychologie scientifique s'appuie sur l'<strong>empirisme</strong> et la <strong>réfutabilité</strong> : une hypothèse n'a de valeur scientifique que si l'on précise à l'avance quelles données observables pourraient l'invalider.</p>\n<p>L'étape décisive est l'<strong>opérationnalisation</strong> : un construit abstrait (« stress », « burn-out », « mémoire ») est traduit en indicateurs concrets et mesurables (score à une échelle validée, taux de cortisol, nombre de mots correctement restitués après un délai).</p>\n<h5>Trois plans de recherche fondamentaux</h5>\n<ul>\n  <li><strong>Méthodes descriptives</strong> (étude de cas, observation naturaliste, enquêtes) : elles permettent de formuler des hypothèses et d'estimer la prévalence d'un phénomène, sans démontrer de lien de cause à effet. Les enquêtes sont vulnérables aux biais d'échantillonnage et de désirabilité sociale.</li>\n  <li><strong>Études corrélationnelles :</strong> elles mesurent la force et la direction du lien entre variables (coefficient <em>r</em> compris entre −1 et +1). Une corrélation élevée ne prouve toutefois pas la causalité à cause du <em>problème de la troisième variable</em> (variable confondante) et de l'impossibilité de déterminer le sens de l'influence.</li>\n  <li><strong>Expérimentation :</strong> seul plan autorisant une inférence causale. Le chercheur manipule activement la <em>variable indépendante</em>, mesure la <em>variable dépendante</em>, introduit un groupe témoin et applique une <em>répartition aléatoire</em> (randomisation) afin d'équilibrer les différences cachées entre participants.</li>\n</ul>\n<h5>Plans en aveugle et reproductibilité</h5>\n<p>Dans les essais cliniques, l'attente d'un effet modifie à elle seule l'état du participant (effet placebo) et l'interprétation du clinicien (effet expérimentateur). La référence reste donc l'<strong>essai en double aveugle contrôlé par placebo</strong>, où ni le participant ni l'évaluateur ne sait qui reçoit l'intervention active. La fiabilité des conclusions dépend aussi de la taille d'échantillon, de la puissance statistique, de la distinction entre significativité statistique (valeur <em>p</em>) et clinique (taille d'effet), ainsi que de la reproductibilité par des équipes indépendantes.</p>\n<blockquote>Synthèse pédagogique réalisée à partir du manuel libre OpenStax Psychology 2e (chapitre 2 « Psychological Research »). Pour le texte intégral et les illustrations originales, consultez le lien « Source originale ».</blockquote>\n"
+      },
+      {
+        "title": "Apprentissage (Pavlov, Skinner) et nature reconstructive de la mémoire",
+        "source": "OpenStax Psychology 2e — Ch. 6 et 8 (CC BY-NC-SA)",
+        "readTime": "6 min",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "content": "\n<h5>Conditionnement classique et extinction inhibitrice</h5>\n<p>Dans le conditionnement classique, un stimulus neutre (CS) associé de manière répétée à un stimulus inconditionnel (US) finit par déclencher une réponse conditionnelle (CR). En psychologie clinique, ce modèle explique l'apparition des peurs conditionnées, des déclencheurs de panique et de la réactivité psychosomatique : ainsi, une accélération du rythme cardiaque après un effort peut devenir un CS provoquant une attaque de panique même dans une pièce sûre.</p>\n<p>Il est crucial de comprendre comment fonctionne l'<strong>extinction</strong> : la présentation répétée du CS sans US n'« efface » pas la trace initiale dans l'amygdale, mais construit une nouvelle connexion inhibitrice dans le cortex préfrontal ventromédian. C'est pourquoi une récupération spontanée après une pause et un retour de la peur dans un nouveau contexte (effet de renouvellement, <em>renewal effect</em>) restent possibles.</p>\n<h5>Conditionnement opérant et programmes de renforcement</h5>\n<ul>\n  <li><strong>Renforcement positif :</strong> l'ajout d'un stimulus souhaité après une action augmente la fréquence du comportement.</li>\n  <li><strong>Renforcement négatif :</strong> la suppression d'un stimulus aversif (anxiété ou douleur) renforce fortement le comportement qui a procuré le soulagement. Attention : ce n'est pas une punition, mais l'un des mécanismes les plus puissants de consolidation de l'évitement, des compulsions et de la procrastination.</li>\n  <li><strong>Punition</strong> (positive ou négative) : elle réduit la fréquence d'un comportement, mais n'enseigne pas d'alternative adaptative et suscite souvent une anxiété latente ou l'évitement de la personne qui punit.</li>\n  <li><strong>Renforcement partiel (intermittent) :</strong> le régime à ratio variable (comme dans les jeux de hasard ou les relations imprévisibles) produit les comportements les plus résistants à l'extinction.</li>\n</ul>\n<h5>La mémoire en trois étapes et la reconstruction</h5>\n<p>Le modèle d'Atkinson—Shiffrin et les données neurocognitives actuelles distinguent trois étapes interdépendantes : l'<strong>encodage</strong> (tributaire de l'attention et de la profondeur de traitement), le <strong>stockage</strong> (consolidation renforcée par le sommeil) et la <strong>récupération</strong>. La mémoire à long terme se divise en mémoire <em>explicite</em> (souvenirs épisodiques et faits sémantiques) et <em>implicite</em> (habiletés motrices, amorçage, réflexes conditionnés).</p>\n<p>À chaque rappel, la trace redevient labile (<em>reconsolidation</em>). Les questions suggestives, l'humeur du moment et nos propres croyances peuvent enrichir un souvenir de détails fictifs à notre insu (effet de désinformation, faux souvenirs). En clinique, la certitude subjective d'une personne quant à l'exactitude d'un souvenir corrèle donc faiblement avec sa fidélité réelle.</p>\n<blockquote>Synthèse pédagogique réalisée à partir d'OpenStax Psychology 2e (chapitres 6 « Learning » et 8 « Memory »).</blockquote>\n"
+      },
+      {
+        "title": "Histoire des courants, cadre biopsychosocial, seuils perceptifs et intelligence",
+        "source": "OpenStax Psychology 2e — Ch. 1, 5 et 7 (CC BY-NC-SA)",
+        "readTime": "5 min",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "content": "\n<h5>Histoire des courants psychologiques et modèle biopsychosocial</h5>\n<p>La construction de la psychologie scientifique s'est faite par vagues successives : du <strong>structuralisme</strong> (Wundt, Titchener — analyse des éléments de la conscience) et du <strong>fonctionnalisme</strong> (James — rôle adaptatif du psychisme) à la <strong>psychanalyse</strong> (Freud — conflits inconscients), la <strong>psychologie de la Gestalt</strong> (globalité de la perception), le <strong>béhaviorisme</strong> (Watson, Skinner — comportement observable), l'<strong>humanisme</strong> (Maslow, Rogers — expérience subjective et croissance) et la <strong>révolution cognitive</strong> (traitement de l'information). La clinique contemporaine intègre ces niveaux dans le <strong>cadre biopsychosocial</strong> (neurobiologie + cognitions/émotions + contexte social).</p>\n<h5>Sensation et perception : seuils et sens du traitement</h5>\n<ul>\n  <li><strong>Seuil absolu :</strong> intensité minimale d'un stimulus détectée dans 50 % des essais (un son très faible ou un éclat lumineux).</li>\n  <li><strong>Seuil différentiel (loi de Weber) :</strong> plus petite différence perceptible entre deux stimuli ; elle représente une <em>proportion</em> constante de l'intensité de départ, non une valeur fixe.</li>\n  <li><strong>Traitement ascendant (bottom-up) et descendant (top-down) :</strong> la perception se bâtit à la fois des récepteurs vers le cortex et sous la gouverne des expériences passées, attentes et représentations.</li>\n</ul>\n<h5>Pensée, intelligence et heuristiques cognitives</h5>\n<p>Le chapitre 7 d'OpenStax examine les concepts, prototypes, algorithmes et heuristiques de résolution de problèmes, ainsi que les modèles de l'intelligence (facteur <em>g</em> de Spearman, intelligence fluide et cristallisée de Cattell, intelligences multiples de Gardner et modèle triarchique de Sternberg). Il souligne la différence entre la fidélité d'un test (reproductibilité du résultat) et sa validité (mesure-t-il réellement le construit annoncé ?).</p>\n<blockquote>Synthèse pédagogique des chapitres 1, 5 et 7 du manuel libre OpenStax Psychology 2e.</blockquote>\n"
+      },
+      {
+        "title": "Travaux pratiques : Sommeil, rythmes circadiens et principes de base de la TCC-I",
+        "source": "OpenStax Psychology 2e — Ch. 4 (States of Consciousness) & principes TCC-I",
+        "readTime": "7 min",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "content": "\n<h5>Pourquoi le sommeil est le premier levier biologique du psychisme</h5>\n<p>Une privation chronique de sommeil (moins de 7 heures chez la plupart des adultes) affaiblit directement le contrôle inhibiteur du cortex préfrontal sur l'amygdale, dégrade la consolidation mnésique, élève le cortisol et diminue la libido. Traiter l'anxiété ou l'épuisement sans régulariser le sommeil revient à calibrer un appareil sur un réseau électrique instable.</p>\n<h5>Les deux moteurs de l'endormissement (modèle à deux processus de Borbély)</h5>\n<ul>\n  <li><strong>Pression homéostatique du sommeil (adénosine) :</strong> elle s'accumule à chaque minute d'éveil et se « réinitialise » pendant le sommeil. La caféine bloque les récepteurs de l'adénosine (demi-vie ~5–7 heures ; un café pris à 16 h laisse encore la moitié de la dose dans l'organisme à 22 h).</li>\n  <li><strong>Rythme circadien (noyau suprachiasmatique de l'hypothalamus) :</strong> il est synchronisé avant tout par la lumière du jour vive le matin (10–20 minutes dehors dans la première heure après le réveil) et l'obscurité le soir (la sécrétion de mélatonine est inhibée par le spectre bleu des écrans).</li>\n</ul>\n<h5>Les quatre piliers de la TCC-I fondée sur les preuves (thérapie cognitivo-comportementale de l'insomnie)</h5>\n<ol>\n  <li><strong>Heure de lever constante :</strong> gardez une heure de réveil fixe même après une mauvaise nuit (et le week-end à ±30–45 min près). Cela réaligne rapidement la pression de sommeil et l'ancre circadienne.</li>\n  <li><strong>Contrôle du stimulus (règle des 20 minutes) :</strong> le lit doit être associé uniquement au sommeil et à l'intimité. Si vous ne dormez pas au bout d'environ 20 minutes et commencez à vous agacer, levez-vous, passez dans une autre pièce faiblement éclairée, lisez un livre papier calme et ne revenez vous coucher qu'en cas de somnolence marquée.</li>\n  <li><strong>Limitation des siestes et des stimulants :</strong> en cas d'insomnie, supprimez la sieste (ou limitez-la à 20 minutes avant 15 h), évitez la caféine 8 à 10 heures avant le coucher, et n'utilisez pas l'alcool comme « somnifère » (il accélère l'endormissement, mais fragmente la seconde moitié de la nuit et supprime le sommeil paradoxal).</li>\n  <li><strong>Déconnexion cognitive de la montre :</strong> retournez le réveil et remplacez la pensée catastrophiste <em>« Si je ne dors pas tout de suite, demain sera un désastre »</em> par une pensée réaliste : <em>« Même le repos dans le noir recharge mes forces ; mon corps supportera sans problème une nuit écourtée »</em>.</li>\n</ol>\n<blockquote>Travaux pratiques basés sur le chapitre 4 d'OpenStax Psychology 2e (States of Consciousness) et les protocoles comportementaux fondamentaux de la TCC-I. En cas de ronflements avec pauses respiratoires (apnée), de syndrome des jambes sans repos ou d'insomnie de plus de 3 mois, un avis médical / somnologique est indiqué.</blockquote>\n"
+      },
+      {
+        "title": "Travaux pratiques : Habitudes, procrastination et récupération face à l'épuisement",
+        "source": "Apprentissage opérant, théorie de l'autodétermination (TAD) et prévention du burn-out",
+        "readTime": "6 min",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "content": "\n<h5>La procrastination n'est pas de la paresse, mais une régulation émotionnelle</h5>\n<p>D'un point de vue comportemental, la procrastination relève du <strong>renforcement négatif</strong> à court terme : une tâche éveille un inconfort (ennui, peur de l'erreur, incertitude, autocritique), on se détourne vers un stimulus dopaminergique immédiat (réseaux sociaux, actualités, rangement) et l'on ressent un soulagement instantané. Le cerveau retient alors l'évitement comme une stratégie efficace pour faire baisser la tension.</p>\n<h5>Algorithme progressif de mise en action</h5>\n<ul>\n  <li><strong>Abaissez le seuil d'entrée (« règle des 5 minutes ») :</strong> réduisez le premier pas jusqu'à ce qu'il ne déclenche plus de résistance (non pas « rédiger le rapport », mais « ouvrir le fichier et noter 3 points de plan »).</li>\n  <li><strong>Intentions d'implémentation (« si — alors ») :</strong> associez à l'avance l'action à un déclencheur précis : <em>« Si j'ai fini mon petit-déjeuner à 9 h 00, alors je lance un minuteur de 25 minutes et je ferme les messageries »</em>.</li>\n  <li><strong>Aménager l'environnement plutôt que compter sur la volonté :</strong> ajoutez de la friction aux distractions (téléphone dans une autre pièce, déconnexion des réseaux) et retirez-en à l'action utile (document déjà ouvert, baskets près de la porte).</li>\n</ul>\n<h5>Théorie de l'autodétermination (Deci et Ryan) et épuisement professionnel</h5>\n<p>La motivation intrinsèque durable repose sur trois besoins fondamentaux : l'<strong>autonomie</strong> (sentiment de choix), la <strong>compétence</strong> (progrès visible et défi réaliste) et l'<strong>affiliation sociale</strong> (lien significatif et soutien). L'épuisement professionnel (CIM-11 : phénomène professionnel, et non maladie) comporte trois dimensions : l'<em>épuisement</em>, le <em>cynisme / la dépersonnalisation</em> et le <em>sentiment d'inefficacité</em>.</p>\n<p><strong>Différence entre « pause passive » et récupération réelle :</strong> faire défiler un fil d'actualité ne régénère pas le cortex préfrontal — cela maintient l'attention sous une tension fragmentée. Une vraie récupération implique : (1) un détachement psychologique des tâches professionnelles après la journée, (2) du mouvement physique, (3) du sommeil et (4) des activités offrant un sentiment de maîtrise ou de lien vivant, déconnectées de la productivité.</p>\n<blockquote>Protocole appliqué fondé sur le conditionnement opérant (OpenStax ch. 6), la théorie de l'autodétermination et la définition du burn-out de l'OMS (CIM-11).</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Opérationnalisation",
+          "simple": "Traduire une expression floue comme « je suis cramé » ou « je suis anxieux » en faits qu'on peut vraiment compter et vérifier.",
+          "humor": "(« Je vais mal » est un ressenti ; « j'ai dormi 5 heures et fixé le mur dans le vide trois fois » — voilà déjà des données.)"
+        },
+        {
+          "term": "Corrélation vs causalité",
+          "simple": "Deux phénomènes évoluent ensemble (corrélation), mais rien ne prouve que l'un cause l'autre (causalité). Il peut y avoir une troisième cause.",
+          "humor": "(Un grand classique : en été, les ventes de glaces et les coups de soleil grimpent en même temps — pourtant, ce n'est pas le sorbet qui brûle la peau, c'est le soleil.)"
+        },
+        {
+          "term": "Renforcement négatif",
+          "simple": "Ce n'est pas une punition ! C'est quand vous évitez quelque chose, que vous vous sentez aussitôt soulagé — et que le cerveau grave dans le marbre : « Fuir, c'est génial, on recommence ! ».",
+          "humor": "(C'est exactement comme ça qu'un « je réfléchis et je te réponds » se transforme en un mois de silence et trois jours de honte.)"
+        },
+        {
+          "term": "Théorie de détection du signal (SDT)",
+          "simple": "Votre capacité à repérer un signal faible dépend non seulement de vos yeux ou de vos oreilles, mais aussi de votre peur de le rater.",
+          "humor": "(Quand on attend un colis, le moindre grincement d'ascenseur sonne comme une livraison personnelle sur le palier.)"
+        },
+        {
+          "term": "Reconsolidation mnésique",
+          "simple": "Chaque fois que vous ressortez un souvenir, le cerveau « réenregistre » légèrement le fichier et peut y glisser des détails dictés par votre humeur du jour.",
+          "humor": "(Voilà pourquoi le poisson sur la photo est toujours beaucoup plus modeste que dans l'histoire racontée deux ans plus tard à table.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Exemple 1 : Pourquoi la peur de téléphoner ne passe pas toute seule",
+          "text": "Vous repoussez un appel important (anxiété 7/10) en vous disant : « j'appellerai demain ». À la seconde même, l'anxiété chute à 2/10 — quel soulagement ! C'est le renforcement négatif : votre cerveau vient de toucher une prime à l'évitement. Le lendemain, la peur est montée à 8/10. La sortie : un micro-pas sans fuir (composer le numéro et lire la première phrase sur un post-it) pour montrer au cerveau que le « prédateur » n'attaque pas."
+        },
+        {
+          "title": "Exemple 2 : La règle des 20 minutes en cas d'insomnie (TCC-I), version humaine",
+          "text": "Il est 2 h 30 et vous calculez combien d'heures il vous reste avant le réveil. Mini-apocalypse mentale, et le lit devient une annexe de la salle d'angoisse. Au lieu de lutter, levez-vous, passez dans une pièce tamisée avec un livre papier sans écran — et revenez quand vos paupières pèsent vraiment. <span class=\"aside-humor\">(Non, rester les yeux fermés à recompter ses bourdes de 2017 n'est pas du repos, c'est un quart de nuit.)</span>"
+        }
+      ],
+      "footnotes": [
+        "Confusion fréquente n° 1 : L'« extinction » ne gomme pas l'ancienne peur ; elle écrit par-dessus une nouvelle règle « ici, c'est sûr ». Voilà pourquoi, lors d'un gros stress, les vieux réflexes reviennent parfois « passer une tête » — ce n'est pas un retour à zéro.",
+        "Confusion fréquente n° 2 : La procrastination n'est ni un défaut de caractère ni de la « paresse ». C'est une ruse du cerveau pour fuir illico l'ennui, l'incertitude ou la peur de mal faire."
+      ]
+    },
+    "script": "[SCRIPT POUR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 1, ~4 MIN.]\n\nThème : Comment le cerveau construit la réalité, apprend l'évitement et trompe la mémoire.\n\n[Introduction — 0:00–0:40]\nAujourd'hui, nous posons les fondations de la psychologie scientifique : pourquoi notre expérience personnelle nous induit si souvent en erreur, et pourquoi le clinicien doit maîtriser la méthodologie expérimentale, les lois de l'apprentissage et l'architecture de la mémoire.\n\n[Bloc 1. Corrélation et validité — 0:40–1:40]\nLe filtre essentiel de la pensée scientifique consiste à distinguer le lien de la cause. Si le stress corrèle avec l'insomnie, cela ne signifie pas que le stress en est la seule cause : une causalité inverse ou une troisième variable est possible. En clinique, même piège : une amélioration après une intervention sans groupe témoin peut simplement relever d'une régression vers la moyenne ou d'un effet placebo.\n\n[Bloc 2. Pourquoi la peur ne passe pas toute seule — 1:40–2:50]\nLa clé des troubles anxieux tient à l'alliance du conditionnement classique et du conditionnement opérant. D'abord, une situation neutre s'associe à l'anxiété. Ensuite, la personne l'évite et ressent un soulagement immédiat. C'est le renforcement négatif : le cerveau apprend que le salut réside dans la fuite. L'extinction de la peur n'efface pas l'ancienne trace, elle bâtit une nouvelle connexion inhibitrice — mais seulement si l'on s'expose à la situation sans éviter.\n\n[Bloc 3. La mémoire comme reconstruction — 2:50–4:00]\nNous ne filmons pas notre vie avec une caméra. En cas de manque de sommeil ou de multitâche, l'encodage déraille, et à chaque rappel le souvenir est réécrit sous l'influence de nos émotions actuelles. L'heuristique de disponibilité et le biais de confirmation complètent le tableau : le cerveau cherche activement des preuves de ce qu'il croit déjà. Voilà pourquoi la psychologie fondée sur les preuves s'appuie non sur l'intuition, mais sur des hypothèses vérifiables."
+  },
+  {
+    "id": "m2",
+    "num": "Module 2",
+    "shortTitle": "Neurosciences, développement et psychologie sociale",
+    "title": "Bases biologiques du comportement, psychologie du développement et psychologie sociale",
+    "duration": "18–22 heures",
+    "languages": "EN",
+    "goal": "Relier la neurobiologie cellulaire et systémique (plasticité synaptique, régulation limbique et autonome) aux trajectoires développementales (attachement, maturation cognitive, crises identitaires) et aux mécanismes d'influence sociale.",
+    "sources": [
+      {
+        "title": "UTHealth Houston: Neuroscience Online",
+        "format": "Manuel universitaire en ligne en libre accès",
+        "url": "https://nba.uth.tmc.edu/neuroscience/",
+        "note": "Alternative académique en libre accès à Kandel (Principles of Neural Science, parties I, IX)."
+      },
+      {
+        "title": "Kandel et al. — Principles of Neural Science",
+        "format": "Recherche / emprunt Internet Archive / Open Library",
+        "url": "https://archive.org/search.php?query=Principles%20of%20neural%20science%20Kandel",
+        "note": "Repères : partie I (neurobiologie du comportement), partie IX (émotions, mémoire, fonctions supérieures)."
+      },
+      {
+        "title": "OpenStax: Lifespan Development",
+        "format": "Manuel en ligne en libre accès",
+        "url": "https://openstax.org/books/lifespan-development/pages/1-what-does-psychology-say",
+        "note": "Alternative libre à Craig & Baucum. Voir aussi le chapitre synthétique dans Psychology 2e : https://openstax.org/books/psychology-2e/pages/9-1-what-is-lifespan-development"
+      },
+      {
+        "title": "BCcampus: Principles of Social Psychology",
+        "format": "Manuel en ligne en libre accès (Pressbooks, CC BY-NC-SA)",
+        "url": "https://opentextbc.ca/socialpsychology/",
+        "note": "Alternative libre à Aronson (The Social Animal, ch. 1–4) : attribution, dissonance, conformisme."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m2_1",
+        "text": "Neuroscience Online → Section Cellular & Molecular Neurobiology",
+        "detail": "Potentiel de membrane, potentiel d'action, transmission synaptique, principaux neurotransmetteurs."
+      },
+      {
+        "id": "m2_2",
+        "text": "Neuroscience Online → Section Homeostasis & Higher Brain Functions",
+        "detail": "Hypothalamus, système nerveux autonome (sympathique/parasympathique), système limbique et mémoire."
+      },
+      {
+        "id": "m2_3",
+        "text": "OpenStax Lifespan Development → Du début de l'enfance à l'âge adulte",
+        "detail": "Styles d'attachement (Bowlby/Ainsworth), stades de Piaget et crises psychosociales d'Erikson."
+      },
+      {
+        "id": "m2_4",
+        "text": "Principles of Social Psychology → Social Cognition & Attitudes",
+        "detail": "Erreur fondamentale d'attribution, dissonance cognitive (Festinger), changement d'attitude."
+      },
+      {
+        "id": "m2_5",
+        "text": "Principles of Social Psychology → Social Influence & Conformity",
+        "detail": "Influence normative et informationnelle, expériences d'Asch et de Milgram, pensée de groupe."
+      },
+      {
+        "id": "m2_6",
+        "text": "Travaux pratiques : Communication dans le couple et conflit constructif",
+        "detail": "Les 4 schémas destructeurs et leurs antidotes (Gottman), la demande en 4 étapes (CNV), les limites."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. Neurobiologie de la régulation et plasticité",
+        "body": "Les processus psychiques s'appuient sur des réseaux neuronaux distribués. La plasticité synaptique (potentialisation et dépression à long terme, LTP/LTD) est le corrélat cellulaire de l'apprentissage et de la mémoire. Dans la régulation émotionnelle et la réponse au stress, un rôle central revient à l'interaction entre le cortex préfrontal (contrôle inhibiteur, évaluation des conséquences), l'amygdale (détection de la saillance et de la menace) et l'axe hypothalamo-hypophyso-surrénalien (HPA).",
+        "bullets": [
+          "<strong>Système nerveux autonome (SNA) :</strong> la branche sympathique mobilise l'énergie (réponse « lutte ou fuite »), tandis que la branche parasympathique (principalement via le nerf vague, n. vagus) assure la récupération, la digestion et la base physiologique de l'excitation sexuelle.",
+          "<strong>Neurotransmetteurs clés :</strong> glutamate (principale excitation), GABA (principale inhibition), dopamine (apprentissage par erreur de prédiction de la récompense et motivation), sérotonine (régulation de l'humeur, du sommeil et inhibition de la réponse sexuelle lors d'une transmission sérotoninergique accrue sous ISRS — principalement via les récepteurs 5-HT₂A/2C qui freinent l'activation dopaminergique), noradrénaline (éveil et focalisation sur la menace)."
+        ]
+      },
+      {
+        "heading": "2. Développement tout au long de la vie (Lifespan)",
+        "body": "Le développement n'est pas linéaire ; il résulte d'une interaction permanente entre génétique, environnement et périodes critiques ou sensibles.",
+        "bullets": [
+          "<strong>Théorie de l'attachement (Bowlby, Ainsworth ; Main & Solomon) :</strong> les expériences précoces avec la figure d'attachement façonnent des « modèles internes opérants » de soi et des autres. Ainsworth a identifié 3 styles de base (sécure, anxieux-ambivalent, évitant) ; le quatrième — <em>désorganisé</em> — a été décrit par la suite par Mary Main et Judith Solomon (1986).",
+          "<strong>Développement cognitif (Piaget) et Vygotski :</strong> passage des schèmes sensorimoteurs aux opérations formelles ; zone proximale de développement (intériorisation des fonctions sociales).",
+          "<strong>Adolescence :</strong> la maturation asynchrone du système limbique (sensibilité à la récompense et à l'approbation sociale) et du cortex préfrontal (contrôle cognitif) explique la prise de risque accrue."
+        ]
+      },
+      {
+        "heading": "3. Cognition sociale et influence",
+        "body": "Nous sous-estimons systématiquement le poids de la situation au profit des dispositions personnelles (erreur fondamentale d'attribution). La dissonance cognitive naît d'une contradiction entre une attitude et un acte, et pousse à la rationalisation. L'influence sociale emprunte deux voies : informationnelle (se fier au groupe dans l'incertitude) et normative (crainte du rejet).",
+        "bullets": [
+          "<strong>Effet du témoin :</strong> la diffusion de responsabilité réduit la probabilité d'aide dans une foule.",
+          "<strong>Facilitation et inhibition sociales :</strong> la présence d'autrui améliore l'exécution des tâches simples ou bien maîtrisées et dégrade celle des tâches complexes ou nouvelles."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Comment la maturation asynchrone du cerveau explique-t-elle la prise de risque accrue chez les adolescents en présence de leurs pairs ?",
+        "options": [
+          "Les adolescents sont totalement dépourvus d'amygdale",
+          "Le système limbique de récompense mûrit plus tôt que le contrôle inhibiteur préfrontal, ce qui amplifie la sensibilité à l'approbation sociale",
+          "Le taux de dopamine baisse dans l'ensemble du SNC",
+          "La potentialisation à long terme hippocampique est détruite"
+        ],
+        "correct": 1,
+        "explanation": "Le modèle des doubles systèmes montre que la forte réactivité du striatum ventral / du système limbique devance la myélinisation et la maturité fonctionnelle du cortex préfrontal."
+      },
+      {
+        "q": "Pourquoi une personne ayant pris une décision difficile et irréversible a-t-elle tendance à surestimer ensuite les avantages de l'option choisie ?",
+        "options": [
+          "En raison d'une baisse du tonus parasympathique",
+          "Pour réduire la dissonance cognitive : la rationalisation atténue l'inconfort psychologique lié au décalage entre le choix et les doutes persistants",
+          "À cause de l'erreur fondamentale d'attribution",
+          "Par conformisme informationnel"
+        ],
+        "correct": 1,
+        "explanation": "Selon Festinger, une dissonance post-décisionnelle apparaît après un choix ; réévaluer les alternatives est un moyen rapide de restaurer la cohérence interne."
+      },
+      {
+        "q": "Quel basculement physiologique est déterminant pour comprendre le lien entre anxiété et fonctions somatiques et sexuelles ?",
+        "options": [
+          "Une hausse du GABA et du tonus parasympathique",
+          "Une dominance de l'activation sympathique et de l'axe HPA, qui inhibe les processus de récupération et d'excitation médiés par le parasympathique",
+          "Une diminution de l'activité de l'amygdale",
+          "Une augmentation de la sécrétion de mélatonine"
+        ],
+        "correct": 1,
+        "explanation": "L'hypertonus sympathique (cortisol, catécholamines) place l'organisme en mode défensif, en compétition physiologique directe avec la réponse parasympathique de repos et d'excitation."
+      }
+    ],
+    "reflection": {
+      "title": "Exercice pratique : Carte des attributions et déclencheurs du SNA",
+      "prompt": "Repensez à une situation conflictuelle de la semaine écoulée. (1) Notez votre première attribution automatique concernant le comportement de l'autre (personnalité vs situation). (2) Trouvez au moins 3 causes situationnelles plausibles que vous aviez négligées. (3) Repérez les marqueurs corporels de votre activation sympathique à ce moment-là (pouls, respiration, tension) et l'action qui vous a aidé à rebasculer vers le mode parasympathique."
+    },
+    "clinicalCase": {
+      "scenario": "Une femme de 31 ans enchaîne les relations avec des partenaires émotionnellement indisponibles et réagit par une panique intense au moindre délai de réponse par message. Son histoire révèle des soins parentaux imprévisibles durant l'enfance. Elle est convaincue d'être « tout simplement trop exigeante par nature ».",
+      "question": "Comment intégrer les données sur l'attachement, la neurobiologie de la menace et l'attribution dans ce cas ?",
+      "answer": "<strong>Analyse de référence :</strong> L'imprévisibilité de la figure d'attachement a façonné un <em>modèle interne opérant anxieux-ambivalent</em> et une hypersensibilité du système de détection de la menace (amygdale/SNA). Le silence du partenaire est interprété comme un signal de rejet, déclenchant une anxiété sympathique et des comportements de protestation. La croyance « je suis trop exigeante » constitue une <em>attribution interne dispositionnelle</em> qui occulte le rôle du contexte et de l'apprentissage. Le travail repose sur la régulation du SNA, la vérification de la réalité et l'expérience progressive d'une communication fiable et prévisible."
+    },
+    "readings": [
+      {
+        "title": "Plasticité synaptique, SNA et neurobiologie du stress",
+        "source": "UTHealth Houston: Neuroscience Online",
+        "readTime": "6 min",
+        "url": "https://nba.uth.tmc.edu/neuroscience/",
+        "content": "\n<h5>Du potentiel d'action au réseau neuronal</h5>\n<p>Dans un neurone, le signal circule sous forme de <strong>potentiel d'action</strong> — brève dépolarisation membranaire obéissant à la loi du « tout ou rien » dès que le seuil est atteint. Au niveau de la synapse chimique, l'influx provoque la libération d'un neurotransmetteur dans la fente synaptique ; celui-ci se fixe aux récepteurs de la membrane postsynaptique et génère un potentiel excitateur (PPSE) ou inhibiteur (PPSI).</p>\n<p>La stabilité de l'apprentissage repose sur la <strong>plasticité synaptique</strong> : une activation coordonnée et répétée renforce la connexion entre neurones (<em>potentialisation à long terme, LTP</em>), tandis qu'une désynchronisation chronique l'affaiblit (<em>LTD</em>). Ce mécanisme moléculaire sous-tend à la fois la mémoire et les changements thérapeutiques induits par la psychothérapie.</p>\n<h5>Régulation autonome : équilibre sympathique et parasympathique</h5>\n<p>L'<strong>hypothalamus</strong> intègre les signaux venus du cortex, du système limbique et du milieu intérieur pour coordonner les deux branches du système nerveux autonome :</p>\n<ul>\n  <li><strong>Branche sympathique :</strong> mobilisation des ressources (libération d'adrénaline/noradrénaline, accélération cardiaque et hausse tensionnelle, bronchodilatation, frein sur la digestion et la vasocongestion sexuelle). Adaptative face à une menace aiguë, elle épuise l'organisme lorsqu'elle devient chronique.</li>\n  <li><strong>Branche parasympathique :</strong> principalement par le nerf vague (<em>n. vagus</em>), elle assure la récupération énergétique, le ralentissement du pouls, la digestion et le socle physiologique de l'excitation sexuelle (notamment l'érection et la lubrification).</li>\n</ul>\n<h5>Axe HPA et dialogue « amygdale — cortex préfrontal »</h5>\n<p>À la perception d'une menace, l'amygdale déclenche aussitôt l'alarme et active l'axe hypothalamo-hypophyso-surrénalien (<em>HPA</em>), aboutissant à la sécrétion de cortisol. Le cortex préfrontal (en particulier ses régions ventromédianes et dorsolatérales) évalue le contexte et peut freiner l'amygdale. En cas de stress chronique ou de manque de sommeil, ce frein préfrontal faiblit : la réactivité aux stimuli neutres augmente et l'hippocampe fonctionne moins bien (la mémoire épisodique en pâtit).</p>\n<blockquote>Synthèse pédagogique réalisée à partir du cours universitaire libre Neuroscience Online (UTHealth McGovern Medical School).</blockquote>\n"
+      },
+      {
+        "title": "Attachement, développement cognitif et influence sociale",
+        "source": "OpenStax Lifespan Development & BCcampus Social Psychology",
+        "readTime": "6 min",
+        "url": "https://opentextbc.ca/socialpsychology/",
+        "content": "\n<h5>Formation des styles d'attachement et modèles opérants</h5>\n<p>John Bowlby a montré que les interactions précoces entre l'enfant et son donneur de soins principal élaborent des attentes durables quant à la disponibilité du soutien et à sa propre valeur (<em>modèles internes opérants</em>). Grâce au protocole expérimental de la « Situation étrange », Mary Ainsworth a décrit l'attachement sécure (la figure d'attachement sert de « base de sécurité »), anxieux-ambivalent (hypervigilance à la séparation face à des réponses imprévisibles) et évitant (suppression des signaux de besoin face à une indisponibilité émotionnelle). À l'âge adulte, ces modèles restent évolutifs mais continuent d'influencer la régulation de la proximité et la peur du rejet.</p>\n<h5>Trajectoire tout au long de la vie : Piaget, Vygotski et Erikson</h5>\n<p>Jean Piaget a décrit la réorganisation qualitative de la pensée — du sensorimoteur aux opérations concrètes puis formelles (par <em>assimilation</em> et <em>accommodation</em>). Lev Vygotski y a ajouté la dimension sociale : les fonctions psychiques supérieures naissent d'abord dans l'activité conjointe avec l'adulte, au sein de la <strong>zone proximale de développement</strong>, avant d'être intériorisées. Erik Erikson a étendu le développement à la vie entière à travers huit crises psychosociales — de la confiance fondamentale chez le nourrisson à l'identité à l'adolescence, la générativité à l'âge adulte et l'intégrité du moi dans la vieillesse.</p>\n<h5>Cognition sociale, attribution et dissonance</h5>\n<ul>\n  <li><strong>Erreur fondamentale d'attribution :</strong> l'observateur exagère systématiquement le rôle du caractère d'autrui et sous-estime celui de la situation, tout en attribuant ses propres faux pas aux circonstances (asymétrie acteur—observateur).</li>\n  <li><strong>Dissonance cognitive (Festinger) :</strong> le conflit entre une croyance et un acte personnel crée une tension pénible que le psychisme tente d'apaiser non seulement en changeant de comportement, mais aussi en rationalisant ou en dévalorisant les alternatives.</li>\n  <li><strong>Influence normative et informationnelle :</strong> on se conforme au groupe soit pour éviter le rejet (expériences d'Asch), soit parce qu'en situation incertaine l'avis majoritaire sert de source d'information.</li>\n</ul>\n<blockquote>Synthèse pédagogique réalisée à partir d'OpenStax Lifespan Development et du manuel libre Principles of Social Psychology (BCcampus, CC BY-NC-SA).</blockquote>\n"
+      },
+      {
+        "title": "Potentiel de membrane, expérience de Milgram et pensée de groupe",
+        "source": "UTHealth Neuroscience Online & BCcampus Social Psychology",
+        "readTime": "4 min",
+        "url": "https://opentextbc.ca/socialpsychology/",
+        "content": "\n<h5>Potentiel de repos et potentiel de membrane</h5>\n<p>Au repos, la face interne de la membrane neuronale est chargée négativement par rapport à l'extérieur (environ <strong>−70 mV</strong>). Ce <strong>potentiel de repos membranaire</strong> est maintenu par la répartition inégale des ions Na⁺ (plus concentrés à l'extérieur) et K⁺ (à l'intérieur), la perméabilité sélective des canaux ioniques et l'action de la pompe <em>Na⁺/K⁺-ATPase</em> (qui expulse 3 ions Na⁺ et fait entrer 2 ions K⁺). Lorsque la somme des entrées excitatrices dépolarise la membrane jusqu'au seuil (environ −55 mV), les canaux sodiques voltage-dépendants s'ouvrent et déclenchent le potentiel d'action.</p>\n<h5>Soumission à l'autorité et pensée de groupe</h5>\n<ul>\n  <li><strong>Expérience de Milgram (1963) :</strong> elle a illustré comment une autorité légitime, l'escalade progressive des demandes et le transfert de responsabilité vers l'« expérimentateur » amènent une proportion importante de personnes ordinaires à accomplir des actes contraires à leurs valeurs.</li>\n  <li><strong>Pensée de groupe (groupthink, I. Janis) :</strong> elle apparaît dans les groupes très soudés, soumis à un leader directif et à la pression du temps — la recherche d'unanimité étouffe l'esprit critique, les doutes sont tus et les risques sous-estimés. La prévention passe par la valorisation de la contradiction (rôle de l'« avocat du diable ») et le recours à un regard extérieur indépendant.</li>\n</ul>\n<blockquote>Synthèse pédagogique issue de UTHealth Neuroscience Online et Principles of Social Psychology (BCcampus).</blockquote>\n"
+      },
+      {
+        "title": "Travaux pratiques : Communication dans le couple, limites et sortie des disputes destructrices",
+        "source": "Recherches sur les couples (J. Gottman) & communication non violente (CNV)",
+        "readTime": "7 min",
+        "url": "https://opentextbc.ca/socialpsychology/",
+        "content": "\n<h5>Les quatre schémas de conflit destructeur et leurs antidotes (J. Gottman)</h5>\n<p>Des années de suivi longitudinal de couples ont dégagé quatre habitudes communicationnelles qui érodent systématiquement la confiance — ainsi que leurs alternatives fondées sur les preuves :</p>\n<table class=\"diff-table\">\n  <thead>\n    <tr>\n      <th>Schéma destructeur</th>\n      <th>Comment cela sonne</th>\n      <th>Antidote constructif</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td><strong>Critique</strong> (attaque personnelle)</td>\n      <td>« Tu es toujours égoïste et tu ne penses jamais à rien ! »</td>\n      <td><strong>Démarrage en douceur :</strong> « Je me sens épuisé(e) quand la vaisselle reste pour la nuit. C'est important pour moi qu'on partage ça. On s'organise ? »</td>\n    </tr>\n    <tr>\n      <td><strong>Mépris</strong> (sarcasme, yeux au ciel, supériorité)</td>\n      <td>« Ben voyons, il fallait bien s'y attendre avec toi… »</td>\n      <td><strong>Respect et reconnaissance :</strong> cultiver une gratitude régulière pour les petits gestes concrets ; renoncer aux généralisations humiliantes.</td>\n    </tr>\n    <tr>\n      <td><strong>Attitude défensive / contre-attaque</strong></td>\n      <td>« Ce n'est pas ma faute, toi aussi tu fais tout le temps… »</td>\n      <td><strong>Assumer sa part de responsabilité :</strong> « C'est vrai, je suis arrivé(e) en retard sans prévenir. La prochaine fois, je t'écrirai plus tôt. »</td>\n    </tr>\n    <tr>\n      <td><strong>Fermeture (« mur de pierre », stonewalling)</strong></td>\n      <td>Ignorer totalement l'autre et couper le contact sur fond de débordement physiologique (FC &gt; 100 bpm).</td>\n      <td><strong>Pause convenue de 20–30 min :</strong> « Là, j'ai du mal à t'écouter calmement. Je prends une pause d'une demi-heure pour souffler, et je reviens te parler à 20 h. »</td>\n    </tr>\n  </tbody>\n</table>\n<h5>Formule en quatre étapes d'une demande claire (modèle CNV)</h5>\n<ol>\n  <li><strong>Observation factuelle (sans jugement) :</strong> « Ces trois derniers soirs, nous avons dîné avec nos téléphones… »</li>\n  <li><strong>Émotion (parler de soi) :</strong> « …et je me sens seul(e) et distant(e)… »</li>\n  <li><strong>Besoin :</strong> « …parce que j'ai besoin de présence réelle et d'attention en fin de journée. »</li>\n  <li><strong>Demande concrète et réalisable :</strong> « Serais-tu d'accord pour poser le téléphone pendant 25 minutes au dîner en semaine ? »</li>\n</ol>\n<h5>La règle d'or des limites</h5>\n<p>Une limite n'est pas un ordre donné à l'autre, mais la description de <em>votre propre action</em> face à une situation inacceptable (non pas « tu n'as pas le droit de crier », mais « si la conversation tourne au cri, je l'interromps et je reviendrai quand nous pourrons parler calmement »).</p>\n<blockquote>Travaux pratiques inspirés de la psychologie sociale des relations (BCcampus) et des modèles empiriques de communication de couple.</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Sympathique vs Parasympathique",
+          "simple": "Les deux branches de votre « câblage automatique » : la première c'est « gaz, alerte, sauve qui peut ! », la seconde « expire, digère et récupère ».",
+          "humor": "(Sur le plan évolutif, le cerveau confond allègrement un tigre à dents de sabre avec un mail « on peut s'appeler 2 min ? » — et colle le même pouls par précaution.)"
+        },
+        {
+          "term": "Plasticité synaptique (LTP)",
+          "simple": "La manière cellulaire d'apprendre : plus des neurones travaillent ensemble, plus le signal file vite entre eux.",
+          "humor": "(Comme tracer un sentier dans l'herbe : la première fois on se bat avec les ronces, la centième c'est une autoroute. Pour les nouvelles habitudes, c'est pareil.)"
+        },
+        {
+          "term": "Erreur fondamentale d'attribution",
+          "simple": "La boulette des autres, c'est leur caractère (« quel goujat ! ») ; exactement la même chez nous, ce sont les circonstances (« je n'ai pas dormi et il y avait des bouchons ! »).",
+          "humor": "(Celui qui roule moins vite que moi est un escargot ; celui qui me double est un inconscient sans instinct de survie.)"
+        },
+        {
+          "term": "Dissonance cognitive",
+          "simple": "Cette petite démangeaison désagréable dans la tête quand nos actes ne collent pas avec l'image brillante et cohérente qu'on a de soi.",
+          "humor": "(Pour éviter de regretter l'achat d'un rameur hors de prix jamais utilisé, le cerveau le rebaptise solennellement « porte-manteau design ».)"
+        },
+        {
+          "term": "Stonewalling (« mur » selon Gottman)",
+          "simple": "Quand en pleine dispute quelqu'un coupe littéralement le son et s'enferme dans le silence — rarement par méchanceté, mais parce que son pouls explose et que le processeur surchauffe.",
+          "humor": "(Insister pour « tout régler tout de suite » à cet instant précis revient à cliquer quarante fois sur « actualiser » devant un ordinateur figé.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Exemple 1 : Réponse tardive par message et style d'attachement",
+          "text": "Votre partenaire ne répond pas depuis 2 heures. Une personne sécure pense : « il/elle doit être occupé(e), j'aurai des nouvelles plus tard ». Une personne au modèle anxieux déclenche aussitôt une tempête sympathique : « je le/la soule, je vais me faire larguer ! ». Connaître ce mécanisme permet d'enrayer l'emballement non en vérifiant son statut toutes les 3 minutes, mais avec trois hypothèses situationnelles (batterie à plat, réunion, au volant) et une longue expiration."
+        },
+        {
+          "title": "Exemple 2 : Antidote de dispute « Critique → Démarrage en douceur »",
+          "text": "Au lieu de « Tu n'écoutes jamais rien de ce que je dis ! », testez la formule CNV : « Quand je t'ai demandé trois fois de prévenir en cas de retard et que j'ai attendu jusqu'à 21 h (fait), j'ai été blessée et en colère (émotion), parce que j'ai besoin de prévisibilité (besoin). Peux-tu m'envoyer un court message avant 19 h ? (demande) ». <span class=\"aside-humor\">(Oui, au début ça sonne un peu comme une notice IKEA — mais au moins le meuble finit monté et personne ne dort sur le canapé.)</span>"
+        }
+      ],
+      "footnotes": [
+        "Confusion fréquente n° 1 : Les styles d'attachement ne sont pas gravés au fer rouge sur votre carte d'identité. Ils sont plastiques : dans des relations stables et prévisibles, et avec un travail sur soi, un schéma anxieux ou évitant s'assouplit sensiblement.",
+        "Confusion fréquente n° 2 : L'effet « négatif » des ISRS sur la libido n'est pas dû à un « surdosage », mais à leur mécanisme d'action normal — la hausse de sérotonine (récepteurs 5-HT₂A/2C) qui atténue légèrement l'excitation dopaminergique."
+      ]
+    },
+    "script": "[SCRIPT POUR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 2, ~4 MIN.]\n\nThème : Cerveau, développement et contexte social — les trois axes du comportement humain.\n\n[Introduction — 0:00–0:40]\nDans ce deuxième module, nous relions biologie, ontogenèse et environnement social. Le psychisme n'existe pas dans le vide : il est façonné par nos réseaux neuronaux, notre histoire d'attachement et la pression de la situation.\n\n[Bloc 1. Le frein et l'accélérateur cérébraux — 0:40–1:45]\nLe comportement dépend de l'équilibre entre le système limbique, qui évalue la menace et la récompense, et le cortex préfrontal, qui inhibe les impulsions. Sur le plan autonome, le sympathique prépare le corps à la défense, tandis que le parasympathique assure la récupération, la digestion et l'excitation physiologique. Le stress chronique fait basculer cet équilibre vers la défense — et les fonctions vitales de base en paient le prix.\n\n[Bloc 2. Développement et attachement — 1:45–2:50]\nDans l'enfance, l'expérience avec le donneur de soins se transforme en modèles internes opérants : « le monde est-il sûr ? » et « suis-je digne d'attention ? ». Ces schémas ne sont pas une condamnation, mais ils fixent notre sensibilité initiale au rejet à l'âge adulte. À l'adolescence s'ajoute une asynchronie biologique : le système de récompense tourne déjà à plein régime alors que le contrôle préfrontal termine encore sa maturation.\n\n[Bloc 3. Le poids de la situation — 2:50–4:00]\nEn psychologie sociale, l'erreur classique consiste à tout expliquer par le caractère en oubliant le contexte. La dissonance cognitive nous pousse à justifier un choix déjà fait, et l'influence normative à nous plier au groupe. Comprendre ces trois niveaux protège le clinicien des étiquettes simplistes."
+  },
+  {
+    "id": "m3",
+    "num": "Module 3",
+    "shortTitle": "Personnalité, clinique et psychiatrie",
+    "title": "Psychologie de la personnalité, psychologie clinique et diagnostic (CIM-11)",
+    "duration": "20–24 heures",
+    "languages": "EN / UA / RU",
+    "goal": "Comparer les grandes théories de la personnalité, maîtriser le principe biaxial du diagnostic psychodynamique (niveau d'organisation de la personnalité et type de caractère) et s'orienter dans la classification nosologique contemporaine CIM-11 (chapitre 06, CDDR).",
+    "sources": [
+      {
+        "title": "WHO: ICD-11 Browser (Chapter 06 — Mental disorders)",
+        "format": "Référentiel web officiel de l'OMS",
+        "url": "https://icd.who.int/browse11",
+        "note": "Classification internationale actuelle des troubles mentaux, comportementaux et neurodéveloppementaux."
+      },
+      {
+        "title": "WHO: ICD-11 Clinical Descriptions and Diagnostic Requirements (CDDR)",
+        "format": "Publication officielle de l'OMS / PDF",
+        "url": "https://www.who.int/publications/i/item/9789240077263",
+        "note": "Descriptions cliniques et exigences diagnostiques — alternative fondée sur les preuves à Tiganov (1999)."
+      },
+      {
+        "title": "Фільц О. О. / Седих К. В. — Основи психотерапії (2016)",
+        "format": "Dépôt en libre accès MEGU (DSpace, PDF direct)",
+        "url": "https://library.megu.edu.ua:9443/jspui/handle/123456789/6618",
+        "note": "Manuel universitaire ukrainien vérifié (192 p., PDF)."
+      },
+      {
+        "title": "Hall & Lindzey — Theories of Personality (3rd/4th ed.)",
+        "format": "Emprunt Internet Archive (protégé par droit d'auteur)",
+        "url": "https://archive.org/details/theoriesofperson0004hall",
+        "note": "Alternative en libre accès : LibreTexts (https://socialsci.libretexts.org/) — Kelland, Personality Theory in a Cultural Context."
+      },
+      {
+        "title": "Nancy McWilliams — Psychoanalytic Diagnosis",
+        "format": "Catalogue / emprunt Open Library (protégé par droit d'auteur)",
+        "url": "https://openlibrary.org/works/OL3466019W/Psychoanalytic_diagnosis",
+        "note": "Repères : partie I (niveaux d'organisation de la personnalité et mécanismes de défense)."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m3_1",
+        "text": "Hall & Lindzey (ou LibreTexts) → Théories psychodynamique, dispositionnelle (Big Five) et humaniste",
+        "detail": "Comparer leur conception de la motivation, de la structure du Moi et du rôle de l'inconscient."
+      },
+      {
+        "id": "m3_2",
+        "text": "McWilliams → Partie I (Niveaux d'organisation de la personnalité)",
+        "detail": "Niveaux névrotique, limite (borderline) et psychotique selon l'épreuve de réalité, l'intégration identitaire et les défenses."
+      },
+      {
+        "id": "m3_3",
+        "text": "WHO ICD-11 Browser → Chapitre 06 (principaux groupes de troubles)",
+        "detail": "Humeur, anxiété, TOC, troubles liés au stress (TSPT / TSPT complexe), troubles de la personnalité (modèle dimensionnel)."
+      },
+      {
+        "id": "m3_4",
+        "text": "WHO ICD-11 CDDR → Seuil de trouble et diagnostic différentiel",
+        "detail": "Frontières entre le normal et le pathologique, détresse cliniquement significative et altération du fonctionnement."
+      },
+      {
+        "id": "m3_5",
+        "text": "Фільц О. О. / Седих К. В. → Основи психотерапії (PDF MEGU)",
+        "detail": "Contexte clinique de la relation psychothérapeutique et limites éthiques."
+      },
+      {
+        "id": "m3_6",
+        "text": "Travaux pratiques : « Drapeaux rouges » et orientation médicale",
+        "detail": "Quand orienter vers un psychiatre, un endocrinologue, un urologue/gynécologue ou les urgences."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. Modèle dimensionnel de la personnalité dans la CIM-11",
+        "body": "Contrairement à la CIM-10 catégorielle (types rigides de troubles de la personnalité), la CIM-11 adopte une évaluation dimensionnelle. On évalue d'abord la sévérité globale de l'altération du fonctionnement de la personnalité (légère, modérée, sévère), puis, si besoin, les domaines de traits prédominants (affectivité négative, détachement, dyssocialité, désinhibition, anancastie) ainsi que le spécificateur « profil borderline » (limite).",
+        "bullets": [
+          "<strong>Avantage :</strong> moins de comorbidité artificielle et un reflet plus fidèle du spectre clinique réel.",
+          "<strong>Le chapitre 06 distingue également le TSPT complexe (TSPTc) :</strong> noyau du TSPT (reviviscence, évitement, sentiment de menace actuelle) + perturbations de l'organisation de soi (dysrégulation émotionnelle, image de soi négative, difficultés relationnelles)."
+        ]
+      },
+      {
+        "heading": "2. Niveaux d'organisation de la personnalité (selon McWilliams)",
+        "body": "Le diagnostic structurel évalue la <em>solidité de l'organisation du Moi</em>, indépendamment du type de caractère.",
+        "bullets": [
+          "<strong>Niveau névrotique :</strong> épreuve de réalité préservée ; identité intégrée et continue ; prédominance de défenses matures et secondaires (refoulement, rationalisation, intellectualisation, sublimation).",
+          "<strong>Niveau limite (borderline) :</strong> épreuve de réalité globalement préservée mais pouvant fléchir transitoirement sous stress ; <em>diffusion identitaire</em> ; défenses primitives (clivage en « tout bon / tout mauvais », identification projective, dévalorisation/idéalisation).",
+          "<strong>Niveau psychotique :</strong> altération marquée de l'épreuve de réalité (délire, hallucinations), identité fragmentée, défenses primitives (déni, retrait autistique/primitif, distorsion)."
+        ]
+      },
+      {
+        "heading": "3. Cinq principes majeurs du dépistage clinique",
+        "body": "Un symptôme psychologique ne s'interprète jamais hors du statut somatique et médicamenteux : l'hypothyroïdie mime la dépression, l'hyperthyroïdie et les arythmies miment les attaques de panique, les carences en vitamine B12 ou en fer miment l'asthénie et le ralentissement cognitif. La CIM-11 exige toujours de vérifier le critère « n'est pas mieux expliqué par une autre affection médicale, une substance ou une réaction normale au stress »."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Quelle est la principale différence entre l'approche de la CIM-11 et celle de la CIM-10 pour diagnostiquer les troubles de la personnalité ?",
+        "options": [
+          "Les troubles de la personnalité ont été totalement supprimés de la classification",
+          "Adoption d'un modèle dimensionnel : on évalue d'abord la sévérité globale de l'altération fonctionnelle, puis les domaines de traits",
+          "Le diagnostic repose uniquement sur une IRM cérébrale",
+          "L'âge minimal de diagnostic est fixé à 40 ans"
+        ],
+        "correct": 1,
+        "explanation": "La CIM-11 évalue un continuum de sévérité (léger, modéré, sévère) et des profils de traits (affectivité négative, détachement, etc.), éliminant la fragmentation catégorielle excessive."
+      },
+      {
+        "q": "Selon quel ensemble de critères le niveau limite (borderline) d'organisation de la personnalité se distingue-t-il du niveau psychotique ?",
+        "options": [
+          "Uniquement par la présence d'anxiété",
+          "Une épreuve de réalité de base préservée malgré une diffusion identitaire et du clivage (contrairement à l'altération majeure de l'épreuve de réalité dans la psychose)",
+          "Exclusivement par l'âge d'apparition des symptômes",
+          "Par l'absence totale de mécanismes de défense"
+        ],
+        "correct": 1,
+        "explanation": "Dans les deux niveaux, l'intégration identitaire et la maturité des défenses sont altérées ; le marqueur différentiel clé demeure la capacité à tester la réalité."
+      },
+      {
+        "q": "Quels trois signes supplémentaires (perturbations de l'organisation de soi) distinguent le TSPT complexe du TSPT classique dans la CIM-11 ?",
+        "options": [
+          "Délire, hallucinations, catatonie",
+          "Dysrégulation émotionnelle sévère, perception durablement négative de soi et difficultés persistantes à maintenir des relations",
+          "Hypomanie, fuite des idées, réduction du besoin de sommeil",
+          "Comptage compulsif, vérification des serrures, perfectionnisme"
+        ],
+        "correct": 1,
+        "explanation": "Le TSPT complexe associe la triade classique du TSPT aux trois domaines DSO (Disturbances in Self-Organization)."
+      }
+    ],
+    "reflection": {
+      "title": "Exercice pratique : Cartographie des mécanismes de défense",
+      "prompt": "Décrivez 3 situations stressantes récentes et analysez quelle réaction défensive vous avez mobilisée (rationalisation, intellectualisation, évitement, humour, sublimation, dévalorisation, projection, etc.). Pour chacune, précisez : (a) quelle émotion pénible elle atténuait, (b) si elle était adaptative sur le moment, et (c) quel coût à long terme implique son usage répété."
+    },
+    "clinicalCase": {
+      "scenario": "Un homme de 26 ans consulte après une série de conflits au travail pour de brusques sautes d'humeur au cours d'une même journée (de l'admiration pour son manager à la rage), un sentiment de « vide intérieur », la peur d'être rejeté et des dépenses impulsives. Il n'existe ni hallucinations, ni délire, ni épisodes soutenus de manie ou d'hypomanie sur plusieurs jours.",
+      "question": "Quelles hypothèses diagnostiques et quels niveaux d'évaluation envisager dans le cadre de la CIM-11 et du diagnostic structurel ?",
+      "answer": "<strong>Analyse de référence :</strong> Dans la CIM-11, il convient de différencier un <em>trouble de la personnalité avec profil borderline</em> d'un <em>trouble bipolaire</em> (indice clé : les variations sont ici réactives et durent quelques heures face à des déclencheurs relationnels, non des phases autonomes de plusieurs jours) ainsi que d'un <em>TSPT complexe</em> (explorer les antécédents traumatiques). Au niveau structurel (McWilliams), le tableau correspond à une <em>organisation limite</em> : épreuve de réalité préservée, diffusion identitaire (« vide »), défenses primitives (clivage, idéalisation/dévalorisation). Il faut aussi écarter un usage de substances psychoactives et des causes somatiques."
+    },
+    "readings": [
+      {
+        "title": "Diagnostic contemporain : CIM-11 (CDDR), seuil du trouble et TSPT complexe",
+        "source": "WHO ICD-11 Browser & CDDR (2024)",
+        "readTime": "6 min",
+        "url": "https://www.who.int/publications/i/item/9789240077263",
+        "content": "\n<h5>Logique des descriptions cliniques et exigences diagnostiques (CDDR)</h5>\n<p>Le guide de l'OMS <strong>ICD-11 CDDR</strong> vise un diagnostic clinique fiable et reproductible d'une culture à l'autre. Pour chaque trouble, il définit : (1) les <em>caractéristiques essentielles obligatoires</em>, (2) la <em>frontière avec la norme</em> (durée, fréquence, détresse cliniquement significative ou altération du fonctionnement social/professionnel), (3) le <em>diagnostic différentiel</em> et (4) les variations culturelles et développementales.</p>\n<p>Le principal rempart contre le surdiagnostic consiste à écarter les situations où les symptômes s'expliquent entièrement par une réaction normale à un stress aigu (le deuil, par exemple), une affection somatique (troubles endocriniens, neurologie, carences) ou l'effet de substances psychoactives et de médicaments.</p>\n<h5>Modèle dimensionnel des troubles de la personnalité</h5>\n<p>La CIM-11 abandonne le découpage rigide en « types » séparés (paranoïaque, schizoïde, histrionique, etc.) au profit d'une évaluation en deux temps :</p>\n<ol>\n  <li><strong>Sévérité globale de l'altération du fonctionnement de la personnalité :</strong> légère, modérée ou sévère — selon la cohérence de l'image de soi, l'estime de soi, la régulation émotionnelle et la capacité à nouer des relations réciproques durables.</li>\n  <li><strong>Profil de traits (le cas échéant) :</strong> affectivité négative, détachement, dyssocialité, désinhibition, anancastie — avec un spécificateur distinct, le <em>profil borderline</em> (peur de l'abandon, instabilité identitaire, impulsivité, tempêtes affectives).</li>\n</ol>\n<h5>TSPT et TSPT complexe (TSPTc)</h5>\n<p>Le TSPT classique regroupe l'exposition à un événement traumatique, la reviviscence au présent (flashbacks, cauchemars), l'évitement des rappels et le sentiment persistant de menace actuelle. Le <strong>TSPT complexe</strong> apparaît généralement après un traumatisme prolongé ou répété auquel il était difficile d'échapper (violences, captivité, négligence chronique dans l'enfance), et ajoute au noyau du TSPT trois <em>perturbations de l'organisation de soi (DSO)</em> : dysrégulation émotionnelle sévère, image de soi durablement négative empreinte de honte ou d'indignité, et difficultés persistantes à maintenir la proximité relationnelle.</p>\n<blockquote>Synthèse pédagogique réalisée à partir du guide officiel de l'OMS ICD-11 CDDR et du navigateur CIM-11 (chapitre 06).</blockquote>\n"
+      },
+      {
+        "title": "Approche structurelle : niveaux d'organisation de la personnalité et mécanismes de défense",
+        "source": "LibreTexts Personality Theory & McWilliams (repère)",
+        "readTime": "5 min",
+        "url": "https://socialsci.libretexts.org/",
+        "content": "\n<h5>Pourquoi adjoindre un diagnostic structurel à la CIM-11 ?</h5>\n<p>Le diagnostic nosologique répond à la question <em>« quels symptômes présente le patient ? »</em>, tandis que l'évaluation structurelle (issue de la tradition psychodynamique de N. McWilliams et O. Kernberg) répond à <em>« quelles sont les ressources du Moi et quelle est la solidité de l'organisation de la personnalité ? »</em>. Deux personnes présentant le même symptôme anxieux peuvent nécessiter une profondeur et un rythme thérapeutiques très différents.</p>\n<h5>Les trois axes de l'évaluation structurelle</h5>\n<ul>\n  <li><strong>Épreuve de réalité :</strong> capacité à distinguer les fantasmes et impulsions internes de la réalité extérieure et à partager une perception cohérente des lois sociales de base.</li>\n  <li><strong>Intégration identitaire :</strong> perception de soi et d'autrui comme des personnes entières, réunissant qualités et limites (à l'opposé d'une image fragmentée « tantôt génie, tantôt bon à rien »).</li>\n  <li><strong>Niveau des mécanismes de défense :</strong> prédominance de défenses <em>primaires/primitives</em> (déni, clivage, contrôle omnipotent, identification projective, dissociation), qui altèrent la frontière entre le Moi et le monde extérieur, ou <em>secondaires/matures</em> (refoulement, intellectualisation, rationalisation, humour, sublimation), opérant principalement à l'intérieur des limites du Moi.</li>\n</ul>\n<h5>Conséquences thérapeutiques</h5>\n<p>Au <strong>niveau névrotique</strong> (réalité intacte, identité cohérente, défenses matures), la TCC structurée comme la thérapie analytique exploratoire fonctionnent bien. Au <strong>niveau limite (borderline)</strong>, il faut un cadre ferme, une validation émotionnelle, une bonne tolérance du thérapeute aux oscillations affectives et des compétences de régulation (comme en TCD). Au <strong>niveau psychotique</strong> (épreuve de réalité altérée), la priorité va à la thérapie de soutien, à la sécurité, au réancrage dans la réalité et à un suivi psychiatrique indispensable.</p>\n<blockquote>Synthèse conceptuelle réalisée à partir de LibreTexts (Personality Theory in a Cultural Context) et du modèle classique du diagnostic structurel (repère : McWilliams, Psychoanalytic Diagnosis, partie I).</blockquote>\n"
+      },
+      {
+        "title": "Comparaison des théories de la personnalité (Big Five, psychodynamique, humanisme) et cadre éthique",
+        "source": "LibreTexts Personality Theory & Фільц / Седих «Основи психотерапії» (2016)",
+        "readTime": "5 min",
+        "url": "https://library.megu.edu.ua:9443/jspui/handle/123456789/6618",
+        "content": "\n<h5>Trois approches classiques de la structure de la personnalité</h5>\n<ul>\n  <li><strong>Théories psychodynamiques (Freud, Jung, Adler) :</strong> elles mettent l'accent sur les conflits inconscients et les expériences précoces. <em>Freud</em> a formalisé le Ça/Moi/Surmoi et les stades psychosexuels ; <em>Jung</em>, l'inconscient collectif, les archétypes et l'individuation ; <em>Adler</em>, le sentiment d'infériorité, la compensation et l'intérêt social.</li>\n  <li><strong>Modèle dispositionnel Big Five (OCEAN) :</strong> taxonomie empirique des traits stables — Ouverture à l'expérience (Openness), Conscienciosité (Conscientiousness), Extraversion (Extraversion), Agréabilité (Agreeableness) et Névrosisme (Neuroticism). Il correspond directement aux domaines cliniques de la CIM-11 (un névrosisme élevé ↔ affectivité négative).</li>\n  <li><strong>Approche humaniste (Rogers, Maslow) :</strong> elle conçoit l'être humain comme un sujet animé par une tendance à l'actualisation de soi ; la détresse naît de l'incongruence entre le Moi réel et les conditions de valeur imposées par l'environnement.</li>\n</ul>\n<h5>Contact thérapeutique et limites éthiques (Filtz / Sedykh)</h5>\n<p>Dans le manuel universitaire ukrainien <em>« Основи психотерапії »</em> (dir. K. V. Sedykh et O. O. Filtz, MEGU), la sécurité du processus psychothérapeutique repose sur quatre piliers : la <strong>confidentialité</strong> (avec des exceptions clairement énoncées en cas de danger vital), le <strong>consentement éclairé</strong>, un <strong>cadre thérapeutique clair</strong> (horaires, fréquence, honoraires, interdiction des relations doubles) et les <strong>limites de compétence</strong> (supervision obligatoire et orientation médicale lorsqu'il existe des indications somatiques ou psychiatriques).</p>\n<blockquote>Synthèse pédagogique réalisée à partir de LibreTexts (Kelland) et du manuel libre de O. O. Filtz / K. V. Sedykh (DSpace MEGU, PDF).</blockquote>\n"
+      },
+      {
+        "title": "Travaux pratiques : « Drapeaux rouges » et orientation — quand l'auto-assistance ne suffit plus",
+        "source": "WHO ICD-11 CDDR & triage clinique de sécurité",
+        "readTime": "6 min",
+        "url": "https://www.who.int/publications/i/item/9789240077263",
+        "content": "\n<h5>Pourquoi connaître les limites de l'auto-assistance</h5>\n<p>La littératie psychologique implique de savoir quand s'arrêter et faire appel à un spécialiste qualifié. Retarder la prise en charge d'une affection biologique ou psychiatrique aiguë prolonge non seulement la souffrance, mais peut mettre en danger.</p>\n<h5>Tableau d'orientation clinique</h5>\n<table class=\"diff-table\">\n  <thead>\n    <tr>\n      <th>Signes / « drapeaux rouges »</th>\n      <th>Quel spécialiste consulter en priorité</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td><strong>Idées suicidaires avec plan ou intention</strong>, psychose aiguë (voix, délire, perte de contact avec la réalité), danger pour soi ou pour autrui.</td>\n      <td><strong>Urgences / psychiatre immédiatement</strong> (service d'urgences psychiatriques, ligne d'écoute de crise de votre pays).</td>\n    </tr>\n    <tr>\n      <td>Humeur durablement basse, perte de plaisir, troubles du sommeil/de l'appétit et désespoir depuis <strong>≥ 2 semaines</strong> ; épisodes de manie/hypomanie (regain d'énergie sur plusieurs jours sans besoin de dormir) ; anxiété sévère ou TOC entravant la vie quotidienne.</td>\n      <td><strong>Médecin psychiatre + psychothérapeute fondé sur les preuves</strong> (l'association pharmacothérapie + psychothérapie est souvent optimale).</td>\n    </tr>\n    <tr>\n      <td>Fatigue, somnolence, prise/perte de poids rapide, palpitations, tremblements, intolérance au chaud/froid, chute de cheveux, cycles perturbés ou baisse de libido.</td>\n      <td><strong>Médecin généraliste / endocrinologue</strong> (bilan de base : TSH/thyroïde, NFS, ferritine/fer, B12, vitamine D, glycémie/HbA1c, et sur indication hormones sexuelles et prolactine).</td>\n    </tr>\n    <tr>\n      <td>Dysfonction érectile avec disparition des érections matinales, douleur lors des rapports, brûlures, spasmes, pertes anormales, saignements.</td>\n      <td><strong>Urologue-andrologue / gynécologue</strong> (examen clinique, évaluation des risques vasculaires/endocriniens, exclusion d'infections ou dermatoses) puis, si nécessaire, sexothérapeute.</td>\n    </tr>\n    <tr>\n      <td>Consommation d'alcool ou de substances psychoactives, perte de contrôle, sevrage, « automédication » de l'anxiété par des substances.</td>\n      <td><strong>Médecin addictologue / psychiatre addictologue</strong> (un arrêt brutal et non supervisé de l'alcool ou des benzodiazépines peut engager le pronostic vital).</td>\n    </tr>\n    <tr>\n      <td>Difficultés relationnelles, procrastination, estime de soi, anxiété modérée, quête de sens avec un fonctionnement de base préservé.</td>\n      <td><strong>Psychologue / psychothérapeute</strong> à la formation transparente et régulièrement supervisé (avec les compétences développées dans ce cours).</td>\n    </tr>\n  </tbody>\n</table>\n<h5>Comment vérifier la compétence d'un psychothérapeute dès la 1re séance</h5>\n<ul>\n  <li>Il nomme clairement son approche et ses limites, sans promettre « 100 % de garantie en 1 séance ».</li>\n  <li>Il explicite le cadre, la confidentialité, un plan indicatif et les critères permettant d'évaluer si la thérapie aide.</li>\n  <li>En cas de doute somatique ou de symptomatologie sévère, il recommande sereinement un avis médical au lieu d'en dissuader.</li>\n</ul>\n<blockquote>Aide-mémoire de sécurité clinique fondé sur les principes du diagnostic différentiel de l'OMS (ICD-11 CDDR).</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Modèle dimensionnel (CIM-11)",
+          "simple": "Au lieu d'étiquettes rigides « vous êtes type A ou type B », les cliniciens évaluent à quel point le fonctionnement est difficile et quels traits dominent.",
+          "humor": "(Pas « tu es un carré bleu », mais « aujourd'hui la luminosité est à 70 % et le contraste est poussé à fond sur l'anxiété ».)"
+        },
+        {
+          "term": "Épreuve de réalité",
+          "simple": "La capacité à distinguer avec assurance ce qui se passe vraiment dehors de ce qui relève de mes fantasmes, de mes peurs ou d'hallucinations.",
+          "humor": "(Avoir peur d'une pensée « et si on me virait ? » — anxiété banale ; entendre le grille-pain vous ordonner de démissionner — rendez-vous express chez le psychiatre.)"
+        },
+        {
+          "term": "Diffusion identitaire",
+          "simple": "Un sentiment de soi instable : tantôt « je suis génial », tantôt « je suis nul », avec du mal à cerner ses valeurs et ses repères sans le miroir d'autrui.",
+          "humor": "(Comme s'il n'y avait pas de playlist principale dans la tête — juste un mode aléatoire fait de morceaux empruntés aux autres.)"
+        },
+        {
+          "term": "Clivage (splitting)",
+          "simple": "Un filtre défensif « tout parfait / tout affreux » qui empêche de tenir ensemble l'idée qu'une même personne puisse être à la fois bienveillante et agacée.",
+          "humor": "(Le matin, le partenaire est un saint ; le soir, il n'a pas sorti les poubelles — « en fait on est de parfaits inconnus ».)"
+        },
+        {
+          "term": "Comorbidité",
+          "simple": "La présence simultanée de deux troubles chez une même personne (par exemple anxiété + dépression, ou insomnie + migraine).",
+          "humor": "(Les ennuis font rarement la queue poliment et préfèrent venir en duo — mieux vaut traiter d'abord le principal plutôt que de bricoler au hasard.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Exemple 1 : Variation d'humeur réactive vs phase bipolaire",
+          "text": "À midi, votre responsable vous félicite — vous planez ; le soir, une amie répond sèchement par message — tout s'effondre et vous voulez tout plaquer. Ce sont des montagnes russes <em>réactives</em> (quelques heures, liées à un déclencheur externe) — plus proches de la dysrégulation émotionnelle / du profil borderline. Dans le trouble bipolaire, les phases durent <em>des jours et des semaines</em> de manière presque autonome, avec un changement net d'énergie et du besoin de sommeil."
+        },
+        {
+          "title": "Exemple 2 : Quand la « psychologie » est en réalité la thyroïde",
+          "text": "Quelqu'un fouille ses traumatismes d'enfance pendant six mois pour cause d'apathie, de somnolence et de prise de poids — et voilà que la prise de sang révèle une TSH élevée (hypothyroïdie) et une ferritine dans les chaussettes. <span class=\"aside-humor\">(La psychanalyse est formidable, mais elle ne synthétise malheureusement ni le fer ni la thyroxine.)</span> D'abord le bilan chez le généraliste/endocrinologue — ensuite les fouilles archéologiques."
+        }
+      ],
+      "footnotes": [
+        "Confusion fréquente n° 1 : Un diagnostic CIM-11 n'est ni un verdict définitif ni une « malédiction du caractère ». C'est une carte de travail qui sert à une seule chose : choisir l'aide qui fonctionne vraiment.",
+        "Confusion fréquente n° 2 : Le TSPT complexe ne résulte pas forcément d'un événement catastrophique unique (comme un accident), mais souvent d'une pression prolongée et répétée à laquelle il était impossible d'échapper."
+      ]
+    },
+    "script": "[SCRIPT POUR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 3, ~4 MIN.]\n\nThème : Comment raisonnent les cliniciens — du niveau de personnalité à la CIM-11.\n\n[Introduction — 0:00–0:40]\nDans ce troisième module, nous entrons dans le diagnostic clinique. Un bon diagnostic n'est pas une étiquette, mais une carte qui aide à choisir une stratégie de soin et à ne pas passer à côté d'une cause somatique.\n\n[Bloc 1. Deux dimensions d'évaluation — 0:40–1:50]\nIl est utile de garder à l'esprit deux regards complémentaires. Le premier est nosologique : le standard international CIM-11. Sa grande nouveauté est l'approche dimensionnelle des troubles de la personnalité, évaluant non une étiquette figée mais la sévérité de l'altération fonctionnelle et le profil de traits. La CIM-11 reconnaît également le TSPT complexe. Le second regard est structurel, selon Nancy McWilliams : niveaux névrotique, limite et psychotique d'organisation de la personnalité, différenciés par l'épreuve de réalité, la cohérence identitaire et la maturité des défenses.\n\n[Bloc 2. Exemple de différenciation — 1:50–3:00]\nUne erreur classique consiste à confondre les oscillations réactives de l'humeur du profil borderline avec un trouble bipolaire. Dans le profil borderline, l'affect bascule en quelques heures face à la peur du rejet ; dans le trouble bipolaire, surviennent des phases autonomes de plusieurs jours modifiant l'énergie et le besoin de sommeil.\n\n[Bloc 3. Règle de sécurité — 3:00–4:00]\nAvant toute interprétation psychologique, on vérifie les causes organiques et médicamenteuses : thyroïde, carences, substances et effets secondaires de médicaments peuvent imiter à la perfection une anxiété ou une dépression."
+  },
+  {
+    "id": "m4",
+    "num": "Module 4",
+    "shortTitle": "Psychothérapie et approches fondées sur les preuves",
+    "title": "Fondements de la psychothérapie et modalités fondées sur les preuves (TCC et approche existentielle)",
+    "duration": "18–22 heures",
+    "languages": "EN / UA / RU",
+    "goal": "Maîtriser le modèle cognitif et les protocoles de TCC (conceptualisation, pensées automatiques, restructuration cognitive, activation comportementale et exposition), ainsi que le champ d'application et les limites de l'approche existentielle (Yalom, MCP).",
+    "sources": [
+      {
+        "title": "NCBI Bookshelf / StatPearls: Cognitive Behavior Therapy (NBK470241)",
+        "format": "Référentiel web en libre accès évalué par les pairs",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470241/",
+        "note": "Alternative clinique libre à Beck (CBT: Basics and Beyond) et aux revues sur les thérapies fondées sur les preuves."
+      },
+      {
+        "title": "Judith Beck — Cognitive Behavior Therapy: Basics and Beyond (2nd ed.)",
+        "format": "Emprunt Internet Archive / Open Library (protégé par droit d'auteur)",
+        "url": "https://archive.org/details/cognitivebehavio0000beck",
+        "note": "Repères : ch. 1–10 (structure de séance, pensées automatiques, croyances, tâches à domicile)."
+      },
+      {
+        "title": "Irvin Yalom — Existential Psychotherapy",
+        "format": "Emprunt Internet Archive / Open Library (protégé par droit d'auteur)",
+        "url": "https://archive.org/details/existentialpsych00yalorich",
+        "note": "Repères : introduction, ch. 1 (quatre données ultimes : mort, liberté, isolement, non-sens)."
+      },
+      {
+        "title": "NCBI Bookshelf: Meaning-Centered Psychotherapy / Existential Therapy",
+        "format": "Portail en libre accès de revues cliniques",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "note": "Adaptations fondées sur les preuves des principes existentiels (MCP) et revues psychothérapeutiques."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m4_1",
+        "text": "StatPearls NBK470241 → Modèle cognitif, histoire et indications de la TCC",
+        "detail": "Interactions entre situation, pensées, émotions, physiologie et comportement dans la dépression, l'anxiété et les plaintes somatiques."
+      },
+      {
+        "id": "m4_2",
+        "text": "Beck (ou StatPearls) → Hiérarchie des cognitions",
+        "detail": "Pensées automatiques → croyances intermédiaires (règles, postulats) → croyances fondamentales (schémas) sur soi, le monde et l'avenir."
+      },
+      {
+        "id": "m4_3",
+        "text": "Beck → Techniques de restructuration cognitive et d'expériences comportementales",
+        "detail": "Dialogue socratique, recherche de preuves alternatives, activation comportementale et exposition graduée."
+      },
+      {
+        "id": "m4_4",
+        "text": "Yalom / NCBI MCP → Données existentielles ultimes",
+        "detail": "Mort, liberté et responsabilité, isolement existentiel, quête de sens (logothérapie de Frankl et MCP)."
+      },
+      {
+        "id": "m4_5",
+        "text": "Analyse comparative des modalités et facteurs communs d'efficacité",
+        "detail": "Alliance thérapeutique, structuration, mesurabilité des objectifs et adéquation du protocole au diagnostic."
+      },
+      {
+        "id": "m4_6",
+        "text": "Travaux pratiques : Compétences TCD et ACT pour les émotions aiguës",
+        "detail": "TIPP, STOP, action opposée, défusion cognitive et valeurs."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. Le modèle cognitif (A. Beck et J. Beck)",
+        "body": "Les réactions émotionnelles et comportementales sont déterminées non par la situation elle-même, mais par son interprétation subjective. La TCC clinique distingue trois niveaux de cognitions :",
+        "bullets": [
+          "<strong>Pensées automatiques :</strong> évaluations rapides et involontaires surgissant dans une situation précise (« Je vais échouer »).",
+          "<strong>Croyances intermédiaires :</strong> règles conditionnelles et postulats (« Si je ne fais pas tout parfaitement, on va me rejeter »).",
+          "<strong>Croyances fondamentales (schémas) :</strong> représentations globales profondes (souvent liées à l'impuissance, au sentiment de ne pas être aimable ou à l'indignité)."
+        ]
+      },
+      {
+        "heading": "2. Techniques de TCC fondées sur les preuves et leurs mécanismes",
+        "body": "L'efficacité de la TCC repose sur l'alliance d'interventions cognitives et comportementales testées au quotidien grâce aux tâches à domicile.",
+        "bullets": [
+          "<strong>Restructuration cognitive :</strong> traiter la pensée comme une hypothèse (preuves « pour » et « contre », explications alternatives, probabilité réelle et coût d'une catastrophe).",
+          "<strong>Activation comportementale (dans la dépression) :</strong> briser le cercle vicieux « anhédonie → passivité → baisse des renforcements → aggravation de l'humeur » en planifiant de petites actions accessibles.",
+          "<strong>Exposition (dans l'anxiété et les TOC) :</strong> contact systématique avec le stimulus redouté sans évitement ni rituels de sécurité (EPR) afin de bâtir un nouvel apprentissage inhibiteur."
+        ]
+      },
+      {
+        "heading": "3. Thérapie existentielle et Meaning-Centered Psychotherapy (MCP)",
+        "body": "Lorsque la détresse naît des limites réelles de l'existence (deuil, maladie grave, transitions d'âge, crise de sens), les techniques purement symptomatiques peuvent ne pas suffire. Yalom dégage 4 données ultimes : la <strong>mort</strong>, la <strong>liberté (responsabilité)</strong>, l'<strong>isolement existentiel</strong> et l'<strong>absence de sens prédéfini</strong>. Le pont contemporain fondé sur les preuves vers cette tradition est la <em>Meaning-Centered Psychotherapy (MCP)</em>, structurée et utilisée en oncologie et en soins palliatifs."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Quelle différence fondamentale sépare l'expérience comportementale en TCC d'une simple autosuggestion positive ?",
+        "options": [
+          "L'expérience exige la suppression totale des émotions anxieuses",
+          "La pensée est considérée comme une hypothèse vérifiable, testée dans une action réelle avec analyse du résultat concret",
+          "L'expérience comportementale ne s'applique qu'aux souvenirs d'enfance",
+          "L'autosuggestion positive impose l'usage des échelles SUDS"
+        ],
+        "correct": 1,
+        "explanation": "La TCC n'apprend pas à « penser positif » ; elle apprend à penser avec réalisme et à mettre à jour les prédictions cérébrales grâce aux données empiriques de l'expérience vécue."
+      },
+      {
+        "q": "Dans la dépression sévère, pourquoi commence-t-on souvent par l'activation comportementale plutôt que par une restructuration cognitive complexe ?",
+        "options": [
+          "Parce qu'il n'existe pas de pensées automatiques dans la dépression",
+          "Les ressources cognitives et l'énergie sont réduites ; réintroduire de petites sources de récompense et d'activité interrompt plus vite la spirale descendante et relance la motivation",
+          "L'activation comportementale dispense totalement d'alliance thérapeutique",
+          "C'est l'unique méthode pour traiter les psychoses"
+        ],
+        "correct": 1,
+        "explanation": "Dans la dépression, l'évitement et l'inaction privent de tout renforcement positif ; rétablir une structure quotidienne et des activités accessibles fonctionne même malgré l'épuisement cognitif."
+      },
+      {
+        "q": "Dans quel contexte clinique le paradigme existentiel (ou la MCP) est-il particulièrement pertinent en complément de la TCC ?",
+        "options": [
+          "Pour traiter rapidement une phobie isolée des insectes",
+          "Face à une détresse liée à des limites réelles et inévitables — maladie grave, deuil, crise de sens et confrontation à la mortalité",
+          "Pour soigner une infection bactérienne",
+          "À la place de la pharmacothérapie lors d'un épisode maniaque aigu"
+        ],
+        "correct": 1,
+        "explanation": "Une perte réelle ou un diagnostic incurable ne peut être « réfuté comme une distorsion cognitive » — le travail sur les valeurs, l'acceptation, la liberté de posture et le sens devient alors central."
+      }
+    ],
+    "reflection": {
+      "title": "Exercice pratique : Protocole des pensées automatiques (ABCDE)",
+      "prompt": "Analysez une situation désagréable selon le schéma : (A) Événement / déclencheur (uniquement des faits, sans jugement). (B) Pensée automatique + degré d'adhésion (0–100 %). (C) Émotion et intensité (0–100 %). (D) Vérification de l'hypothèse : preuves « pour », preuves « contre », pensée alternative réaliste. (E) Nouvelle intensité émotionnelle et action comportementale concrète."
+    },
+    "clinicalCase": {
+      "scenario": "Un patient de 42 ans, opéré d'un cancer (en rémission), se plaint d'une perte d'intérêt pour son travail, d'un évitement de ses bilans de contrôle et d'une pensée intrusive : « La vie n'a plus de sens, la maladie va revenir et tout réduire à néant ».",
+      "question": "Comment combiner les interventions fondées sur les preuves de la TCC et de l'approche existentielle (MCP) ?",
+      "answer": "<strong>Analyse de référence :</strong> (1) <em>Volet TCC :</em> travailler l'évitement des contrôles (renforcement négatif) et la catastrophisation (« probabilité de rechute = 100 % ») ; distinguer les actions contrôlables (suivi programmé, rythme de sommeil) de l'incertitude incontrôlable ; engager de petits pas d'activation comportementale. (2) <em>Volet existentiel (MCP) :</em> reconnaître la réalité de l'angoisse de finitude sans tenter de la banaliser ; explorer les sources de sens au présent (relations, valeurs, contribution créative, posture face à l'incertitude)."
+    },
+    "readings": [
+      {
+        "title": "Protocole clinique de TCC : conceptualisation, restructuration et exposition",
+        "source": "NCBI Bookshelf / StatPearls NBK470241",
+        "readTime": "6 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470241/",
+        "content": "\n<h5>Principes clés et structure de la thérapie</h5>\n<p>La thérapie cognitivo-comportementale (TCC), fondée par Aaron Beck et formalisée par Judith Beck, est <strong>structurée, limitée dans le temps, centrée sur le présent et collaborative</strong> (empirisme collaboratif). Thérapeute et client agissent en co-chercheurs : ils examinent quelles interprétations et stratégies comportementales entretiennent le symptôme et comment les modifier.</p>\n<p>Une séance type suit un déroulement prévisible : brève évaluation de l'humeur et de la sécurité → établissement de l'ordre du jour (agenda) → revue de la tâche à domicile → travail sur 1 ou 2 thèmes centraux (technique cognitive et/ou comportementale) → définition d'une nouvelle expérience pour la semaine → feedback.</p>\n<h5>Distorsions cognitives et dialogue socratique</h5>\n<p>Dans l'anxiété et la dépression, la pensée devient rigide et systématiquement biaisée. Les schémas les plus fréquents sont la <em>catastrophisation</em>, la <em>pensée tout-ou-rien</em>, la <em>lecture de pensée</em>, la <em>surgénéralisation</em> et le <em>raisonnement émotionnel</em> (« j'ai peur, donc je suis réellement en danger »). Au lieu de convaincre frontalement, le thérapeute recourt au questionnement socratique :</p>\n<ul>\n  <li>« Quels faits objectifs confirment cette pensée, et lesquels la contredisent ? »</li>\n  <li>« Quel est le scénario le plus probable, et pas seulement le pire ? »</li>\n  <li>« Si un ami proche vivait cette situation, que lui diriez-vous ? »</li>\n  <li>« Est-ce utile pour moi de croire cette pensée là maintenant, et quelle petite action permettrait de la vérifier ? »</li>\n</ul>\n<h5>Indications au-delà de la psychiatrie</h5>\n<p>Selon les synthèses de StatPearls (NCBI Bookshelf), la TCC dispose d'un fort niveau de preuve non seulement dans la dépression, le TAG, le trouble panique, les TOC et le TSPT, mais aussi dans la <strong>douleur chronique, l'insomnie (TCC-I), le syndrome de l'intestin irritable, la fibromyalgie et la migraine</strong> — en réduisant la catastrophisation des symptômes et en brisant le cycle de l'évitement.</p>\n<blockquote>Synthèse pédagogique réalisée à partir de la revue libre évaluée par les pairs StatPearls : Cognitive Behavior Therapy (NCBI Bookshelf, NBK470241).</blockquote>\n"
+      },
+      {
+        "title": "Données existentielles ultimes et Meaning-Centered Psychotherapy (MCP)",
+        "source": "NCBI Bookshelf (StatPearls MCP) & Yalom (repère)",
+        "readTime": "5 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "content": "\n<h5>De la philosophie à la clinique fondée sur les preuves</h5>\n<p>À côté des troubles liés à une mauvaise estimation des probabilités ou à un conditionnement d'évitement, il existe des états de <strong>détresse existentielle</strong> : démoralisation, perte de sens face à une maladie grave, confrontation à la mort, perte d'un rôle social. Irvin Yalom a systématisé quatre « données ultimes » génératrices d'angoisse fondamentale :</p>\n<ul>\n  <li><strong>La mort :</strong> conflit entre la conscience d'une fin inéluctable et le désir de continuer à vivre.</li>\n  <li><strong>La liberté :</strong> absence de scénario garanti venu de l'extérieur et pleine responsabilité de ses choix.</li>\n  <li><strong>L'isolement existentiel :</strong> séparation fondamentale de notre conscience vis-à-vis d'autrui, même dans l'attachement le plus profond.</li>\n  <li><strong>Le non-sens :</strong> nécessité de créer activement du sens dans un monde qui ne livre aucun mode d'emploi tout prêt.</li>\n</ul>\n<h5>Meaning-Centered Psychotherapy (MCP)</h5>\n<p>Pour rendre les idées existentielles testables et cliniquement reproductibles, W. Breitbart et ses collègues ont élaboré la <strong>MCP</strong> — un protocole bref et structuré inspiré de la logothérapie de Viktor Frankl. Il explore quatre sources de sens : <em>historique</em> (héritage du passé et parcours personnel), <em>attitudinale</em> (posture face aux limites impossibles à changer), <em>créative</em> (activité, responsabilité, contribution) et <em>expérientielle</em> (beauté, amour, humour, présence authentique à l'instant).</p>\n<p>La MCP montre une diminution du désespoir, de la dépression et de la souffrance existentielle en oncologie et en soins palliatifs, et s'emploie aussi en prévention du burn-out chez les soignants.</p>\n<blockquote>Synthèse conceptuelle réalisée à partir des publications libres NCBI Bookshelf (StatPearls : Meaning-Centered Psychotherapy) et du cadre des quatre données de I. Yalom.</blockquote>\n"
+      },
+      {
+        "title": "Facteurs communs d'efficacité psychothérapeutique et comparaison des modalités",
+        "source": "NCBI Bookshelf / revues fondées sur les preuves en psychothérapie",
+        "readTime": "4 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "content": "\n<h5>Pourquoi différentes écoles fonctionnent : le modèle des facteurs communs</h5>\n<p>La recherche sur les résultats psychothérapeutiques montre qu'à côté des protocoles spécifiques (exposition dans les TOC, activation comportementale dans la dépression), une part majeure de l'efficacité tient aux <strong>facteurs communs</strong> :</p>\n<ul>\n  <li><strong>Alliance thérapeutique :</strong> accord sur les objectifs, consensus sur les méthodes et lien émotionnel (confiance, empathie, sentiment de sécurité).</li>\n  <li><strong>Structuration et modèle explicatif crédible :</strong> carte intelligible pour le client expliquant pourquoi le symptôme survient et comment des étapes concrètes mènent au mieux-être.</li>\n  <li><strong>Attentes réalistes et engagement actif du client :</strong> mise à l'épreuve régulière de nouveaux comportements hors du cabinet.</li>\n</ul>\n<h5>Choisir la modalité adaptée au problème</h5>\n<p>La pratique fondée sur les preuves ne réduit pas tout à une seule méthode : en première ligne pour le trouble panique, les phobies, les TOC, l'insomnie et la dépression figurent la <strong>TCC / EPR / TCC-I</strong> ; pour le profil borderline et la dysrégulation émotionnelle chronique, la <strong>TCD</strong> (thérapie comportementale dialectique) ; pour le deuil lourd et la crise existentielle liée à la maladie, l'<strong>approche existentielle et la MCP</strong> ; pour les scénarios relationnels répétitifs, les <strong>thérapies psychodynamique et des schémas</strong>. Les critères déterminants sont le diagnostic, la mesurabilité des objectifs et les préférences d'un patient informé.</p>\n<blockquote>Synthèse pédagogique comparative réalisée à partir des revues cliniques de NCBI Bookshelf.</blockquote>\n"
+      },
+      {
+        "title": "Travaux pratiques : Régulation des émotions aiguës et acceptation (compétences TCD et ACT)",
+        "source": "Protocoles fondés sur les preuves de la 3e vague TCC (TCD de M. Linehan & ACT de S. Hayes)",
+        "readTime": "7 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470241/",
+        "content": "\n<h5>Quand la logique de la TCC ne passe plus sur le moment</h5>\n<p>Au pic d'une panique, d'une rage ou d'un désespoir aigu (détresse subjective de 8 à 10 sur 10), le cortex se « déconnecte » partiellement de la restructuration analytique. Il faut d'abord <strong>apaiser la tempête physiologique (TCD)</strong> ou <strong>cesser la lutte contre la pensée elle-même (ACT)</strong>, avant de prendre la moindre décision.</p>\n<h5>Outils TCD (thérapie comportementale dialectique) pour les crises aiguës</h5>\n<ul>\n  <li><strong>TIPP (réinitialisation d'urgence du SNA) :</strong>\n    <em>T — Temperature :</em> eau froide sur le visage / les pommettes et le contour des yeux avec apnée de 20–30 s (le réflexe d'immersion ralentit immédiatement le pouls ; prudence en cas de pathologie cardiaque).\n    <em>I — Intense exercise :</em> 3–10 minutes de marche rapide ou de squats pour métaboliser l'adrénaline.\n    <em>P — Paced breathing :</em> inspiration de 4 s, expiration plus longue de 6–8 s (active le parasympathique).\n    <em>P — Paired muscle relaxation :</em> brève contraction musculaire à l'inspiration, relâchement net à l'expiration.\n  </li>\n  <li><strong>STOP (pause avant l'action impulsive) :</strong> Stop (figez-vous) → Take a step back (prenez du recul / respirez) → Observe (que ressens-je et que se passe-t-il ?) → Proceed mindfully (agissez selon vos valeurs, pas sous l'impulsion).</li>\n  <li><strong>Action opposée (Opposite Action) :</strong> si l'émotion ne correspond pas aux faits ou si son intensité nuit à votre vie, faites l'inverse de l'impulsion (face à un évitement anxieux sans danger réel : un petit pas en avant ; face à l'isolement dépressif : une courte sortie ou prise de contact).</li>\n</ul>\n<h5>Outils ACT (thérapie d'acceptation et d'engagement)</h5>\n<ul>\n  <li><strong>Défusion cognitive (defusion) :</strong> transformer la pensée de « fait » en « événement mental ». Au lieu de <em>« Je suis un raté »</em> → <em>« Je remarque que la pensée “je suis un raté” traverse mon esprit en ce moment »</em>.</li>\n  <li><strong>Valeurs vs Objectifs :</strong> un objectif se « valide et se raye » (courir 5 km) ; une valeur est une boussole qui oriente chaque journée (prendre soin de sa santé, honnêteté, proximité).</li>\n</ul>\n<h5>Quel outil choisir selon la situation ?</h5>\n<table class=\"diff-table\">\n  <thead>\n    <tr><th>État</th><th>À utiliser en premier</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Émotion aiguë (8–10/10), envie d'« exploser » ou de fuir</td><td><strong>TCD :</strong> TIPP → STOP</td></tr>\n    <tr><td>Croyances distordues persistantes (catastrophisation, lecture de pensée)</td><td><strong>TCC :</strong> journal ABCDE et expérience comportementale</td></tr>\n    <tr><td>Pensées intrusives, douleur/perte réelle irréversible, anxiété d'incertitude</td><td><strong>ACT / MCP :</strong> défusion cognitive, acceptation, action guidée par les valeurs</td></tr>\n  </tbody>\n</table>\n<blockquote>Travaux pratiques sur les compétences fondées sur les preuves de la 3e vague cognitivo-comportementale (en complément de StatPearls NBK470241).</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Pensées automatiques",
+          "simple": "Les légendes éclair que votre esprit colle sur la réalité avant même que vous ayez eu le temps de réfléchir calmement.",
+          "humor": "(Votre tabloïd intérieur : des titres toujours criards, en majuscules, et presque jamais vérifiés.)"
+        },
+        {
+          "term": "Croyance fondamentale (schéma)",
+          "simple": "Un vieux filtre de base (« je ne suis pas assez bien », « le monde est dangereux ») à travers lequel passent toutes les nouvelles infos.",
+          "humor": "(Des lunettes vertes chaussées dans l'enfance — et vous vous étonnez sincèrement que toute la ville ait l'air verdâtre.)"
+        },
+        {
+          "term": "Activation comportementale",
+          "simple": "Le principe « d'abord une petite action, ensuite la motivation » plutôt que d'attendre l'inspiration ad vitam æternam sur le canapé.",
+          "humor": "(L'appétit vient en mangeant ; l'énergie arrive souvent à la sixième minute de marche, rarement avant d'avoir lacé ses baskets.)"
+        },
+        {
+          "term": "Défusion cognitive (ACT)",
+          "simple": "Savoir regarder <em>la</em> pensée au lieu de regarder <em>à travers</em> elle — comme une notification qui s'affiche sans qu'on soit obligé de l'ouvrir.",
+          "humor": "(Le cerveau est une station de radio qui diffuse « Panique FM » 24 h/24 : inutile de fracasser le poste, il suffit de ne pas croire chaque pub.)"
+        },
+        {
+          "term": "TIPP (TCD)",
+          "simple": "Le bouton « reset » physiologique d'un système nerveux en surchauffe (eau froide, mouvement, longue expiration, relâchement musculaire).",
+          "humor": "(On refroidit d'abord le moteur — on discutera ensuite de qui a raté la priorité au carrefour.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Exemple 1 : Restructuration cognitive sur une banale erreur au travail",
+          "text": "Une faute de frappe s'est glissée dans un mail client. Pensée automatique : « C'est fini, ils me trouvent incompétent, je vais être viré » (adhésion 85 %). Vérification des faits : 40 projets réussis cette année, et moi-même j'oublie en une seconde les coquilles des collègues. Pensée réaliste : « Petite coquille agaçante ; je corrige, ça n'efface pas ma compétence » (l'anxiété retombe de 85 % à 20 %)."
+        },
+        {
+          "title": "Exemple 2 : Pourquoi distinguer TCC, TCD et ACT",
+          "text": "Si la panique vous submerge au point d'avoir les mains qui tremblent, n'argumentez pas en syllogismes : sortez la <strong>TCD</strong> (eau fraîche sur le visage et expiration deux fois plus longue que l'inspiration). Une fois le pouls calmé, démontez la pensée avec la <strong>TCC</strong>. Et si le problème n'est pas soluble là tout de suite (maladie grave d'un proche, incertitude), appuyez-vous sur l'<strong>ACT</strong> et vos valeurs : que puis-je faire d'important aujourd'hui, même en ayant peur ? <span class=\"aside-humor\">(Marteau, tournevis et ruban adhésif sont tous excellents — chacun sur sa vis.)</span>"
+        }
+      ],
+      "footnotes": [
+        "Confusion fréquente n° 1 : La TCC, ce n'est PAS « pense positif et souris, tout ira super bien ! ». C'est « pense avec réalisme et teste les prédictions effrayantes par des expériences réelles ».",
+        "Confusion fréquente n° 2 : L'alliance thérapeutique (confiance, plan clair, sentiment d'équipe) explique une large part de la réussite — même le protocole le plus brillant patine si la personne ne se sent pas écoutée."
+      ]
+    },
+    "script": "[SCRIPT POUR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 4, ~4 MIN.]\n\nThème : Comment fonctionne la psychothérapie fondée sur les preuves — TCC et dimension existentielle.\n\n[Introduction — 0:00–0:40]\nLe quatrième module est consacré à deux leviers puissants mais distincts de la psychothérapie : le protocole cognitivo-comportemental et l'approche existentielle.\n\n[Bloc 1. Architecture de la TCC — 0:40–2:00]\nAu cœur de la TCC figurent trois niveaux de cognitions : pensées automatiques instantanées, règles intermédiaires « si — alors » et croyances fondamentales sur soi et le monde. La TCC ne vend pas de pensée positive : elle teste les pensées comme des hypothèses scientifiques, par le dialogue socratique et de vraies expériences comportementales. Dans la dépression, le levier majeur est l'activation comportementale ; dans l'anxiété, l'exposition graduée sans évitement.\n\n[Bloc 2. Limites de la logique et dimension existentielle — 2:00–3:15]\nMais toute souffrance n'est pas une erreur cognitive. Face à la maladie grave, au deuil ou à la finitude, Irvin Yalom rappelle les quatre données ultimes : mort, liberté, isolement et non-sens. En médecine contemporaine, ces idées sont opérationnalisées de façon probante dans la Meaning-Centered Psychotherapy.\n\n[Bloc 3. Intégration — 3:15–4:00]\nLe clinicien aguerri sait choisir l'outil selon la tâche : dénouer les boucles comportementales dysfonctionnelles grâce à la TCC tout en accueillant les questions profondes de valeur et de sens là où la réalité ne peut être réécrite."
+  },
+  {
+    "id": "m5",
+    "num": "Module 5",
+    "shortTitle": "Développement psychosexuel et physiologie",
+    "title": "Développement psychosexuel et physiologie de la réponse sexuelle",
+    "duration": "18–22 heures",
+    "languages": "EN / RU",
+    "goal": "Maîtriser la physiologie contemporaine de la réponse sexuelle (comparaison du modèle linéaire de Masters & Johnson, du modèle triphasique de Kaplan et du modèle circulaire de Basson), ainsi que les principes clés de la sexualité contextuelle et du modèle du double contrôle (SES/SIS).",
+    "sources": [
+      {
+        "title": "LibreTexts: Introduction to Human Sexuality (Goerling & Wolfe)",
+        "format": "Manuel en ligne en libre accès (CC BY-NC-SA 4.0)",
+        "url": "https://socialsci.libretexts.org/Bookshelves/Gender_Studies/Introduction_to_Human_Sexuality_(Goerling_and_Wolfe)",
+        "note": "Fiche également disponible dans UMN Open Textbook Library : https://open.umn.edu/textbooks/1082 (alternative à Kon et Masters & Johnson)."
+      },
+      {
+        "title": "Masters, Johnson, Kolodny — Human Sexuality (1985)",
+        "format": "Emprunt Internet Archive (protégé par droit d'auteur)",
+        "url": "https://archive.org/details/humansexuality00mast",
+        "note": "Repères : parties 1–3 (histoire, anatomie, cycle de la réponse sexuelle)."
+      },
+      {
+        "title": "PubMed Central (PMC): Dual Control Model (Bancroft & Janssen)",
+        "format": "Base en libre accès d'articles évalués par les pairs",
+        "url": "https://pmc.ncbi.nlm.nih.gov/",
+        "note": "Source scientifique originale de l'ouvrage d'Emily Nagoski : Bancroft & Janssen (2000, 2009) ; Janssen & Bancroft (2023)."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m5_1",
+        "text": "Goerling & Wolfe (LibreTexts) → Part I: Sexology, Anatomy & Sex Differentiation",
+        "detail": "Sexe biologique, différenciation sexuelle, anatomie du plancher pelvien et du complexe clitoridien."
+      },
+      {
+        "id": "m5_2",
+        "text": "Masters & Johnson → Modèle linéaire en 4 phases (EPOR)",
+        "detail": "Excitation (Excitement), plateau (Plateau), orgasme (Orgasm), résolution (Resolution) ; période réfractaire."
+      },
+      {
+        "id": "m5_3",
+        "text": "Évolution des modèles : Kaplan (DEOR) et Basson (modèle circulaire)",
+        "detail": "Distinction entre désir spontané et désir réactif (responsive) dans les relations durables."
+      },
+      {
+        "id": "m5_4",
+        "text": "Bancroft & Janssen → Modèle du double contrôle (SES / SIS)",
+        "detail": "Sensibilité individuelle des systèmes d'excitation sexuelle (« accélérateur ») et d'inhibition sexuelle (« frein »)."
+      },
+      {
+        "id": "m5_5",
+        "text": "Développement psychosexuel et contexte",
+        "detail": "Socialisation de la sexualité, non-concordance de l'excitation génitale et subjective (arousal non-concordance)."
+      },
+      {
+        "id": "m5_6",
+        "text": "Travaux pratiques : Traumatisme, honte et fenêtre de tolérance",
+        "detail": "Ancrage 5–4–3–2–1, orientation, autocompassion et consentement FRIES."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. Évolution des modèles de la réponse sexuelle",
+        "body": "Il n'existe pas de trajectoire universelle unique de la réponse sexuelle ; le clinicien s'appuie sur trois modèles qui se sont historiquement complétés :",
+        "bullets": [
+          "<strong>Masters et Johnson (1966, EPOR) :</strong> Excitation → Plateau → Orgasme → Résolution. Ce modèle décrit pour la première fois la vasocongestion et la myotonie comme mécanismes physiologiques fondamentaux.",
+          "<strong>Helen Singer Kaplan (1974–1979) :</strong> ajoute une phase distincte de <strong>Désir</strong> (Desire → Excitement → Orgasm), montrant que les troubles du désir, de l'érection et de l'orgasme relèvent de circuits neurophysiologiques différents.",
+          "<strong>Rosemary Basson (2000, modèle circulaire) :</strong> particulièrement pertinent dans les relations durables — le désir y est souvent <em>réactif</em> (il naît après le début d'une stimulation adaptée, dans un contexte de proximité émotionnelle), et non uniquement spontané."
+        ]
+      },
+      {
+        "heading": "2. Modèle du double contrôle (SES / SIS, Bancroft et Janssen)",
+        "body": "La réponse sexuelle résulte de l'équilibre dynamique entre deux systèmes centraux relativement indépendants :",
+        "bullets": [
+          "<strong>SES (Sexual Excitation System — « accélérateur ») :</strong> propension à l'activation de l'excitation face à des stimuli érotiquement pertinents.",
+          "<strong>SIS (Sexual Inhibition System — « frein ») :</strong> propension à l'inhibition de l'excitation en présence d'une menace perçue. On distingue <strong>SIS1</strong> (peur de l'échec, anxiété de performance, perfectionnisme) et <strong>SIS2</strong> (risque de conséquences : grossesse, IST, transgression morale, absence de sécurité).",
+          "<strong>Conclusion clinique :</strong> une faible excitation tient souvent non pas à un « accélérateur trop faible » (SES bas), mais à un « frein serré à fond » (SIS élevé lié au stress, à la fatigue ou à l'anxiété d'évaluation)."
+        ]
+      },
+      {
+        "heading": "3. Non-concordance de l'excitation (Arousal Non-Concordance)",
+        "body": "Le sentiment subjectif d'excitation sexuelle et la réponse génitale objective (afflux sanguin, lubrification, érection) ne corrèlent que partiellement : c'est une caractéristique normale de la régulation autonome. Comprendre ce phénomène est crucial pour apaiser l'anxiété et la honte chez les patients de tous genres (en particulier en contexte de stress ou de suites de traumatisme)."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Quelle est la différence clé entre le désir réactif (modèle de Basson) et le désir spontané ?",
+        "options": [
+          "Le désir réactif n'apparaît que sous traitement hormonal",
+          "Le désir réactif s'éveille en réponse à une stimulation adaptée déjà amorcée et à un contexte favorable, ce qui est normal — surtout dans les relations durables",
+          "Le désir réactif est classé comme trouble dans la CIM-11",
+          "Il ne s'observe qu'en cas de SIS2 élevé"
+        ],
+        "correct": 1,
+        "explanation": "De nombreux couples en bonne santé prennent à tort l'absence de désir spontané pour une pathologie, alors que le désir réactif est un mécanisme fréquent et normal de motivation sexuelle."
+      },
+      {
+        "q": "Qu'est-ce qui distingue SIS1 de SIS2 dans le modèle du double contrôle de Bancroft et Janssen ?",
+        "options": [
+          "SIS1 dépend de la testostérone, SIS2 des œstrogènes",
+          "SIS1 reflète l'inhibition liée à la peur de l'échec ou de l'évaluation sexuelle, tandis que SIS2 reflète la menace de conséquences externes (IST, grossesse non désirée, risque social)",
+          "SIS1 ne concerne que les hommes, SIS2 uniquement les femmes",
+          "Les deux facteurs amplifient l'excitation"
+        ],
+        "correct": 1,
+        "explanation": "Distinguer SIS1 (anxiété de performance / distraction) et SIS2 (menace de conséquences) permet de cibler précisément l'intervention psychothérapeutique."
+      },
+      {
+        "q": "Quelle conclusion pratique découle du phénomène de non-concordance de l'excitation ?",
+        "options": [
+          "Une réaction génitale prouve toujours le désir subjectif ou le consentement",
+          "L'absence de lubrification ou d'érection malgré le désir (et inversement une réaction génitale sous stress) reflète un réflexe autonome et n'équivaut pas au vécu subjectif",
+          "Le taux de testostérone détermine toujours linéairement le degré d'excitation",
+          "L'excitation subjective est entièrement contrôlée par le cortex sans intervention du SNA"
+        ],
+        "correct": 1,
+        "explanation": "La réponse génitale peut se déclencher par voie réflexe ; on ne peut donc juger ni du « manque d'amour » ni du « consentement » sur un seul marqueur physiologique."
+      }
+    ],
+    "reflection": {
+      "title": "Exercice pratique : Carte individuelle de l'« accélérateur » (SES) et du « frein » (SIS)",
+      "prompt": "Dressez deux colonnes : (1) Quels contextes, états corporels et signaux de sécurité activent le plus souvent votre « accélérateur » (SES) ? (2) Quels facteurs (stress, fatigue, auto-observation « spectatoring », peur des conséquences) appuient sur votre « frein » (SIS1 et SIS2) ? Formulez 2 ajustements réalistes de l'environnement qui relâcheront un frein inutile au lieu de tenter de « forcer » le désir."
+    },
+    "clinicalCase": {
+      "scenario": "Un couple marié depuis 7 ans. La femme, âgée de 34 ans, s'inquiète de « ne plus avoir spontanément envie de sexe » et se dit « cassée ». En précisant, elle explique que si le contact débute par un moment calme d'échange et de caresses sans pression, elle se laisse vite porter et éprouve plaisir et orgasme.",
+      "question": "Cette situation correspond-elle à une dysfonction sexuelle ? Sur quels modèles appuyer la psychoéducation ?",
+      "answer": "<strong>Analyse de référence :</strong> Selon la CIM-11, il n'y a pas de trouble du désir ici — il s'agit d'un <em>désir réactif</em> normal (modèle circulaire de Basson), fréquent dans les relations stables. De plus, l'autocritique (« je suis cassée ») majore le <em>SIS1</em> et entretient une boucle d'auto-observation anxieuse. Intervention : normaliser le désir réactif, alléger la pression à la « spontanéité » et aménager un contexte favorable offrant des préliminaires suffisants."
+    },
+    "readings": [
+      {
+        "title": "Anatomie, neurophysiologie de l'excitation et modèles de la réponse sexuelle",
+        "source": "LibreTexts: Introduction to Human Sexuality (Goerling & Wolfe)",
+        "readTime": "6 min",
+        "url": "https://socialsci.libretexts.org/Bookshelves/Gender_Studies/Introduction_to_Human_Sexuality_(Goerling_and_Wolfe)",
+        "content": "\n<h5>Physiologie de base : vasocongestion et myotonie</h5>\n<p>Quel que soit le sexe, le cycle physiologique de la réponse sexuelle repose sur deux processus universels : la <strong>vasocongestion</strong> (afflux accru de sang artériel et ralentissement du retour veineux, assurant l'érection pénienne, l'engorgement du complexe clitoridien interne et la transsudation/lubrification vaginale) et la <strong>myotonie</strong> (élévation progressive du tonus musculaire culminant dans les contractions rythmiques du plancher pelvien lors de l'orgasme).</p>\n<p>Fait anatomique essentiel de la sexologie contemporaine : le gland visible du clitoris n'est que la partie émergée d'un vaste organe érectile dont les piliers et bulbes entourent le vagin et l'urètre. Les stimulations indirectes et la combinaison de canaux sensoriels jouent donc un rôle clé dans l'excitation et l'orgasme.</p>\n<h5>Comparaison des trois modèles du cycle sexuel</h5>\n<ul>\n  <li><strong>Modèle linéaire de Masters et Johnson (EPOR) :</strong> décrit bien la dynamique corporelle du repos à la résolution, mais suppose que toute personne saine parcourt les mêmes phases dans le même ordre.</li>\n  <li><strong>Modèle triphasique d'Helen Singer Kaplan (DEOR) :</strong> a mis en évidence l'autonomie clinique de la phase de <em>désir</em>. Une dysfonction sexuelle peut siéger au niveau du désir, de l'excitation vasculaire ou du réflexe orgasmique — et réclamer des interventions distinctes.</li>\n  <li><strong>Modèle circulaire de Rosemary Basson :</strong> reflète la non-linéarité et le poids du contexte. La motivation à entamer un contact peut être non pas une « faim sexuelle » (désir spontané), mais un besoin de proximité, de tendresse ou de détente ; si la stimulation et le climat sont sûrs et agréables, <em>l'excitation précède le désir</em> et déclenche le désir réactif.</li>\n</ul>\n<h5>Place de l'approche sensible au traumatisme (trauma-informed)</h5>\n<p>Le manuel libre de Goerling &amp; Wolfe souligne que la santé sexuelle est indissociable du consentement éclairé, de l'autonomie corporelle et de la sécurité. Le sentiment de maîtrise et la liberté de ralentir ou de dire « stop » à tout instant abaissent l'activation défensive du SNA et améliorent directement la réponse physiologique.</p>\n<blockquote>Synthèse pédagogique réalisée à partir du manuel libre Introduction to Human Sexuality (Goerling &amp; Wolfe, LibreTexts, CC BY-NC-SA 4.0).</blockquote>\n"
+      },
+      {
+        "title": "Modèle du double contrôle (SES/SIS) et non-concordance de l'excitation",
+        "source": "PubMed Central / revues de Bancroft & Janssen (2000, 2009, 2023)",
+        "readTime": "5 min",
+        "url": "https://pmc.ncbi.nlm.nih.gov/",
+        "content": "\n<h5>L'équilibre excitation / inhibition comme trait individuel</h5>\n<p>Le modèle du double contrôle, formulé par John Bancroft et Erick Janssen et synthétisé dans leurs revues publiées dans le <em>Journal of Sex Research</em>, postule que le comportement sexuel est gouverné par deux systèmes neuronaux relativement indépendants :</p>\n<ul>\n  <li><strong>SES (Sexual Excitation System — « accélérateur ») :</strong> sensibilité aux stimuli érotiques internes (fantasmes, climat hormonal) et externes.</li>\n  <li><strong>SIS (Sexual Inhibition System — « frein ») :</strong> mécanisme protecteur adaptatif d'origine évolutive, qui coupe l'excitation sexuelle lorsque poursuivre le contact paraît dangereux, inopportun ou voué à l'échec. Les échelles psychométriques distinguent deux sous-facteurs : <strong>SIS1</strong> (peur de l'échec sexuel, anxiété d'évaluation, distractibilité) et <strong>SIS2</strong> (peur des conséquences indésirables : IST, grossesse, transgression des normes personnelles ou sociales).</li>\n</ul>\n<p>Ces dimensions suivent une distribution normale en population générale : chacun diffère naturellement dans la sensibilité de son « accélérateur » et de son « frein ». Sur le plan clinique, les difficultés surviennent surtout en cas de déséquilibre marqué : un SIS1 élevé favorise la dysfonction érectile situationnelle et les troubles de l'orgasme, tandis qu'un SES élevé couplé à un SIS2 bas augmente statistiquement les comportements sexuels impulsifs ou à risque.</p>\n<h5>Non-concordance : pourquoi corps et esprit ne sont pas toujours synchrones</h5>\n<p>Les méta-analyses montrent que la corrélation entre l'excitation subjective et la réponse génitale objective est loin d'atteindre 1 (particulièrement chez les femmes, bien que le phénomène existe chez tous les genres). La vasocongestion génitale est largement un réflexe automatique face à un <em>stimulus sexuellement pertinent</em>, non une preuve garantie de désir ou de plaisir. L'inverse est tout aussi vrai : un stress intense, le manque de sommeil ou certains médicaments peuvent supprimer l'érection ou la lubrification malgré un désir émotionnel intact.</p>\n<blockquote>Synthèse pédagogique réalisée à partir des publications évaluées par les pairs de Bancroft &amp; Janssen (2000, 2009) et Janssen &amp; Bancroft (2023), indexées sur PubMed / PMC.</blockquote>\n"
+      },
+      {
+        "title": "Différenciation sexuelle, période réfractaire et socialisation de la sexualité",
+        "source": "LibreTexts: Introduction to Human Sexuality (Goerling & Wolfe)",
+        "readTime": "4 min",
+        "url": "https://socialsci.libretexts.org/Bookshelves/Gender_Studies/Introduction_to_Human_Sexuality_(Goerling_and_Wolfe)",
+        "content": "\n<h5>Différenciation sexuelle multiniveaux</h5>\n<p>La différenciation sexuelle biologique au cours de l'embryogenèse et de la puberté traverse des étapes successives : <strong>sexe chromosomique</strong> (XX, XY et variations rares) → <strong>sexe gonadique</strong> (formation des testicules sous l'influence du gène SRY ou des ovaires) → <strong>sexe hormonal</strong> (prédominance des androgènes ou des œstrogènes/progestérone) → <strong>sexe anatomique (interne et externe)</strong>. Les variations à n'importe quelle étape donnent lieu aux variations intersexes, rappelant la complexité de la norme biologique.</p>\n<h5>La période réfractaire lors de la phase de résolution</h5>\n<p>Dans le modèle de Masters et Johnson, la phase de <em>résolution (Resolution)</em> s'accompagne d'un reflux sanguin progressif et d'une détente musculaire. Chez la majorité des hommes, après l'éjaculation survient une <strong>période réfractaire</strong> — intervalle physiologique durant lequel une nouvelle érection et un nouvel orgasme sont temporairement difficiles (sa durée varie de quelques minutes chez les plus jeunes à plusieurs heures ou un jour avec l'âge ; la hausse de prolactine y est envisagée par les neurosciences contemporaines comme l'un des corrélats ou contributeurs parmi d'autres mécanismes inhibiteurs centraux et autonomes). Chez la majorité des femmes, il n'existe pas de période réfractaire physiologique marquée, ce qui rend possibles des orgasmes multiples lorsque la stimulation reste adéquate sans hypersensibilité clitoridienne.</p>\n<h5>Socialisation de la sexualité</h5>\n<p>Au-delà de la biologie, l'expérience sexuelle se façonne par des <strong>scripts sexuels</strong> (niveaux culturel, interpersonnel et intrapsychique — Gagnon et Simon) : les normes sur le « bon » rythme, les rôles, la honte et le consentement s'intériorisent par la famille, l'école, la religion et les médias. Identifier ces scripts aide le clinicien à distinguer la norme biologique de l'anxiété socialement construite.</p>\n<blockquote>Synthèse pédagogique réalisée à partir du manuel libre Introduction to Human Sexuality (Goerling &amp; Wolfe, LibreTexts).</blockquote>\n"
+      },
+      {
+        "title": "Travaux pratiques : Traumatisme, honte toxique et « fenêtre de tolérance »",
+        "source": "Modèle de la fenêtre de tolérance (D. Siegel) & principes trauma-informed",
+        "readTime": "6 min",
+        "url": "https://socialsci.libretexts.org/Bookshelves/Gender_Studies/Introduction_to_Human_Sexuality_(Goerling_and_Wolfe)",
+        "content": "\n<h5>La « fenêtre de tolérance » (Dan Siegel)</h5>\n<p>Chacun dispose d'une zone optimale d'activation nerveuse permettant de penser clairement, de ressentir ses émotions et de rester relié à la réalité : la <strong>fenêtre de tolérance</strong>. Après un stress chronique ou un traumatisme, elle se rétrécit et l'organisme bascule plus souvent dans deux extrêmes :</p>\n<ul>\n  <li><strong>Hyperactivation (décharge sympathique) :</strong> panique, cœur qui s'emballe, colère, carapace musculaire, insomnie, sensation de menace « ici et maintenant ».</li>\n  <li><strong>Hypoactivation (déconnexion défensive) :</strong> sidération, engourdissement, brouillard mental, impression d'irréalité (déréalisation/dépersonnalisation), épuisement, envie de « disparaître ».</li>\n</ul>\n<h5>Pratiques pour revenir dans la fenêtre de tolérance</h5>\n<ul>\n  <li><strong>Technique « 5–4–3–2–1 » (ancrage sensoriel) :</strong> nommez à voix haute ou mentalement 5 objets autour de vous, 4 sensations tactiles (pieds au sol, tissu des vêtements), 3 sons, 2 odeurs, 1 goût. Cela ramène l'attention des souvenirs ou catastrophes vers l'espace physique présent.</li>\n  <li><strong>Orientation (orienting) :</strong> tournez lentement la tête, observez les coins de la pièce, repérez la porte et les fenêtres — indiquez ainsi aux structures sous-corticales qu'aucune menace physique n'est présente à cet instant.</li>\n  <li><strong>Double conscience face à un déclencheur :</strong> « Une partie de moi se souvient de cet ancien danger, mais l'autre voit la date d'aujourd'hui, ma pièce et le fait que je suis adulte et en sécurité. »</li>\n</ul>\n<h5>Honte vs culpabilité et autocompassion (K. Neff)</h5>\n<p>La <strong>culpabilité adaptative</strong> porte sur un <em>acte</em> (« j'ai fait une erreur — comment la réparer ? »). La <strong>honte toxique</strong> frappe l'<em>identité</em> (« je suis moi-même défectueux/cassé ») et paralyse le changement, notamment dans la sphère sexuelle et affective. L'autocompassion scientifique réunit trois composantes : (1) reconnaître la souffrance sans exagération ni déni, (2) se rappeler l'humanité partagée (tout le monde échoue et souffre), (3) se parler avec la bienveillance qu'on offrirait à un proche — ce qui <em>accroît</em> la responsabilité et l'élan de changement au lieu de les diminuer.</p>\n<h5>Principes du consentement éclairé (FRIES)</h5>\n<p>Un consentement sain dans l'intimité doit être : <strong>F</strong>reely given (libre, sans pression), <strong>R</strong>eversible (réversible à tout moment), <strong>I</strong>nformed (éclairé), <strong>E</strong>nthusiastic (enthousiaste/désiré) et <strong>S</strong>pecific (spécifique à l'acte en question, jamais « par défaut »).</p>\n<blockquote>Travaux pratiques fondés sur les sections trauma-informed de LibreTexts (Introduction to Human Sexuality) et les modèles cliniques de régulation face au stress et au traumatisme.</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Vasocongestion",
+          "simple": "Un simple afflux de sang vers les tissus (c'est elle qui permet l'érection, l'engorgement du complexe clitoridien et la lubrification naturelle).",
+          "humor": "(De l'hydraulique biologique — et comme toute hydraulique, elle déteste le froid, la panique et la précipitation.)"
+        },
+        {
+          "term": "Désir réactif (Basson)",
+          "simple": "Quand l'envie ne débarque pas « soudainement dans la file d'attente de la boulangerie », mais après le début de caresses agréables, calmes et rassurantes.",
+          "humor": "(Comme l'appétit devant un bon dîner : au départ vous n'aviez même pas faim, puis l'odeur d'ail et de pain chaud arrive — et vous voilà attablé.)"
+        },
+        {
+          "term": "SES et SIS (« accélérateur » et « frein »)",
+          "simple": "Deux pédales indépendantes de la réponse sexuelle : SES allume l'excitation, SIS (peur de l'échec et des conséquences) écrase le frein.",
+          "humor": "(Appuyer à fond sur l'accélérateur avec le frein à main serré à bloc est surtout le meilleur moyen de fumer l'embrayage, pas d'aller plus vite.)"
+        },
+        {
+          "term": "Non-concordance de l'excitation",
+          "simple": "Une situation normale où les réactions du corps et les sensations dans la tête ne coïncident pas à 100 %.",
+          "humor": "(Un peu comme pleurer en épluchant un oignon sans être triste : un réflexe n'est ni une émotion ni, encore moins, un consentement.)"
+        },
+        {
+          "term": "Fenêtre de tolérance",
+          "simple": "Votre couloir confortable d'activation, où vous n'êtes ni en panique (« tout brûle ! ») ni en sidération (« je ne suis plus là »).",
+          "humor": "(À l'intérieur de la fenêtre, on peut parler et apprendre ; dehors, on remet d'abord les pieds sur terre, on philosophe ensuite.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Exemple 1 : « Je n'ai plus envie de sexe, je suis cassé(e) »",
+          "text": "Un couple ensemble depuis 6 ans : travail, séries le soir, vaisselle. Le désir spontané des premiers mois s'est évaporé — la panique s'installe (« l'amour est mort ? »). Mais qu'ils partent en week-end sans ordinateur et commencent par un massage lent sans finalité obligatoire, et voilà que l'envie revient. Rien n'est « cassé » : juste un contexte épuisant (SIS élevé) combiné à un désir réactif tout à fait normal."
+        },
+        {
+          "title": "Exemple 2 : Honte vs culpabilité en français clair",
+          "text": "La culpabilité dit : « Je me suis emporté(e) et j'ai été sec(sèche) — je dois m'excuser et réparer ». La honte hurle : « Je suis une mauvaise personne, irrécupérable ! ». La honte adore la sphère sexuelle et intime parce qu'elle pousse à se cacher et à fuir la discussion. <span class=\"aside-humor\">(Contrairement à la bonne vieille conscience, la honte ne répare rien — elle éteint juste la lumière et tire le verrou.)</span>"
+        }
+      ],
+      "footnotes": [
+        "Confusion fréquente n° 1 : Le gland visible du clitoris n'est que la partie émergée de l'iceberg ; l'essentiel de l'organe érectile est interne et étroitement accolé aux parois vaginales.",
+        "Confusion fréquente n° 2 : La période réfractaire chez l'homme ne tient pas qu'à un « effet prolactine », mais à tout un orchestre de mécanismes inhibiteurs neuronaux et autonomes."
+      ]
+    },
+    "script": "[SCRIPT POUR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 5, ~4 MIN.]\n\nThème : Trois modèles de la réponse sexuelle et le système « accélérateur — frein ».\n\n[Introduction — 0:00–0:40]\nDans ce cinquième module, nous explorons la physiologie sexuelle sans mythes. La grande découverte de la sexologie contemporaine, c'est que la sexualité n'est pas un interrupteur linéaire, mais un système de régulation sensible au contexte.\n\n[Bloc 1. D'EPOR à Basson — 0:40–1:55]\nMasters et Johnson ont posé le socle physiologique : excitation, plateau, orgasme et résolution. Helen Kaplan y a ajouté une phase distincte de désir. Et Rosemary Basson a montré que, chez beaucoup de gens — surtout dans les relations durables —, le désir ne fonctionne pas de façon spontanée mais réactive : il naît en réponse à un contexte sûr et agréable déjà amorcé.\n\n[Bloc 2. Double contrôle SES/SIS — 1:55–3:05]\nLe modèle de John Bancroft et Erick Janssen compare l'excitation à une voiture. L'accélérateur, c'est le système d'excitation sexuelle, SES. Le frein, c'est le système d'inhibition, SIS : peur de l'échec (SIS1) et menace des conséquences (SIS2). Si la voiture n'avance pas, inutile d'écraser l'accélérateur — il faut d'abord lever le pied du frein.\n\n[Bloc 3. Non-concordance — 3:05–4:00]\nEnfin, réponse génitale et désir subjectif n'ont pas à coïncider à cent pour cent. Connaître cette loi allège un poids considérable d'angoisse et d'auto-accusation — et prépare l'étude clinique des dysfonctions au sixième module."
+  },
+  {
+    "id": "m6",
+    "num": "Module 6",
+    "shortTitle": "Dysfonctions et sexothérapie",
+    "title": "Dysfonctions sexuelles, diagnostic différentiel et sexothérapie",
+    "duration": "22–26 heures",
+    "languages": "EN / RU / UA",
+    "goal": "Maîtriser la différenciation fondée sur les preuves des causes organiques/médicamenteuses et psychogènes des dysfonctions sexuelles, opérationnaliser le modèle SES/SIS en thérapie, appliquer le protocole de focalisation sensorielle / Sensate Focus (I–II) et la structure de base de la sexothérapie (PLISSIT).",
+    "sources": [
+      {
+        "title": "NCBI Bookshelf / StatPearls: Erectile Dysfunction, PE, FSIAD, GPPPD",
+        "format": "Référentiel médical libre évalué par les pairs",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "note": "Diagnostic médical et pharmacologie. Note : StatPearls utilise souvent la terminologie DSM-5 (FSIAD, GPPPD) ; dans la CIM-11 (chapitre 17), les troubles du désir et de l'excitation sont distincts, et la douleur correspond au code HA20."
+      },
+      {
+        "title": "WHO: ICD-11 Browser (Conditions related to sexual health)",
+        "format": "Référentiel web officiel de l'OMS",
+        "url": "https://icd.who.int/browse11",
+        "note": "Critères diagnostiques actuels des dysfonctions sexuelles (chapitre 17 de la CIM-11)."
+      },
+      {
+        "title": "Helen Singer Kaplan — The New Sex Therapy",
+        "format": "Emprunt Internet Archive (protégé par droit d'auteur)",
+        "url": "https://archive.org/details/newsextherapyact00kapl",
+        "note": "Repères : parties I–III (modèle triphasique, causes immédiates et profondes, protocoles actifs)."
+      },
+      {
+        "title": "Binik & Hall — Principles and Practice of Sex Therapy",
+        "format": "Emprunt restreint Internet Archive (protégé par droit d'auteur)",
+        "url": "https://archive.org/details/principlespracti0000unse_k9z5",
+        "note": "Encyclopédie clinique contemporaine de sexothérapie (complément à StatPearls et aux revues PMC sur le Sensate Focus)."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m6_1",
+        "text": "CIM-11 (chapitre 17) → Critères des dysfonctions sexuelles",
+        "detail": "Durée, régularité, détresse cliniquement significative, distinction primaire/secondaire et généralisée/situationnelle."
+      },
+      {
+        "id": "m6_2",
+        "text": "StatPearls (NCBI Bookshelf) → Causes organiques et médicamenteuses",
+        "detail": "Dysfonction endothéliale, diabète, hypogonadisme, hyperprolactinémie, ISRS, antihypertenseurs (bêtabloquants)."
+      },
+      {
+        "id": "m6_3",
+        "text": "Différenciation des facteurs psychogènes et modèle SES/SIS en thérapie",
+        "detail": "Anxiété de performance (spectatoring), SIS1/SIS2, conflit de couple, évitement, vécu traumatique."
+      },
+      {
+        "id": "m6_4",
+        "text": "Protocole de focalisation sensorielle / Sensate Focus (Masters & Johnson ; actualisation Weiner & Avery-Clark)",
+        "detail": "Sensate Focus 1 (neutralisation de l'anxiété, attention à ses propres sensations) → Sensate Focus 2 (échange mutuel et feedback)."
+      },
+      {
+        "id": "m6_5",
+        "text": "Techniques comportementales pour les dysfonctions spécifiques",
+        "detail": "Start-stop et compression (EP), désensibilisation graduée et travail du plancher pelvien (HA20/GPPPD — vaginisme), modèle PLISSIT."
+      },
+      {
+        "id": "m6_6",
+        "text": "Travaux pratiques : Discussion avec le partenaire et liste de contrôle avant la consultation médicale",
+        "detail": "Scripts de dialogue sans honte et 5 points de préparation avant le rendez-vous médical."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. Diagnostic différentiel : causes organiques, médicamenteuses et psychogènes",
+        "body": "Toute plainte sexuelle s'évalue dans un <strong>cadre biopsychosocial</strong>. Manquer une cause organique ou iatrogène constitue une erreur clinique grave (la dysfonction érectile est par exemple souvent un marqueur précoce de maladie cardiovasculaire, 3 à 5 ans avant les événements cardiaques).",
+        "tableHtml": "\n              <table class=\"diff-table\">\n                <thead>\n                  <tr>\n                    <th>Critère</th>\n                    <th>Causes majoritairement organiques / médicamenteuses</th>\n                    <th>Causes majoritairement psychogènes</th>\n                  </tr>\n                </thead>\n                <tbody>\n                  <tr>\n                    <td><strong>Début et évolution</strong></td>\n                    <td>Souvent progressif, aggravation graduelle (ou nettement synchrone avec l'introduction d'un médicament).</td>\n                    <td>Souvent brutal/situationnel, lié à un stress, un nouveau partenaire, un conflit ou une anxiété.</td>\n                  </tr>\n                  <tr>\n                    <td><strong>Sélectivité</strong></td>\n                    <td><em>Généralisées</em> : présentes dans toutes les situations, y compris lors de la masturbation.</td>\n                    <td><em>Situationnelles</em> : absentes avec un autre partenaire, lors de la masturbation ou hors contexte stressant.</td>\n                  </tr>\n                  <tr>\n                    <td><strong>Réactions matinales/nocturnes</strong></td>\n                    <td>Diminuées ou absentes (baisse des tumescences nocturnes dans la DE).</td>\n                    <td>Généralement préservées — marqueur clé de l'intégrité vasculaire et neurogène.</td>\n                  </tr>\n                  <tr>\n                    <td><strong>Facteurs de risque majeurs</strong></td>\n                    <td>Diabète sucré, hypertension artérielle, athérosclérose, tabagisme, obésité, hypogonadisme, hyperprolactinémie, neuropathies, chirurgie pelvienne.</td>\n                    <td>SIS1 élevé (anxiété d'évaluation, spectatoring), SIS2 élevé, dépression, traumatisme, conflit de couple non résolu, évitement de l'intimité.</td>\n                  </tr>\n                  <tr>\n                    <td><strong>Contribution médicamenteuse</strong></td>\n                    <td><strong>ISRS/IRSN</strong> (baisse de libido, retard/anorgasmie), <strong>antiandrogènes</strong>, <strong>bêtabloquants / thiazidiques</strong> (DE), antipsychotiques (prolactine), opioïdes.</td>\n                    <td>Peur secondaire de répéter un incident initialement induit par le médicament (étiologie mixte).</td>\n                  </tr>\n                </tbody>\n              </table>\n            "
+      },
+      {
+        "heading": "2. Modèle du double contrôle (SES/SIS) en pratique clinique",
+        "body": "Pour planifier la sexothérapie, la dysfonction est formulée comme un déséquilibre entre excitation (SES) et inhibition (SIS) :",
+        "bullets": [
+          "<strong>Dysfonction érectile avec forte anxiété de performance :</strong> <strong>SIS1</strong> élevé + phénomène du « spectateur de soi » (<em>spectatoring</em>). Au lieu de l'immersion sensorielle, l'attention surveille la réponse du corps → décharge sympathique → perte érectile → renforcement de la peur.",
+          "<strong>Baisse du désir/de l'excitation :</strong> souvent une faible stimulation (SES insuffisant dans un contexte routinier) alliée à une inhibition chroniquement élevée (stress, fatigue, douleur, médicaments).",
+          "<strong>Comportement impulsif ou à risque :</strong> combinaison d'un SES élevé et d'un SIS2 bas."
+        ]
+      },
+      {
+        "heading": "3. Protocole Sensate Focus (focalisation sensorielle)",
+        "body": "Élaboré par Masters et Johnson puis affiné par L. Weiner et C. Avery-Clark comme une <strong>pratique de toucher attentif sans exigence de résultat</strong> (mindfulness-based, non-demand touching). L'objectif est de lever la pression de « performance » (orgasme, pénétration) et d'abaisser SIS1.",
+        "bullets": [
+          "<strong>Sensate Focus 1 (étape non génitale) :</strong> interdiction temporaire du rapport sexuel et du toucher des seins/des zones génitales. Les partenaires sont tour à tour « donneur » et « receveur ». Le donneur se concentre <em>sur ses propres sensations tactiles</em> (température, texture, pression) afin de couper la boucle d'évaluation de l'autre ; le receveur n'apporte un retour que pour poser ses limites (« agréable / trop fort / stop »).",
+          "<strong>Sensate Focus 2 (intégration des caresses génitales) :</strong> une fois l'anxiété retombée, on introduit progressivement les seins et les zones génitales, toujours sans exigence d'excitation ni d'orgasme.",
+          "<strong>Progression :</strong> passage aux caresses mutuelles, à la simulation de pénétration puis au retour graduel à la pénétration uniquement lorsque le confort est durablement établi."
+        ]
+      },
+      {
+        "heading": "4. Autres composantes probantes de la sexothérapie",
+        "body": "Pour le conseil de première intention, le modèle <strong>PLISSIT</strong> offre un cadre clair (Permission — valider la normalité ; Limited Information — psychoéducation ; Specific Suggestions — techniques ciblées comme le Sensate Focus ou le « start-stop » ; Intensive Therapy — psychothérapie individuelle ou de couple approfondie). Dans le <em>trouble de la douleur sexuelle avec pénétration (CIM-11 : HA20 ; DSM-5 : GPPPD)</em>, une approche multidisciplinaire s'impose : gynécologue/urologue, kinésithérapeute du plancher pelvien, TCC et désensibilisation progressive."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Un homme de 51 ans diabétique de type 2 et hypertendu se plaint d'une dysfonction érectile d'aggravation progressive depuis 2 ans. Les érections matinales ont disparu ; la masturbation présente la même difficulté. Quelle première démarche clinique s'impose ?",
+        "options": [
+          "Engager immédiatement 12 séances psychodynamiques sur l'enfance",
+          "Orienter vers un bilan médical (profil vasculaire, cardiométabolique, endocrinien + revue des traitements), car le tableau évoque une probable étiologie organique",
+          "Poser un diagnostic de DE exclusivement psychogène",
+          "Appliquer uniquement la technique « start-stop »"
+        ],
+        "correct": 1,
+        "explanation": "Début progressif, caractère généralisé (masturbation incluse), perte des érections matinales et diabète/hypertension sont des marqueurs classiques d'une composante organique ; la DE constitue aussi un prédicteur de risque cardiovasculaire."
+      },
+      {
+        "q": "Quelle est la cible thérapeutique principale de la première étape du Sensate Focus (SF1) ?",
+        "options": [
+          "Atteindre un orgasme le plus rapidement possible",
+          "Éliminer la pression de l'objectif (pénétration/orgasme) et réduire l'auto-observation anxieuse (SIS1 / spectatoring) grâce à l'attention portée aux sensations sensorielles",
+          "Vérifier la compatibilité de tempérament lors d'un désaccord",
+          "Augmenter la fréquence hebdomadaire des rapports"
+        ],
+        "correct": 1,
+        "explanation": "La suspension temporaire de l'« exigence de résultat » rompt la boucle sympathique d'auto-évaluation et restaure l'accès parasympathique à l'expérience corporelle."
+      },
+      {
+        "q": "Quelle famille d'antidépresseurs provoque le plus fréquemment un retard orgasmique iatrogène et une baisse du désir sexuel ?",
+        "options": [
+          "Les inhibiteurs de la PDE5 (sildénafil)",
+          "Les inhibiteurs sélectifs de la recapture de la sérotonine (ISRS / IRSN)",
+          "Les antihistaminiques de 1re génération exclusivement",
+          "La vitamine D3"
+        ],
+        "correct": 1,
+        "explanation": "Les ISRS/IRSN augmentent l'inhibition sérotoninergique de la réponse sexuelle : on vérifie donc toujours la chronologie d'introduction du traitement (toute adaptation se discute avec le psychiatre)."
+      },
+      {
+        "q": "Quelle étiologie est la plus fréquente en pratique clinique réelle après une première défaillance isolée ?",
+        "options": [
+          "Une anomalie génétique pure",
+          "Une étiologie mixte : un facteur initial organique, médicamenteux ou de fatigue déclenche un SIS1 psychogène secondaire (peur que cela se reproduise)",
+          "Toujours un excès hormonal",
+          "Uniquement un trouble du sommeil à l'adolescence"
+        ],
+        "correct": 1,
+        "explanation": "Même si le premier épisode résultait de la fatigue, de l'alcool ou d'un médicament, l'attente anxieuse d'un échec installe rapidement un « frein » psychogène durable (SIS1)."
+      }
+    ],
+    "reflection": {
+      "title": "Exercice pratique : Protocole de dissociation des facteurs et focalisation de l'attention",
+      "prompt": "Repensez à une situation de votre vie où vous avez glissé en mode « spectatoring » (vous observer et vous juger de l'extérieur au lieu d'être présent — prise de parole, examen, moment d'intimité). Décrivez : (1) vers quelle pensée glissait votre attention, (2) quel signal corporel vous tentiez de contrôler, (3) quel ancrage sensoriel concret (température, texture, rythme respiratoire) vous permettrait de ramener votre attention de la tête vers le corps."
+    },
+    "clinicalCase": {
+      "scenario": "Un homme de 33 ans, en bonne santé somatique et sans traitement régulier, consulte pour des pertes d'érection lors des tentatives de pénétration dans une nouvelle relation (depuis 4 mois). Les érections matinales sont régulières et la masturbation donne une érection complète. Pendant l'intimité, il vérifie constamment « si c'est assez dur », craint de « se ridiculiser », puis évite de prendre l'initiative.",
+      "question": "Réalisez le diagnostic différentiel (composante organique vs psychogène), décrivez le mécanisme via SES/SIS et proposez un plan d'intervention fondé sur les preuves.",
+      "answer": "<strong>Analyse de référence :</strong> (1) <em>Différenciation :</em> érections matinales régulières, absence de difficulté lors de la masturbation, jeune âge et début situationnel orientent vers une <strong>DE majoritairement psychogène (situationnelle)</strong>. (Un dépistage médical de base reste envisageable en cas de doute ou de facteur de risque.) (2) <em>Mécanisme SES/SIS :</em> prédominance d'un <strong>SIS1</strong> élevé (anxiété de performance) et de <em>spectatoring</em> → activation sympathique qui inhibe l'érection médiée par le parasympathique → l'évitement maintient le problème (renforcement négatif). (3) <em>Plan (PLISSIT) :</em> psychoéducation sur l'impact de l'anxiété sur le SNA et le modèle SES/SIS ; travail cognitif sur le perfectionnisme (« le sexe = un examen ») ; <strong>Sensate Focus 1 → 2</strong> progressif en couple avec levée temporaire de l'attente de pénétration, réintroduite seulement une fois l'anxiété d'anticipation éteinte."
+    },
+    "readings": [
+      {
+        "title": "Dépistage clinique des dysfonctions : somatique, médicaments et boucle psychogène",
+        "source": "NCBI Bookshelf (StatPearls) & CIM-11 (chapitre 17)",
+        "readTime": "6 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "content": "\n<h5>Critères diagnostiques clés de la CIM-11</h5>\n<p>La CIM-11 place les dysfonctions sexuelles dans un chapitre dédié (17 — <em>Conditions related to sexual health</em>), actant le passage d'une vision purement psychiatrique à une approche biopsychosociale intégrative. Le diagnostic requiert habituellement : (1) la persistance et la régularité du symptôme (au moins quelques mois dans la CIM-11 ; environ 6 mois à titre indicatif dans le DSM-5), (2) la <strong>présence d'une détresse cliniquement significative</strong>, et (3) l'exclusion d'une cause relevant uniquement d'une stimulation inadéquate, d'un conflit grave ou de changements normaux liés à l'âge.</p>\n<h5>Principaux facteurs organiques et iatrogènes</h5>\n<ul>\n  <li><strong>Dysfonction érectile masculine (DE) :</strong> une érection normale exige l'intégrité de l'endothélium vasculaire (voie monoxyde d'azote / GMPc), de l'innervation, de l'équilibre hormonal (testostérone) et de la sécurité psychologique. Diabète, hypertension, dyslipidémie, obésité et tabagisme lèsent les petites artères péniennes avant les coronaires — faisant de la DE un marqueur cardiovasculaire précoce. Médicaments en cause : bêtabloquants, diurétiques thiazidiques, antiandrogènes, opioïdes, certains antidépresseurs.</li>\n  <li><strong>Éjaculation prématurée (EP) :</strong> on distingue la forme primaire (à vie, souvent marquée par un IELT court dès les premiers rapports et une composante neurobiologique sérotoninergique) de la forme secondaire (acquise — parfois sur prostatite, hyperthyroïdie ou DE masquée poussant l'homme à conclure avant de perdre l'érection).</li>\n  <li><strong>Baisse du désir et trouble de l'excitation (séparés dans la CIM-11 en <em>dysfonction du désir sexuel hypoactif</em> et <em>dysfonction de l'excitation sexuelle féminine</em> ; regroupés dans le DSM-5 en <em>FSIAD</em>) :</strong> souvent liés à la transition ménopausique (chute des œstrogènes et androgènes), à l'hypothyroïdie, à l'hyperprolactinémie, à l'épuisement du post-partum ou à la prise d'<strong>ISRS/IRSN</strong>, qui réduisent le désir et freinent l'orgasme de façon dose-dépendante.</li>\n  <li><strong>Trouble de la douleur sexuelle avec pénétration (<strong>CIM-11 : Sexual pain-penetration disorder, code HA20</strong> ; équivalent <strong>DSM-5 : GPPPD</strong>) :</strong> impose d'écarter infections, endométriose, dermatoses vulvaires, atrophie vaginale et hypertonie du plancher pelvien. Une thérapie uniquement verbale sans gynécologue ni rééducation périnéale y est souvent insuffisante.</li>\n</ul>\n<h5>Quand l'étiologie mixte domine</h5>\n<p>Dans la pratique réelle, les tableaux « purement organiques » ou « purement psychogènes » sont plus rares que les formes mixtes. Par exemple, un homme débute un ISRS et rencontre pour la première fois un retard orgasmique ou une baisse érectile. Même après adaptation ou modification thérapeutique par le médecin, la peur de l'échec nouvellement acquise (<em>SIS1</em>) peut continuer d'entretenir le symptôme de façon autonome.</p>\n<blockquote>Synthèse pédagogique réalisée à partir de StatPearls (NCBI Bookshelf : Erectile Dysfunction, Premature Ejaculation, FSIAD, GPPPD) et de la CIM-11.</blockquote>\n"
+      },
+      {
+        "title": "Sensate Focus et modèle PLISSIT : protocole progressif de sexothérapie",
+        "source": "Weiner & Avery-Clark (2014, 2019 — PubMed) & Kaplan (repère)",
+        "readTime": "6 min",
+        "url": "https://archive.org/details/newsextherapyact00kapl",
+        "content": "\n<h5>Repenser le Sensate Focus comme pratique de pleine conscience</h5>\n<p>Initialement créé par Masters et Johnson, le protocole <strong>Sensate Focus</strong> (focalisation sensorielle) a été systématisé et actualisé par Linda Weiner et Constance Avery-Clark (2014, 2017, 2019). L'erreur clinique la plus fréquente consiste à le présenter comme un « long préliminaire » ou un moyen de « s'exciter ». C'est en réalité une <em>exposition sensorielle en pleine conscience</em> destinée à casser le réflexe d'auto-évaluation (<em>spectatoring</em>) et à réduire l'anxiété d'anticipation (<em>SIS1</em>).</p>\n<h5>Structure étape par étape</h5>\n<ol>\n  <li><strong>Accord préparatoire :</strong> moratoire temporaire sur le rapport sexuel (en général 2 à 4 semaines selon l'évolution). Toute attente d'érection, de lubrification ou d'orgasme est retirée. Les séances ont lieu au calme, sans alcool ni précipitation (15–20 minutes par partenaire).</li>\n  <li><strong>Sensate Focus 1 (SF1 — neutralisation de l'anxiété, attention à ses propres sensations) :</strong> au début, les caresses couvrent tout le corps <em>en excluant les seins et les zones génitales</em> (intégrés ensuite progressivement dans le même esprit non exigeant). Le partenaire « donneur » se concentre <strong>exclusivement sur ses propres sensations dans les paumes</strong> : chaleur, fraîcheur, lisse, rugueux, densité des tissus. Dès que l'esprit dérive (« est-ce que ça lui plaît ? », « est-ce que je m'excite ? »), on ramène doucement l'attention vers la température et la texture. Le « receveur » n'est tenu de rien ressentir : sa seule tâche est d'observer en silence ses sensations et de dire « stop / plus doux / autrement » uniquement en cas d'inconfort.</li>\n  <li><strong>Sensate Focus 2 (SF2 — échange mutuel et feedback) :</strong> une fois l'anxiété d'anticipation apaisée, le focus passe d'une observation neutre à une communication active sur les préférences (rythme, pression, plaisir) et au retour sécurisant vers une intimité complète.</li>\n  <li><strong>Simulation et retour à la pénétration :</strong> caresses mutuelles, puis contact génital calme sans mouvements immédiats, et enfin reprise graduelle de la pénétration en gardant l'ancrage corporel et le droit de revenir à tout instant à l'étape précédente.</li>\n</ol>\n<h5>Niveaux d'intervention selon le modèle PLISSIT (Jack Annon)</h5>\n<ul>\n  <li><strong>P — Permission :</strong> valider la normalité du vécu, des fantasmes et du rythme.</li>\n  <li><strong>LI — Limited Information (Psychoéducation) :</strong> déconstruire les mythes (désir spontané obligatoire, non-concordance, rôle du SNA).</li>\n  <li><strong>SS — Specific Suggestions (Suggestions spécifiques) :</strong> Sensate Focus, technique « start-stop » / compression dans l'EP, lubrifiants, respiration et relâchement du plancher pelvien.</li>\n  <li><strong>IT — Intensive Therapy (Thérapie intensive) :</strong> travail sur un traumatisme profond, une dépression, un conflit de couple chronique ou une comorbidité psychiatrique.</li>\n</ul>\n<blockquote>Synthèse conceptuelle réalisée à partir des travaux de Weiner &amp; Avery-Clark (PubMed / Current Sexual Health Reports, 2019), du modèle PLISSIT et du manuel classique de H. S. Kaplan (The New Sex Therapy).</blockquote>\n"
+      },
+      {
+        "title": "Techniques pour l'EP (« start-stop » / compression) et prise en charge du GPPPD (vaginisme et dyspareunie)",
+        "source": "NCBI Bookshelf (StatPearls: PE & GPPPD) & Binik & Hall (repère)",
+        "readTime": "4 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "content": "\n<h5>Protocoles comportementaux dans l'éjaculation prématurée (EP)</h5>\n<p>Après avoir écarté une cause secondaire (prostatite, hyperthyroïdie, DE associée), les techniques comportementales probantes visent à reconnaître le <em>point d'inévitabilité éjaculatoire</em> et à freiner l'emballement sympathique :</p>\n<ul>\n  <li><strong>Technique « start-stop » (Semans / Kaplan) :</strong> interrompre la stimulation à l'approche d'un niveau subjectif d'excitation de 7–8 sur 10 (avant le point de non-retour) ; après la décrue, répéter le cycle 3–4 fois seul puis en couple.</li>\n  <li><strong>Technique de compression (squeeze technique, Masters et Johnson) :</strong> à l'approche de l'orgasme, le partenaire ou l'homme lui-même exerce une pression modérée sur le gland pendant 10–20 secondes, réduisant par voie réflexe le réflexe éjaculatoire.</li>\n  <li>En complément et sur indication médicale : anesthésiques locaux, pharmacothérapie (ISRS/dapoxétine) et psychoéducation sur les durées réalistes d'IELT.</li>\n</ul>\n<h5>Trouble de la douleur sexuelle avec pénétration (CIM-11 : HA20 / DSM-5 : GPPPD — vaginisme et dyspareunie)</h5>\n<p>Les classifications contemporaines réunissent la <em>dyspareunie</em> (douleur lors de la pénétration) et le <em>vaginisme</em> (spasme involontaire des muscles du tiers externe du vagin rendant la pénétration difficile ou impossible) dans une seule entité diagnostique : <em>Sexual pain-penetration disorder (HA20)</em> dans la <strong>CIM-11</strong>, et <em>GPPPD</em> dans le <strong>DSM-5</strong>. La douleur répétée enclenche un cercle classique de peur : anticipation douloureuse → crispation défensive du plancher pelvien et baisse de lubrification → majoration de la douleur → évitement.</p>\n<p>La prise en charge fondée sur les preuves est <strong>multidisciplinaire</strong> : (1) bilan gynécologique écartant les causes organiques, (2) kinésithérapie du plancher pelvien (apprentissage du relâchement, et non du seul renforcement), (3) <strong>désensibilisation graduée</strong> (travail progressif aux dilatateurs sous le contrôle total de la patiente et sans douleur) et (4) TCC/sexothérapie pour réduire la catastrophisation de la douleur et l'anxiété d'anticipation.</p>\n<blockquote>Synthèse pédagogique réalisée à partir de StatPearls (NCBI Bookshelf : Premature Ejaculation ; Genitopelvic Pain-Penetration Disorder) et des protocoles cliniques actuels de sexothérapie.</blockquote>\n"
+      },
+      {
+        "title": "Travaux pratiques : Parler avec son partenaire sans honte et check-list avant la consultation médicale",
+        "source": "Recommandations cliniques PLISSIT & préparation à la consultation biopsychosociale",
+        "readTime": "6 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "content": "\n<h5>Comment aborder un sujet sexuel délicat (pas au lit, et pas juste après un échec)</h5>\n<p>L'erreur la plus courante est d'en parler au moment même du blocage, quand les deux partenaires sont vulnérables et que le <strong>SIS1</strong> tourne à plein régime. Choisissez un moment calme et neutre en journée, habillés, sans reproches :</p>\n<ul>\n  <li><em>Apaiser l'anxiété et former une équipe au lieu d'un examen :</em> « Tu comptes énormément pour moi et j'aime notre intimité. Je remarque que ces derniers temps je me mets à stresser et à me crisper. J'aimerais qu'on cherche tranquillement ce qui enlève la pression — sans hâte ni reproche. »</li>\n  <li><em>Proposer un Sensate Focus temporaire :</em> « Et si pendant deux semaines on enlevait l'objectif “d'aller jusqu'au bout” pour ne garder que des caresses agréables et de la proximité, histoire de retrouver de la légèreté sans penser au résultat ? »</li>\n  <li><em>Parler d'un écart de désir (desire discrepancy) :</em> ne cherchez pas « qui a raison ou tort », mais explorez les <strong>conditions du contexte</strong> : « Qu'est-ce qui t'aide à décrocher du travail et à te sentir en sécurité ? » et « Quelles formes d'intimité nous conviennent quand l'un a de l'énergie et l'autre envie seulement de câlins ? ».</li>\n</ul>\n<h5>Check-list de 5 points avant de consulter un urologue / gynécologue / psychiatre</h5>\n<p>Notez ces 5 éléments avant le rendez-vous : cela fait gagner du temps et améliore nettement la précision diagnostique :</p>\n<ol>\n  <li><strong>Chronologie :</strong> quand la difficulté a-t-elle débuté (progressivement ou brutalement) ? Est-elle constante (y compris lors de la masturbation) ou situationnelle ?</li>\n  <li><strong>Marqueurs physiologiques :</strong> les érections matinales/nocturnes sont-elles préservées (hommes) ? Existe-t-il sécheresse, brûlures ou douleur sur une échelle de 0 à 10, et où siège-t-elle précisément (femmes) ?</li>\n  <li><strong>Liste complète des traitements et compléments :</strong> en particulier antidépresseurs (ISRS/IRSN), antihypertenseurs (bêtabloquants, diurétiques), contraceptifs hormonaux, antipsychotiques, opioïdes, produits de musculation et alcool/nicotine.</li>\n  <li><strong>Maladies chroniques et bilans :</strong> tension artérielle, glycémie/HbA1c, bilan lipidique, TSH (thyroïde), prolactine, testostérone totale/libre (impérativement le matin à jeun en cas de suspicion d'hypogonadisme — pas « au hasard »).</li>\n  <li><strong>Degré de détresse et objectif :</strong> « Qu'est-ce que je souhaite précisément améliorer, et quels effets indésirables ou contraintes me sont inacceptables ? »</li>\n</ol>\n<p><em>Important :</em> ne stoppez et ne modifiez jamais seul(e) un antidépresseur ou un traitement cardiovasculaire — face à des effets indésirables sexuels, le médecin peut discuter d'une baisse de dose, d'un changement de molécule, d'un ajout correcteur ou d'un ajustement d'horaire.</p>\n<blockquote>Aide-mémoire pratique élaboré à partir du modèle PLISSIT et des algorithmes cliniques d'anamnèse (NCBI Bookshelf / StatPearls).</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Spectatoring (« observateur extérieur »)",
+          "simple": "Le mode où, en pleine intimité, vous sortez mentalement de votre corps pour vous asseoir dans le fauteuil du critique et noter votre « technique » ou votre « fermeté ».",
+          "humor": "(Un arbitre interne non rémunéré aux JO du sexe — zéro salaire, mais il sabote le spectacle avec un professionnalisme irréprochable.)"
+        },
+        {
+          "term": "Sensate Focus (SF1 → SF2)",
+          "simple": "Un exercice où l'on suspend temporairement l'objectif « aller jusqu'au bout » pour réapprendre à sentir simplement la chaleur, la pression et le grain de la peau — histoire de couper l'anxiété.",
+          "humor": "(En somme, retransformer l'« examen final » en promenade sans chronomètre.)"
+        },
+        {
+          "term": "Modèle PLISSIT",
+          "simple": "Quatre marches d'accompagnement : (1) dire que vous êtes normal(e), (2) donner les faits justes, (3) proposer une technique concrète, (4) engager une thérapie approfondie si nécessaire.",
+          "humor": "(Un bon praticien ne dégaine pas la chirurgie lourde de l'âme quand il manquait juste un peu de lubrifiant et une vraie conversation.)"
+        },
+        {
+          "term": "Dysfonction primaire vs secondaire",
+          "simple": "Primaire : présente depuis le tout premier rapport ; secondaire : apparue plus tard, après une période de fonctionnement normal (ce qui donne presque toujours de précieux indices sur la cause !).",
+          "humor": "(Si une voiture roule impeccablement pendant 10 ans puis cale juste après un plein, vérifiez d'abord le carburant avant de refaire les plans d'usine.)"
+        },
+        {
+          "term": "HA20 (CIM-11) vs GPPPD (DSM-5)",
+          "simple": "Deux noms officiels différents pour la même famille de difficultés : douleur, spasme ou peur intense de la douleur à la pénétration (regroupant les anciens termes « vaginisme » et « dyspareunie »).",
+          "humor": "(De chaque côté de l'Atlantique, on adore inventer des acronymes différents — l'essentiel est de comprendre le trio muscles, douleur et anxiété d'anticipation.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Exemple 1 : Pourquoi l'injonction « détends-toi et n'y pense plus » ne marche jamais",
+          "text": "Essayez là, maintenant, pendant 30 secondes, de <em>ne pas penser à un éléphant rose</em>. Même punition pour l'érection ou l'orgasme : l'ordre « excite-toi vite, montre du résultat ! » active aussitôt SIS1 et le sympathique — et le corps se ferme. Dans le Sensate Focus 1, on n'interdit pas d'« essayer », mais de <strong>forcer un résultat</strong>, en ramenant l'attention au bout des doigts (chaud, lisse, doux)."
+        },
+        {
+          "title": "Exemple 2 : Repérer en 30 secondes une piste médicale vs psychologique",
+          "text": "Petit tri maison (ne remplace pas un médecin !) : si le souci s'installe progressivement, reste identique dans absolument toutes les situations (y compris seul), s'accompagne d'une disparition des érections matinales ou d'un diabète / hypertension / nouveau médicament — <strong>première adresse : le médecin</strong> (urologue, gynécologue, endocrinologue, psychiatre). Si en revanche tout marche dans certains contextes et « coupe net » sous l'effet de la peur et du contrôle — le levier principal est presque certainement psychogène (SIS1)."
+        }
+      ],
+      "footnotes": [
+        "Confusion fréquente n° 1 : Dans la CIM-11, la baisse du désir et le trouble de l'excitation sont deux diagnostics distincts, alors que le DSM-5 les regroupe chez la femme sous le sigle FSIAD. En comparant des études internationales, vérifiez toujours quelle classification emploie l'auteur.",
+        "Confusion fréquente n° 2 : N'arrêtez jamais seul(e) un antidépresseur ou un antihypertenseur pour retrouver votre libido — le médecin dispose presque toujours d'options sûres pour ajuster le schéma sans mettre en péril le traitement de fond."
+      ]
+    },
+    "script": "[SCRIPT POUR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 6, ~4.5 MIN.]\n\nThème : Dysfonctions sexuelles — diagnostic des causes et algorithme de sexothérapie.\n\n[Introduction — 0:00–0:40]\nDans ce sixième et dernier module, nous assemblons toutes les pièces : comment distinguer une cause biologique ou médicamenteuse d'une cause psychologique, et comment fonctionne l'un des protocoles les plus solidement validés en sexothérapie — le Sensate Focus.\n\n[Bloc 1. Organique, médicamenteux ou psychologique ? — 0:40–1:55]\nPremière règle de sécurité : la différenciation biopsychosociale. Un début progressif, un caractère généralisé (y compris lors de la masturbation), la disparition des érections matinales et la présence d'un diabète, d'une hypertension ou d'un tabagisme pointent vers une contribution organique ; la dysfonction érectile peut même constituer un signal d'alerte cardiovasculaire précoce. On vérifie toujours les médicaments — surtout les ISRS et les bêtabloquants. Si, au contraire, le trouble est situationnel et que les réactions matinales sont préservées, la composante psychogène passe au premier plan.\n\n[Bloc 2. Le piège du spectatoring et du SIS1 — 1:55–3:05]\nDans la boucle psychogène, le rôle central revient à un SIS1 élevé — l'anxiété d'évaluation. La personne se mue en critique observant son propre corps de l'extérieur. Cela déclenche la réaction sympathique de défense — et le corps bloque littéralement l'excitation, renforçant la peur de la fois suivante.\n\n[Bloc 3. Sensate Focus — 3:05–4:30]\nLa méthode classique pour rompre cette boucle est le Sensate Focus de Masters et Johnson, revisité en pleine conscience par Weiner et Avery-Clark. À la première étape, on suspend temporairement la pénétration et le toucher génital : les partenaires s'offrent tour à tour des caresses sans exigence, concentrés uniquement sur leurs propres sensations tactiles — température, texture, pression. Quand la pression de « produire un résultat » s'efface, le frein se relâche, et la deuxième étape réintroduit progressivement caresses génitales et intimité. C'est l'illustration concrète de la synergie entre physiologie, sciences cognitives et pleine conscience."
+  }
+]
