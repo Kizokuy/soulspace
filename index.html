@@ -1370,37 +1370,92 @@
     .pacer-box {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 22px;
       flex-wrap: wrap;
-      padding: 16px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, rgba(64,114,90,0.15), rgba(102,140,118,0.10));
-      border: 1px solid var(--border);
+      padding: 18px 20px;
+      border-radius: 18px;
+      background:
+        url("./grain_soft.png?v=334"),
+        linear-gradient(135deg, rgba(46, 108, 76, 0.16), rgba(184, 135, 44, 0.11));
+      background-size: 165px 165px, auto;
+      border: 1px solid rgba(46, 108, 76, 0.22);
+    }
+    .pacer-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-shrink: 0;
+      margin: 0 auto;
     }
     .pacer-circle-wrap {
-      width: 112px;
-      height: 112px;
+      width: 138px;
+      height: 138px;
       display: flex;
       align-items: center;
       justify-content: center;
+      border-radius: 999px;
+      background: radial-gradient(circle, rgba(110, 168, 132, 0.16), transparent 72%);
       flex-shrink: 0;
     }
     .pacer-circle {
-      width: 68px;
-      height: 68px;
+      width: 90px;
+      height: 90px;
       border-radius: 999px;
-      background: radial-gradient(circle at 32% 30%, #e4b964, #2b6e4e 72%);
-      box-shadow: 0 0 0 10px rgba(111, 150, 126, 0.16);
+      background: radial-gradient(circle at 32% 28%, #e8c274, #286949 72%);
+      box-shadow: 0 0 0 8px rgba(108, 160, 126, 0.16), 0 8px 20px rgba(16, 40, 28, 0.22);
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      color: #fff;
-      font-weight: 760;
-      font-size: 0.92rem;
-      transition: transform 4s ease-in-out;
+      text-align: center;
+      color: #f8fbf6;
+      font-weight: 780;
+      font-size: 1.55rem;
+      font-variant-numeric: tabular-nums;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      transition: transform 4s cubic-bezier(0.42, 0, 0.58, 1), box-shadow 1.2s ease;
     }
-    .pacer-circle.inhale { transform: scale(1.42); transition-duration: 4s; }
-    .pacer-circle.exhale { transform: scale(0.92); transition-duration: 6s; }
+    .pacer-circle.idle { font-size: 0.92rem; font-weight: 720; letter-spacing: 0; }
+    .pacer-circle.inhale {
+      transform: scale(1.26);
+      box-shadow: 0 0 0 16px rgba(120, 178, 140, 0.22), 0 10px 26px rgba(16, 48, 32, 0.28);
+    }
+    .pacer-circle.topup {
+      transform: scale(1.36);
+      box-shadow: 0 0 0 20px rgba(223, 176, 87, 0.24), 0 12px 28px rgba(16, 48, 32, 0.30);
+    }
+    .pacer-circle.exhale {
+      transform: scale(0.86);
+      box-shadow: 0 0 0 5px rgba(108, 160, 126, 0.12), 0 5px 14px rgba(16, 40, 28, 0.18);
+    }
+    .pacer-phase-lbl {
+      font-size: 0.88rem;
+      font-weight: 740;
+      color: var(--text);
+      min-height: 1.3em;
+      text-align: center;
+      white-space: nowrap;
+      letter-spacing: 0.01em;
+    }
+    .pacer-controls {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .pacer-pill-on {
+      background: var(--accent-soft) !important;
+      color: var(--accent) !important;
+      border-color: var(--accent) !important;
+    }
+    @media (max-width: 560px) {
+      .pacer-box { flex-direction: column; text-align: center; }
+      .pacer-controls { justify-content: center; }
+    }
     .playbook-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
@@ -5299,9 +5354,97 @@
 
     let pacerTimer = null;
     let pacerSubTimer = null;
+    let pacerTickTimer = null;
+    let pacerTimers = [];
+    let pacerAudio = null;
+
+    function startPacerAudio() {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        if (!pacerAudio) {
+          const ctx = new AC();
+          const master = ctx.createGain();
+          master.gain.value = 0.0001;
+          const filter = ctx.createBiquadFilter();
+          filter.type = "lowpass";
+          filter.frequency.value = 340;
+          filter.Q.value = 0.8;
+          filter.connect(master);
+          master.connect(ctx.destination);
+          // Warm Fmaj9 forest ambient pad
+          const freqs = [174.61, 220.0, 261.63, 329.63];
+          const oscs = freqs.map((f, idx) => {
+            const o = ctx.createOscillator();
+            const g = ctx.createGain();
+            o.type = idx === 0 ? "sine" : "triangle";
+            o.frequency.value = f;
+            o.detune.value = (idx - 1.5) * 3.5;
+            g.gain.value = idx === 0 ? 0.16 : 0.055;
+            o.connect(g);
+            g.connect(filter);
+            o.start();
+            return o;
+          });
+          pacerAudio = { ctx, master, filter, oscs };
+        }
+        if (pacerAudio.ctx.state === "suspended") pacerAudio.ctx.resume();
+        const now = pacerAudio.ctx.currentTime;
+        pacerAudio.master.gain.cancelScheduledValues(now);
+        pacerAudio.master.gain.setTargetAtTime(0.24, now, 0.45);
+        return pacerAudio;
+      } catch (e) { return null; }
+    }
+
+    function pacerChime(freq, durSec) {
+      if (!state.pacerSound) return;
+      const a = startPacerAudio();
+      if (!a) return;
+      try {
+        const now = a.ctx.currentTime;
+        const o = a.ctx.createOscillator();
+        const g = a.ctx.createGain();
+        o.type = "sine";
+        o.frequency.setValueAtTime(freq, now);
+        g.gain.setValueAtTime(0.0001, now);
+        g.gain.linearRampToValueAtTime(0.09, now + 0.04);
+        g.gain.exponentialRampToValueAtTime(0.0001, now + durSec);
+        o.connect(g);
+        g.connect(a.master);
+        o.start(now);
+        o.stop(now + durSec + 0.05);
+      } catch (e) {}
+    }
+
+    function pacerPadSweep(targetHz, sec) {
+      if (!state.pacerSound || !pacerAudio) return;
+      try {
+        const now = pacerAudio.ctx.currentTime;
+        pacerAudio.filter.frequency.cancelScheduledValues(now);
+        pacerAudio.filter.frequency.setTargetAtTime(targetHz, now, Math.max(0.2, sec * 0.35));
+      } catch (e) {}
+    }
+
+    function stopPacerAudio() {
+      if (!pacerAudio) return;
+      try {
+        const now = pacerAudio.ctx.currentTime;
+        pacerAudio.master.gain.cancelScheduledValues(now);
+        pacerAudio.master.gain.setTargetAtTime(0.0001, now, 0.18);
+      } catch (e) {}
+    }
+
+    function pacerVibe(pattern) {
+      if (state.pacerHaptic === false) return;
+      try { if (navigator.vibrate) navigator.vibrate(pattern); } catch (e) {}
+    }
+
     function stopPacer() {
       if (pacerTimer) { clearInterval(pacerTimer); pacerTimer = null; }
       if (pacerSubTimer) { clearTimeout(pacerSubTimer); pacerSubTimer = null; }
+      if (pacerTickTimer) { clearInterval(pacerTickTimer); pacerTickTimer = null; }
+      while (pacerTimers.length) { clearTimeout(pacerTimers.pop()); }
+      stopPacerAudio();
     }
 
     function openPlaybookDetail(pbId) {
@@ -5333,6 +5476,10 @@
         pacerOut6: "Выдох 6с",
         pacerModeSigh: "Режим: Вздох (Stanford)",
         pacerMode46: "Режим: 4–6",
+        pacerSoundOn: "Звук: вкл",
+        pacerSoundOff: "Звук: выкл",
+        pacerVibeOn: "Вибро: вкл",
+        pacerVibeOff: "Вибро: выкл",
         pacerDescSigh: "Циклический вздох (Stanford, 2023): вдох носом 2.5с → до-вдох 1с → медленный выдох ртом 6.5с.",
         pacerDesc46: "Ритм 4–6: спокойный вдох 4 секунды → плавный выдох 6 секунд (активирует блуждающий нерв).",
         pbTabAll: "Все",
@@ -5396,7 +5543,7 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.3.4)",
+        aboutLogSum: "История изменений (v3.4.0)",
         aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)"
       },
       uk: {
@@ -5417,6 +5564,10 @@
         pacerOut6: "Видих 6с",
         pacerModeSigh: "Режим: Вдих (Stanford)",
         pacerMode46: "Режим: 4–6",
+        pacerSoundOn: "Звук: увімк",
+        pacerSoundOff: "Звук: вимк",
+        pacerVibeOn: "Вібро: увімк",
+        pacerVibeOff: "Вібро: вимк",
         pacerDescSigh: "Циклічний видих (Stanford, 2023): вдих носом 2.5с → до-вдих 1с → повільний видих ротом 6.5с.",
         pacerDesc46: "Ритм 4–6: спокійний вдих 4 секунди → плавний видих 6 секунд (активує блукаючий нерв).",
         pbTabAll: "Усі",
@@ -5480,7 +5631,7 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.3.4)",
+        aboutLogSum: "Історія змін (v3.4.0)",
         aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)"
       },
       en: {
@@ -5501,6 +5652,10 @@
         pacerOut6: "Out 6s",
         pacerModeSigh: "Mode: Cyclic Sigh (Stanford)",
         pacerMode46: "Mode: 4–6",
+        pacerSoundOn: "Sound: On",
+        pacerSoundOff: "Sound: Off",
+        pacerVibeOn: "Haptics: On",
+        pacerVibeOff: "Haptics: Off",
         pacerDescSigh: "Cyclic sighing (Stanford, 2023): nasal inhale 2.5s → short top-up 1s → long mouth exhale 6.5s.",
         pacerDesc46: "4–6 rhythm: calm inhale 4s → gentle exhale 6s (stimulates the vagus nerve).",
         pbTabAll: "All",
@@ -5564,7 +5719,7 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.3.4)",
+        aboutLogSum: "Changelog (v3.4.0)",
         aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)"
       },
       ko: {
@@ -5585,6 +5740,10 @@
         pacerOut6: "날숨 6초",
         pacerModeSigh: "모드: 사이클릭 한숨 (Stanford)",
         pacerMode46: "모드: 4–6",
+        pacerSoundOn: "소리: 켜짐",
+        pacerSoundOff: "소리: 꺼짐",
+        pacerVibeOn: "진동: 켜짐",
+        pacerVibeOff: "진동: 꺼짐",
         pacerDescSigh: "사이클릭 한숨(Stanford, 2023): 코로 2.5초 들숨 → 1초 추가 들숨 → 입으로 6.5초 천천히 날숨.",
         pacerDesc46: "4–6 리듬: 편안한 4초 들숨 → 부드러운 6초 날숨(미주신경 활성화).",
         pbTabAll: "전체",
@@ -5648,7 +5807,7 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.3.4)",
+        aboutLogSum: "변경 이력 (v3.4.0)",
         aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)"
       },
       fr: {
@@ -5669,6 +5828,10 @@
         pacerOut6: "Exp. 6s",
         pacerModeSigh: "Mode : Soupir cyclique (Stanford)",
         pacerMode46: "Mode : 4–6",
+        pacerSoundOn: "Son : oui",
+        pacerSoundOff: "Son : non",
+        pacerVibeOn: "Vibration : oui",
+        pacerVibeOff: "Vibration : non",
         pacerDescSigh: "Soupir cyclique (Stanford, 2023) : inspiration nasale 2,5s → courte reprise 1s → longue expiration buccale 6,5s.",
         pacerDesc46: "Rythme 4–6 : inspiration calme 4s → expiration douce 6s (active le nerf vague).",
         pbTabAll: "Tous",
@@ -5732,7 +5895,7 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.3.4)",
+        aboutLogSum: "Historique des versions (v3.4.0)",
         aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)"
       }
     };
@@ -5809,13 +5972,20 @@
           <p style="margin:0 0 14px;font-size:0.89rem;color:var(--text-muted);">${tx("pbIntro")}</p>
           <div class="pb-flag" style="margin-bottom:14px;font-size:0.83rem;">${tx("pbDisclaimer")}</div>
           <div class="pacer-box">
-            <div class="pacer-circle-wrap"><div class="pacer-circle" id="pacerCircle">${tx("pacerReady")}</div></div>
+            <div class="pacer-stage">
+              <div class="pacer-circle-wrap">
+                <div class="pacer-circle idle" id="pacerCircle">${pacerMode === "sigh" ? "Sigh" : "4–6"}</div>
+              </div>
+              <div class="pacer-phase-lbl" id="pacerPhaseLbl">${tx("pacerReady")}</div>
+            </div>
             <div style="flex:1;min-width:210px;">
               <strong style="font-size:0.96rem;">${tx("pacerTitle")}</strong>
-              <p style="margin:4px 0 10px;font-size:0.84rem;color:var(--text-muted);">${pacerMode === "sigh" ? tx("pacerDescSigh") : tx("pacerDesc46")}</p>
-              <div style="display:flex;gap:7px;flex-wrap:wrap;align-items:center;">
+              <p style="margin:4px 0 11px;font-size:0.84rem;color:var(--text-muted);">${pacerMode === "sigh" ? tx("pacerDescSigh") : tx("pacerDesc46")}</p>
+              <div class="pacer-controls">
                 <button type="button" class="btn btn-primary btn-sm" id="pacerToggleBtn">${tx("pacerStart")}</button>
                 <button type="button" class="btn btn-sm" id="pacerModeBtn">${pacerMode === "sigh" ? tx("pacerModeSigh") : tx("pacerMode46")}</button>
+                <button type="button" class="btn btn-sm ${state.pacerSound ? "pacer-pill-on" : ""}" id="pacerSoundBtn">${state.pacerSound ? tx("pacerSoundOn") : tx("pacerSoundOff")}</button>
+                <button type="button" class="btn btn-sm ${state.pacerHaptic !== false ? "pacer-pill-on" : ""}" id="pacerVibeBtn">${state.pacerHaptic !== false ? tx("pacerVibeOn") : tx("pacerVibeOff")}</button>
               </div>
             </div>
           </div>
@@ -5875,36 +6045,72 @@
 
       let running = false;
       const circle = document.getElementById("pacerCircle");
+      const phaseLbl = document.getElementById("pacerPhaseLbl");
       const pBtn = document.getElementById("pacerToggleBtn");
       const modeBtn = document.getElementById("pacerModeBtn");
+      const soundBtn = document.getElementById("pacerSoundBtn");
+      const vibeBtn = document.getElementById("pacerVibeBtn");
+
+      const runPhase = (cls, label, ms, vibePat, chimeHz, filterHz) => {
+        if (!running) return;
+        circle.classList.remove("idle", "inhale", "topup", "exhale");
+        circle.style.transitionDuration = (ms / 1000).toFixed(2) + "s";
+        // Force reflow so exact phase duration always takes effect smoothly
+        void circle.offsetWidth;
+        circle.classList.add(cls);
+        if (phaseLbl) phaseLbl.textContent = label;
+        pacerVibe(vibePat);
+        pacerChime(chimeHz, 1.8);
+        pacerPadSweep(filterHz, ms / 1000);
+        if (pacerTickTimer) clearInterval(pacerTickTimer);
+        const endAt = Date.now() + ms;
+        const paint = () => {
+          const left = Math.max(1, Math.ceil((endAt - Date.now()) / 1000));
+          circle.textContent = String(left);
+        };
+        paint();
+        pacerTickTimer = setInterval(() => {
+          if (!running) { clearInterval(pacerTickTimer); pacerTickTimer = null; return; }
+          if (Date.now() >= endAt - 80) return;
+          paint();
+        }, 200);
+      };
 
       const runCycle = () => {
+        if (!running) return;
+        while (pacerTimers.length) clearTimeout(pacerTimers.pop());
         if (pacerMode === "sigh") {
-          circle.textContent = tx("pacerIn");
-          circle.classList.remove("exhale");
-          circle.classList.add("inhale");
-          pacerSubTimer = setTimeout(() => {
-            if (!running) return;
-            circle.textContent = tx("pacerHoldIn");
-            pacerSubTimer = setTimeout(() => {
-              if (!running) return;
-              circle.textContent = tx("pacerOut");
-              circle.classList.remove("inhale");
-              circle.classList.add("exhale");
-            }, 1000);
-          }, 2500);
+          runPhase("inhale", tx("pacerIn"), 2500, [22], 329.63, 760);
+          pacerTimers.push(setTimeout(() => {
+            runPhase("topup", tx("pacerHoldIn"), 1000, [16, 45, 16], 392.0, 960);
+          }, 2500));
+          pacerTimers.push(setTimeout(() => {
+            runPhase("exhale", tx("pacerOut"), 6500, [38], 261.63, 280);
+          }, 3500));
         } else {
-          circle.textContent = tx("pacerIn4");
-          circle.classList.remove("exhale");
-          circle.classList.add("inhale");
-          pacerSubTimer = setTimeout(() => {
-            if (!running) return;
-            circle.textContent = tx("pacerOut6");
-            circle.classList.remove("inhale");
-            circle.classList.add("exhale");
-          }, 4000);
+          runPhase("inhale", tx("pacerIn4"), 4000, [22], 329.63, 780);
+          pacerTimers.push(setTimeout(() => {
+            runPhase("exhale", tx("pacerOut6"), 6000, [38], 261.63, 280);
+          }, 4000));
         }
       };
+
+      soundBtn.addEventListener("click", () => {
+        state.pacerSound = !state.pacerSound;
+        saveState();
+        soundBtn.classList.toggle("pacer-pill-on", !!state.pacerSound);
+        soundBtn.textContent = state.pacerSound ? tx("pacerSoundOn") : tx("pacerSoundOff");
+        if (state.pacerSound && running) startPacerAudio();
+        else stopPacerAudio();
+      });
+
+      vibeBtn.addEventListener("click", () => {
+        state.pacerHaptic = state.pacerHaptic === false ? true : false;
+        saveState();
+        vibeBtn.classList.toggle("pacer-pill-on", state.pacerHaptic !== false);
+        vibeBtn.textContent = state.pacerHaptic !== false ? tx("pacerVibeOn") : tx("pacerVibeOff");
+        if (state.pacerHaptic !== false) pacerVibe([18]);
+      });
 
       modeBtn.addEventListener("click", () => {
         stopPacer();
@@ -5916,13 +6122,17 @@
       pBtn.addEventListener("click", () => {
         running = !running;
         if (running) {
+          if (state.pacerSound) startPacerAudio();
           pBtn.textContent = tx("pacerStop");
           runCycle();
           pacerTimer = setInterval(runCycle, 10000);
         } else {
           stopPacer();
-          circle.classList.remove("inhale", "exhale");
-          circle.textContent = tx("pacerReady");
+          circle.classList.remove("inhale", "topup", "exhale");
+          circle.classList.add("idle");
+          circle.style.transitionDuration = "0.5s";
+          circle.textContent = pacerMode === "sigh" ? "Sigh" : "4–6";
+          if (phaseLbl) phaseLbl.textContent = tx("pacerReady");
           pBtn.textContent = tx("pacerStart");
         }
       });
@@ -5955,7 +6165,7 @@
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.3.4 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.4.0 · 27.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -5978,13 +6188,14 @@
           </div>
 
           <div class="theory-block" style="margin-top:12px;">
-            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.3.4:</strong> шапка получила глубокий зелёно-оливково-золотой градиент и тонкую зернистость; убраны цветные полоски над модулями — теперь у каждого раздела собственный мягкий тонированный градиент и лёгкая фактура бумаги (<code>grain_soft.png</code>) под текстом.</p>
+            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.4.0:</strong> переработан дыхательный тренажёр — идеальная центровка и отсчёт секунд внутри шара, подпись фазы в одну строку снизу, точные тайминги для режима «Вздох (Stanford)», мягкая вибрация и отключаемый офлайн-эмбиент (Web Audio API).</p>
           </div>
 
           <details class="about-details">
             <summary>${tx("aboutLogSum")} — прошлые обновления</summary>
             <div class="about-details-body about-history-scroll">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.3.4</strong> — градиент и зерно в шапке, мягкие тонированные карточки модулей без полосок сверху.</li>
                 <li><strong>v3.3.3</strong> — шум перенесён под карточки и смягчён.</li>
                 <li><strong>v3.3.2</strong> — добавлен настоящий монохромный плёночный шум (<code>grain.png</code>), затемнён фон в обеих темах.</li>
                 <li><strong>v3.3.1</strong> — затемнена шапка, исправлено смещение фиксированной шапки на iPhone (flush + safe-area), прошлые обновления вынесены в прокручиваемый блок.</li>
