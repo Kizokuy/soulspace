@@ -1274,5 +1274,234 @@
       ]
     },
     "script": "[SCRIPT FOR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 6, ~4.5 MIN.]\n\nTopic: Sexual dysfunctions — sorting out causes and the sex-therapy algorithm.\n\n[Intro — 0:00–0:40]\nIn our sixth and final module, we pull everything together: how to tell biological or medication-induced causes from psychological ones, and how one of sex therapy's best-supported protocols — Sensate Focus — actually works.\n\n[Block 1. Organic, Medication, or Psychogenic? — 0:40–1:55]\nSafety rule number one is biopsychosocial differentiation. Gradual onset, generalization (even during masturbation), loss of morning erections, and diabetes, hypertension, or smoking point to organic factors — erectile dysfunction can even flag cardiovascular risk years early. Always audit medications, especially SSRIs and beta-blockers. If difficulties are situational and morning erections stay intact, psychogenic factors move to center stage.\n\n[Block 2. The Spectatoring and SIS1 Trap — 1:55–3:05]\nIn the psychogenic cycle, high SIS1 — evaluative anxiety — drives the bus. The person turns into a critic grading their own body from the sidelines. That triggers a sympathetic defense surge, literally blocking arousal and reinforcing dread for next time.\n\n[Block 3. Sensate Focus — 3:05–4:30]\nThe classic way out is Masters & Johnson's Sensate Focus in Weiner and Avery-Clark's modern mindfulness formulation. Stage one temporarily takes penetration and genital touch off the table: partners alternate offering non-demand touch while focusing strictly on their own tactile sensations — temperature, texture, pressure. Once the pressure to \"perform\" drops, the brake lifts, and stage two gradually reintroduces genital touch and full intimacy. It is physiology, cognitive science, and mindfulness working hand in hand."
+  },
+  {
+    "id": "m7",
+    "num": "Module 7",
+    "shortTitle": "Psychodynamics & Depth Psychology",
+    "title": "Practical Psychodynamics: Defenses, Patterns & Evidence-Based Approach",
+    "duration": "12–16 hours",
+    "languages": "RU · UK · EN · KO · FR",
+    "goal": "Learn to spot repeating relational patterns, distinguish mature from defensive reactions, understand transference and the Shadow without mysticism — and recognize honest boundaries between self-reflection, CBT, and in-person psychodynamic therapy.",
+    "sources": [
+      {
+        "title": "Jonathan Shedler — The Efficacy of Psychodynamic Psychotherapy (American Psychologist, 2010)",
+        "format": "PubMed / PDF",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20141265/",
+        "note": "Landmark meta-analytic review of the evidence base for modern psychodynamic psychotherapy."
+      },
+      {
+        "title": "NCBI Bookshelf / StatPearls — Defense Mechanisms (NBK559106)",
+        "format": "Open textbook",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK559106/",
+        "note": "Classification of primitive, neurotic, and mature defense mechanisms based on Vaillant and McWilliams."
+      },
+      {
+        "title": "NCBI Bookshelf / StatPearls — Transference and Countertransference (NBK570565)",
+        "format": "Open textbook",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK570565/",
+        "note": "Clinical overview of transference, countertransference, and how early expectations replay in current relationships."
+      },
+      {
+        "title": "Nancy McWilliams — Psychoanalytic Diagnosis (2nd ed.) & George Vaillant — Ego Mechanisms of Defense",
+        "format": "Core monograph",
+        "url": "https://www.guilford.com/books/Psychoanalytic-Diagnosis/Nancy-McWilliams/9781462543694",
+        "note": "Foundational map of defenses, levels of personality organization, and compassionate psychodynamic assessment."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m7_c1",
+        "text": "Notice your automatic defense mechanisms (primitive, neurotic, mature)",
+        "detail": "Distinguish a defensive reflex (such as devaluation or intellectualization) from a conscious choice."
+      },
+      {
+        "id": "m7_c2",
+        "text": "Recognize transference and repeating relational scripts",
+        "detail": "Pause to ask: \"Am I reacting to this person today, or to an older hurt they accidentally brushed against?\""
+      },
+      {
+        "id": "m7_c3",
+        "text": "Grasp the practical meaning of 'good enough', containment, and the Shadow",
+        "detail": "Translate ideas from Winnicott, Bion, and Jung into everyday skills for accepting imperfection and hard emotions."
+      },
+      {
+        "id": "m7_c4",
+        "text": "Know Shedler's 7 core features of modern psychodynamic therapy",
+        "detail": "See how 21st-century psychodynamics goes far beyond couches and blaming parents."
+      },
+      {
+        "id": "m7_c5",
+        "text": "Tell healthy self-reflection apart from endless rumination",
+        "detail": "Spot when digging into the past stops bringing relief and it is time to act in the present."
+      },
+      {
+        "id": "m7_c6",
+        "text": "Know when CBT/DBT fits better than psychodynamic therapy",
+        "detail": "Match tool to task: acute symptoms and stabilization vs chronic relational and self-image patterns."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. From Classical Freud to Modern Evidence-Based Psychodynamics",
+        "body": "Pop culture often reduces psychoanalysis to a caricature: a couch, Freudian slips, and blaming everything on childhood. Modern psychodynamic therapy (Shedler, 2010; MBT by Fonagy & Bateman; TFP by Kernberg) has long moved past rigid dogma: its aim is not to unearth one buried secret, but to help people <strong>see unconscious scripts, emotions, defenses, and relational expectations</strong> so they have greater freedom of choice in the present.",
+        "bullets": [
+          "<strong>Dogma-free anchors:</strong> Shedler's 7 features focus on affect and avoidance of distressing feelings, recurring themes, past experience (as a lens on the present), interpersonal relationships, the therapy relationship, and fantasy life.",
+          "<strong>What research supports:</strong> Shedler's review found effect sizes comparable to CBT, with a notable hallmark — <em>gains often continue to grow after therapy ends</em>.",
+          "<strong>Honest boundary:</strong> Freud's literal psychosexual stages, the Oedipal template, and universal dream symbolism are not established scientific facts; they are best viewed as historical metaphors."
+        ]
+      },
+      {
+        "heading": "2. The Map of Defense Mechanisms (Vaillant & McWilliams)",
+        "body": "A defense mechanism is neither a flaw nor a manipulation trick — it is the psyche's automatic shield against overwhelming anxiety, shame, or helplessness. Defenses are commonly organized into three tiers of maturity: the higher the stress and exhaustion, the lower our automatic fallback tends to drop.",
+        "bullets": [
+          "<strong>Primitive (early) defenses:</strong> <em>splitting</em> (\"all good or all bad\"), <em>projection</em> (attributing your own unacceptable feelings to someone else), <em>denial</em>, and <em>projective identification</em>.",
+          "<strong>Neurotic (intermediate) defenses:</strong> <em>repression</em>, <em>intellectualization</em> (cold analysis instead of grief), <em>rationalization</em>, <em>displacement</em> (snapping at a partner instead of a boss), and <em>reaction formation</em>.",
+          "<strong>Mature defenses:</strong> <em>humor</em> (warm, not self-deprecating), <em>sublimation</em> (channeling anger or pain into art, exercise, or service), <em>suppression</em> (consciously postponing worry until evening), <em>altruism</em>, and <em>anticipation</em> (realistic planning without panic)."
+        ]
+      },
+      {
+        "heading": "3. Transference, Object Relations & the Practical Shadow",
+        "body": "The brain saves energy by projecting old \"relationship maps\" onto new people. If criticism once meant danger of rejection, a coworker's neutral remark can trigger disproportionate alarm — that is <strong>everyday transference</strong>. Object relations and analytical thinkers (Winnicott, Bion, Klein, Jung) offer a down-to-earth vocabulary for these inner conflicts.",
+        "bullets": [
+          "<strong>Object relations:</strong> we interact not only with real people, but also with internalized templates (\"the strict parent's voice\", \"the fragile caregiver I must not upset\").",
+          "<strong>Containment (Bion) & 'good enough' care (Winnicott):</strong> the ability to hold intense feelings without panic or counter-attack, gradually returning them in manageable form.",
+          "<strong>The practical Shadow (Jung):</strong> not mysticism, but exiled \"unacceptable\" traits — anger, ambition, neediness, envy. Forbidden, the Shadow leaks out as blowups or self-sabotage; acknowledged, it becomes energy and clear boundaries."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the main difference between projection and transference?",
+        "options": [
+          "Projection attributes your current feelings/impulses to someone else right now; transference replays older expectations and roles from significant past relationships onto a new person",
+          "They are completely identical synonyms",
+          "Transference happens only in analysts, and projection only in children",
+          "Projection is always mature, while transference is a mental disorder"
+        ],
+        "correct": 0,
+        "explanation": "Projection is immediate and local (\"you hate me\" when I feel angry), whereas transference activates a broader relational template (\"every boss acts like my critical father\")."
+      },
+      {
+        "q": "Which defense mechanism is considered the most mature in George Vaillant's hierarchy?",
+        "options": [
+          "Denial",
+          "Splitting",
+          "Sublimation",
+          "Passive aggression"
+        ],
+        "correct": 2,
+        "explanation": "Sublimation, humor, anticipation, altruism, and conscious suppression let us process difficult feelings without distorting reality or damaging relationships."
+      },
+      {
+        "q": "After a painful breakup, someone says flatly, \"From an evolutionary standpoint, pair dissolution is statistically normal,\" while unable to sleep at night. Which defense is active?",
+        "options": [
+          "Sublimation",
+          "Intellectualization",
+          "Splitting",
+          "Humor"
+        ],
+        "correct": 1,
+        "explanation": "Intellectualization retreats into safe abstract reasoning to avoid facing raw grief and vulnerability directly."
+      },
+      {
+        "q": "When is CBT/DBT usually a better first choice than deep psychodynamic exploration?",
+        "options": [
+          "Never — psychoanalysis is always faster and more universal",
+          "During acute panic attacks, insomnia, compulsive checking, or severe crisis when concrete stabilization skills are needed right now",
+          "Only for people under age 18",
+          "CBT and psychodynamics are incompatible and should never both be studied"
+        ],
+        "correct": 1,
+        "explanation": "Acute symptoms and crises respond best to structured behavioral/stabilization protocols (CBT, CBT-I, DBT, PFA); psychodynamics shines with chronic relational patterns and identity struggles."
+      }
+    ],
+    "reflection": {
+      "title": "Inventory of One Pattern and Defense",
+      "prompt": "Recall a recent moment when your reaction felt noticeably stronger than the event itself. (1) Who or what older scene did the other person's tone echo (possible transference)? (2) Which defense kicked in first — devaluation, shutting down, intellectualizing, rescuing, resentment? (3) What slightly more mature response could you try next time?"
+    },
+    "clinicalCase": {
+      "scenario": "Anna (32) notices that all her relationships follow the same arc: at first her partner feels \"perfect and meant to be,\" then after 3–4 months any tiredness or request for alone time feels like betrayal. She immediately turns cold, devalues him (\"he is shallow and selfish\"), and leaves first so she \"won't get abandoned.\"",
+      "question": "Which psychodynamic mechanisms are visible here, and how can she gently break the cycle without self-blame?",
+      "answer": "Three mechanisms stand out: (1) <strong>splitting</strong> (swinging between \"ideal\" and \"awful\" instead of holding a whole human with strengths and limits), (2) <strong>transference / abandonment expectation</strong> (a partner's pause is read as rejection), and (3) <strong>devaluation and preemptive exit</strong> as armor against intolerable hurt. Practical exit: notice the physical \"flip\" moment, restore shades of gray (\"he is tired tonight, not permanently done with me\"), name the fear directly instead of freezing out, and consider MBT, TFP, or psychodynamic therapy if the cycle keeps repeating over years."
+    },
+    "readings": [
+      {
+        "title": "Transference & Countertransference in Everyday Life (and Why They Matter)",
+        "source": "StatPearls NBK570565 · Clinical Psychodynamics",
+        "readTime": "6 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK570565/",
+        "content": "<p><strong>Transference</strong> is not a rare event confined to a therapist's couch — it is a basic feature of human memory. The brain predicts the present using past templates: if closeness in early life often led to criticism, control, or sudden withdrawal, the nervous system stores a rule: <em>\"letting your guard down is unsafe.\"</em></p><p>When a new partner, manager, or friend triggers a tiny familiar cue (a sigh, a delayed text, a flat tone), a double exposure appears: the real person stands in front of you, overlaid by an old film. That is why anger or dread can feel disproportionate — you are responding not to 10% of today, but to 90% accumulated history.</p><p><strong>Countertransference</strong> in therapy describes the clinician's emotional response to the client, which often offers clues about relational dynamics. In everyday life, a parallel happens when a brief chat leaves you feeling unexplained irritation, an urge to rescue someone, or a rush to escape. Noticing that reaction <em>before</em> acting prevents many impulsive conflicts.</p><p><strong>A 3-question reality filter:</strong></p><ul><li>\"What is the objective fact here, stripped of my interpretation?\"</li><li>\"What percentage of my reaction belongs to today vs old experience?\"</li><li>\"If I weren't bracing for the old script, how would I respond right now?\"</li></ul>"
+      },
+      {
+        "title": "The Map of Defense Mechanisms: From Splitting to Mature Resilience",
+        "source": "StatPearls NBK559106 · Vaillant & McWilliams",
+        "readTime": "7 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK559106/",
+        "content": "<p>The biggest mistake when learning about defenses is trying to rip them out or shame yourself for having them. Your defenses once <strong>helped you survive and stay intact</strong>. The goal is not to drop the shield completely, but to make it more flexible and suited to today's reality.</p><p><strong>1. Primitive (early) defenses</strong> show up under heavy stress, exhaustion, or shaky anchors: <em>splitting</em> (\"all good / all bad\"), <em>projection</em> (seeing your own anger or envy in someone else), and <em>denial</em> of obvious danger or loss. They deliver quick simplicity, yet distort reality and strain closeness.</p><p><strong>2. Neurotic defenses</strong> keep contact with reality while hiding raw feeling: <em>intellectualization</em> (analyzing a breakup like an academic paper instead of crying), <em>rationalization</em> (\"I didn't even want it anyway\"), <em>displacement</em> (snapping at a loved one after a harsh boss), <em>repression</em>, and turning anger inward.</p><p><strong>3. Mature defenses</strong> (George Vaillant): <em>sublimation</em>, <em>humor</em> (warm rather than cutting), <em>altruism</em>, <em>anticipation</em> (realistic preparation), and <em>conscious suppression</em> (telling worry: \"I'll return to you tomorrow at 6 PM; right now I sleep\").</p><p><strong>Helpful mindset:</strong> don't demand instant Zen calm. If you catch yourself starting to devalue someone and take a 20-minute pause instead of blowing up, you have already stepped up one floor.</p>"
+      },
+      {
+        "title": "Object Relations, Containment & the Practical Shadow (Winnicott, Bion, Jung)",
+        "source": "Nancy McWilliams · Object Relations & Analytical Psychology",
+        "readTime": "6 min",
+        "url": "https://www.guilford.com/books/Psychoanalytic-Diagnosis/Nancy-McWilliams/9781462543694",
+        "content": "<p><strong>The 'good enough' standard (Donald Winnicott)</strong> is one of the most liberating ideas in 20th-century psychology. Perfect attunement without frustration is neither possible nor healthy: resilience grows through manageable ruptures followed by <em>acknowledgment and repair</em>. That relieves toxic perfectionism in parenting, partnership, and self-talk.</p><p><strong>Containment (Wilfred Bion)</strong> does not mean silently absorbing abuse. It means tolerating intense emotion — yours or a loved one's — without panicking or hurling blame back. Over time, your inner \"container\" expands: what once felt catastrophic becomes a wave you can ride out.</p><p><strong>The practical Shadow (Carl Jung)</strong> is often wrapped in mysticism, yet its psychological core is grounded and simple. Early messages teach us: \"anger is bad,\" \"pride is shameful,\" \"weakness is forbidden.\" Exiled parts do not vanish — they move into the Shadow. In daily life this shows up as sudden intense annoyance toward bold, confident, or \"lazy\" people: we often resent what we forbade ourselves.</p><p><strong>One-week reflection:</strong> when someone irritates you intensely without harming you, ask gently: <em>\"What trait or permission does this person claim that I strictly forbid myself?\"</em> The answer often unlocks surprising energy.</p>"
+      },
+      {
+        "title": "The Evidence Base for Psychodynamics (Shedler, MBT, TFP) & Honest Limits",
+        "source": "Shedler (2010), PubMed 20141265",
+        "readTime": "6 min",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20141265/",
+        "content": "<p>The old \"CBT vs psychoanalysis\" rivalry is outdated. Jonathan Shedler's review (<em>American Psychologist</em>, 2010) showed that modern short- and long-term psychodynamic therapy carries <strong>empirical support</strong> for depression, anxiety, somatic symptoms, and personality difficulties — and its gains often keep strengthening after therapy ends as people internalize a habit of kind self-reflection.</p><p>Two structured modern approaches stand out for emotional instability and entrenched conflict: <strong>MBT</strong> (<em>Mentalization-Based Treatment</em>, Bateman & Fonagy — maintaining curiosity about what is happening in your own and another's mind under stress) and <strong>TFP</strong> (<em>Transference-Focused Psychotherapy</em>, Kernberg).</p><p><strong>Where self-analysis helps — and where it can backfire:</strong></p><ul><li><strong>Helps:</strong> spotting repeating scripts, easing shame over \"weird\" reactions, improving boundaries and partner choices, deepening reflection.</li><li><strong>Backfires (trap):</strong> turning into endless \"why was I like this at age 6?\" without taking present-day action, or slapping labels on yourself (\"I'm a narcissist,\" \"that's a psychotic defense\").</li><li><strong>Golden rule of pairing:</strong> calm acute panic, insomnia, and overwhelm first with <strong>Self-Help skills (CBT/DBT/breathing)</strong>; once the fire dies down, use the <strong>psychodynamic lens</strong> to understand why it keeps reigniting.</li></ul>"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Defense mechanism",
+          "simple": "An automatic mental airbag that softens anxiety or shame — sometimes at the cost of distorting reality."
+        },
+        {
+          "term": "Transference",
+          "simple": "When a new person accidentally presses an old button, triggering feelings sized for past hurt or expectation."
+        },
+        {
+          "term": "Countertransference",
+          "simple": "The feeling stirred inside you (or a therapist) in response to someone else — often a useful clue about the dynamic."
+        },
+        {
+          "term": "Splitting",
+          "simple": "Black-and-white thinking about people: \"either perfect savior or cruel betrayer,\" with no shades of gray."
+        },
+        {
+          "term": "Containment",
+          "simple": "Staying steady enough to hold strong emotion — yours or a loved one's — without panic, fleeing, or counter-attack."
+        },
+        {
+          "term": "Shadow (practical meaning)",
+          "simple": "Living desires, anger, vulnerability, or ambition you once hid because you decided \"I'm not allowed to be like that.\""
+        }
+      ],
+      "examples": [
+        {
+          "title": "A dishes argument that is 90% transference",
+          "text": "Your partner sighs: \"You left the mug again.\" Sudden rage flashes up like you are ten years old being shamed for every mistake. Spotting that jump lets you answer about the mug, not the old wound."
+        },
+        {
+          "title": "Intellectualizing after a breakup",
+          "text": "Someone reads attachment-style articles for hours and dissects their ex flawlessly, yet refuses to cry for even five minutes. Feeling feels \"illogical\" — thinking is acting as armor against grief."
+        },
+        {
+          "title": "The Shadow in irritation at a coworker",
+          "text": "You feel intensely annoyed by a colleague who calmly declines overtime and logs off at 6 PM sharp. Often it flags something you forbade yourself: rest and boundaries."
+        }
+      ],
+      "footnotes": [
+        "Literal Freudian dream symbolism (\"stairs always mean X\") is not scientifically supported; modern clinicians interpret images only through a person's own associations.",
+        "Calling every disagreement \"projection\" or \"gaslighting\" misuses clinical words. Psychodynamics works best as a mirror for yourself, not a weapon against others.",
+        "Self-reflection cannot replace therapy for entrenched painful relationships, trauma, or chronic numbness: our blind spots are often visible only in a safe real relationship."
+      ]
+    },
+    "script": "Gentle 5-Minute Self-Reflection Algorithm (no self-blame):\n\n1. FACT WITHOUT JUDGMENT: What literally happened (what would a camera record)?\n2. REACTION INTENSITY: How strong was my reaction from 0 to 10? Does it match the event?\n3. OLD ECHO (TRANSFERENCE): What past scene or fear does this resemble? (\"I feel dismissed / abandoned / judged again\")\n4. ACTIVE DEFENSE: Splitting / resentment / shutting down / devaluing / over-analyzing / displacing anger / self-blame?\n5. NEED UNDERNEATH: What important value am I actually protecting (respect, safety, room for mistakes, closeness)?\n6. ONE FLOOR UP: What single simple phrase or action today would be slightly more mature and honest?\n\nReminder: the goal is NOT to blame the past or label yourself — it is to notice the automatic script and regain choice in the present."
   }
 ]
