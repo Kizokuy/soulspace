@@ -1,4 +1,4 @@
-const CACHE_NAME = "soulspace-pwa-v24";
+const CACHE_NAME = "soulspace-pwa-v25";
 const ASSETS = [
   "./",
   "./index.html",
