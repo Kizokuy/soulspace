@@ -1,17 +1,17 @@
 {
-  "name": "Психология, психотерапия и сексология — Курс",
-  "short_name": "ПсихоКурс",
-  "description": "Интерактивный академический курс для глубокого самостоятельного изучения психологии, психотерапии и сексологии.",
+  "name": "ПсихоАтлас — Психология, психотерапия и сексология",
+  "short_name": "ПсихоАтлас",
+  "description": "Интерактивный справочник и практики самопомощи по психологии, доказательной психотерапии и сексологии.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0b1120",
+  "background_color": "#0f172a",
   "theme_color": "#0f172a",
   "lang": "ru",
   "icons": [
     {
-      "src": "./icon.svg",
+      "src": "./icon.svg?v=230",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
