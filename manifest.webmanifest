@@ -1,29 +1,29 @@
 {
-  "name": "ПсихоАтлас — Психология, психотерапия и сексология",
-  "short_name": "ПсихоАтлас",
-  "description": "Интерактивный справочник и практики самопомощи по психологии, доказательной психотерапии и сексологии.",
+  "name": "SoulSpace — Психология, психотерапия и сексология",
+  "short_name": "SoulSpace",
+  "description": "Тёплое пространство для понимания себя, доказательной психологии, сексологии и мягкой самопомощи.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0f172a",
-  "theme_color": "#0f172a",
+  "background_color": "#161211",
+  "theme_color": "#c46b4b",
   "lang": "ru",
   "icons": [
     {
-      "src": "./icon-192.png?v=240",
+      "src": "./icon-192.png?v=300",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./icon-512.png?v=240",
+      "src": "./icon-512.png?v=300",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./icon.svg?v=240",
+      "src": "./icon.svg?v=300",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
