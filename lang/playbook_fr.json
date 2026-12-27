@@ -1,0 +1,876 @@
+[
+  {
+    "id": "stage",
+    "cat": "life",
+    "tag": "Prise de parole",
+    "mod": "m1",
+    "readMin": "4 min",
+    "title": "Trac et peur de parler en public",
+    "summary": "Comment cesser de lutter contre l'anxiété, transformer l'adrénaline en énergie et prendre la parole avec calme.",
+    "soothe": "Arrêtez-vous une seconde et expirez plus longuement que d'habitude. Le fait que votre cœur batte fort, que vos mains s'échauffent ou que votre voix tremble n'est <strong>ni un signe d'échec ni une faiblesse</strong>. Votre corps mobilise simplement davantage d'oxygène et d'attention parce que ce moment compte pour vous. Vous êtes capable d'avancer même avec un léger trac.",
+    "why": "Lorsque le cerveau identifie la scène comme une « menace d'évaluation », il déclenche la réponse sympathique (« combat/fuite »). Le paradoxe est que l'ordre brutal « calme-toi tout de suite » amplifie souvent l'anxiété, car passer directement d'une forte activation au calme complet est physiologiquement difficile.",
+    "steps": [
+      "<strong>Faites 3 cycles de « soupir cyclique »</strong> (Stanford, Balban et al., 2023) : une grande inspiration par le nez → une courte inspiration supplémentaire par le nez → une expiration très lente et longue par la bouche. Cela apaise rapidement les tremblements corporels.",
+      "<strong>Recadrez l'étiquette (Brooks, 2014) :</strong> au lieu de « j'ai peur, il faut que je me calme », dites-vous à voix haute ou intérieurement : <em>« Je suis enthousiaste et mobilisé(e) : c'est de l'énergie pour bien présenter »</em>.",
+      "<strong>Ancrage dans les pieds :</strong> sentez le contact de vos pieds avec le sol, abaissez légèrement les épaules et desserrez la mâchoire (une mâchoire crispée envoie immédiatement un signal de danger au cerveau).",
+      "<strong>Tournez votre attention vers l'extérieur :</strong> pendant les 20 premières secondes, repérez 2 ou 3 visages calmes et bienveillants, et parlez comme si vous expliquiez votre idée à un bon ami autour d'une table.",
+      "<strong>Autorisez-vous une micro-pause :</strong> si vous perdez le fil, prenez tranquillement une gorgée d'eau et accordez-vous 2 secondes de silence. Pour le public, une pause projette de l'assurance, pas une erreur."
+    ],
+    "techniques": [
+      {
+        "name": "Réévaluation de l'anxiété en enthousiasme",
+        "desc": "Les recherches montrent que passer de « l'anxiété » (forte activation, négative) à « l'enthousiasme / élan » (forte activation, positive) est plus efficace que d'essayer de se « calmer » et améliore la qualité du discours.",
+        "src": "Alison Wood Brooks (2014), Journal of Experimental Psychology: General"
+      },
+      {
+        "name": "Soupir cyclique (Physiological Sigh)",
+        "desc": "La double inspiration nasale réouvre les alvéoles pulmonaires affaissées, et la longue expiration ralentit en douceur la fréquence cardiaque via le nerf vague.",
+        "src": "Balban et al. (2023), Cell Reports Medicine (Stanford)"
+      },
+      {
+        "name": "Exposition graduée (échelle du courage)",
+        "desc": "La peur de la scène ne diminue que par une expérience douce et répétée : s'enregistrer seul → envoyer un vocal à un ami → poser une question en petit groupe → brève intervention → présentation complète.",
+        "src": "TCC de l'anxiété sociale (OpenStax Psychology 2e, chap. 6 / StatPearls)"
+      }
+    ],
+    "script": "« Mon corps me fournit simplement du carburant. Je n'ai pas besoin d'être un robot parfait sans pouls : il me suffit d'être une personne vivante qui souhaite partager une idée utile. »",
+    "trap": "N'apprenez pas votre texte mot à mot (un seul mot oublié fait s'écrouler tout l'édifice) et ne vous surveillez pas toutes les 10 secondes (« est-ce que ma main tremble ? »). Appuyez-vous sur 3 à 5 idées clés.",
+    "flag": "Si la peur du jugement et l'évitement bloquent vos études, votre travail ou vos rencontres depuis des mois, la solution la plus efficace est un parcours structuré de TCC pour l'anxiété sociale avec un psychothérapeute."
+  },
+  {
+    "id": "panic",
+    "cat": "life",
+    "tag": "Anxiété / panique",
+    "mod": "m4",
+    "readMin": "5 min",
+    "title": "Panique aiguë ou montée émotionnelle intense (8–10/10)",
+    "summary": "Un protocole d'urgence doux pour retrouver votre souffle, ralentir le pouls et traverser la vague sans vous faire de mal.",
+    "soothe": "En ce moment même, si vous lisez ces lignes en proie à une peur intense : <strong>vous ne devenez pas fou/folle et vous n'êtes pas en train de mourir d'une attaque de panique</strong>. Une vague d'adrénaline est toujours limitée dans le temps : son pic dure généralement 5 à 10 minutes et retombe inévitablement dès qu'on cesse de l'alimenter avec de nouvelles pensées effrayantes. Traversons-la étape par étape.",
+    "why": "Pendant une panique, l'amygdale déclenche une fausse alerte : l'adrénaline accélère le cœur et la respiration. L'hyperventilation fait légèrement baisser le CO₂, provoquant vertiges ou picotements dans les doigts. On s'effraie alors des sensations elles-mêmes, et la boucle s'emballe.",
+    "steps": [
+      "<strong>Froid sur le visage (DBT TIPP) :</strong> passez de l'eau très fraîche sur votre visage ou appliquez une compresse froide sur les pommettes et les yeux pendant 20 à 30 secondes (prudence en cas de pathologie cardiaque). Cela déclenche le réflexe d'immersion et ralentit le pouls.",
+      "<strong>Expiration plus longue que l'inspiration :</strong> lancez le minuteur de respiration dans la section « Auto-aide » (inspiration 4 s → expiration 6 s) pendant 2 à 3 minutes. C'est bien la longue expiration qui désactive la panique.",
+      "<strong>Ancrage sensoriel « 5–4–3–2–1 » :</strong> nommez mentalement 5 objets autour de vous, 4 sensations tactiles (poids du corps sur la chaise, tissu), 3 sons, 2 odeurs et 1 goût.",
+      "<strong>Pause STOP :</strong> immobilisez-vous, ne prenez aucune décision importante, n'envoyez aucun message impulsif et ne cherchez pas vos symptômes sur Google tant que la vague n'est pas redescendue sous 5/10.",
+      "<strong>Après la décrue, vérification douce :</strong> « Que s'est-il réellement passé pendant ces 10 minutes ? Mon organisme a traversé un pic d'adrénaline — et je suis en sécurité. »"
+    ],
+    "techniques": [
+      {
+        "name": "Compétence TIPP de la thérapie comportementale dialectique (TCD/DBT)",
+        "desc": "Temperature (froid), Intense exercise (3 à 5 min de marche rapide), Paced breathing (longue expiration), Paired muscle relaxation (contracter à l'inspiration → relâcher à l'expiration).",
+        "src": "Marsha Linehan — DBT Skills Training"
+      },
+      {
+        "name": "Soupir cyclique (5 minutes)",
+        "desc": "Double inspiration par le nez + lente expiration par la bouche : réduit l'activation physiologique et améliore l'humeur plus vite qu'un simple repos passif.",
+        "src": "Balban et al. (2023), Cell Reports Medicine"
+      },
+      {
+        "name": "Décatastrophisation des sensations corporelles",
+        "desc": "Le cœur rapide et la sensation de manque d'air pendant la panique traduisent l'action du système sympathique, non un arrêt cardiaque. Cesser de lutter contre la sensation est le moyen le plus rapide de la laisser passer.",
+        "src": "TCC du trouble panique (Clark / StatPearls NBK470241)"
+      }
+    ],
+    "script": "« C'est simplement une décharge d'adrénaline. La sensation est désagréable, mais sans danger. Ma seule tâche pour les 5 prochaines minutes est d'expirer lentement et de laisser la vague passer. »",
+    "trap": "Ne fuyez pas systématiquement les lieux ordinaires (métro, magasin) : la fuite renforce la peur par renforcement négatif. Et ne respirez pas trop profondément ni trop vite, ce qui accentue les vertiges.",
+    "flag": "En cas de douleur thoracique oppressante nouvelle et intense, de malaise/évanouissement, d'asymétrie brutale du visage ou de troubles de la parole, ou d'essoufflement qui ne passe pas, consultez immédiatement les urgences médicales pour écarter une cause somatique."
+  },
+  {
+    "id": "mood",
+    "cat": "life",
+    "tag": "Humeur",
+    "mod": "m4",
+    "readMin": "5 min",
+    "title": "Abattement, humeur dépressive et manque d'énergie",
+    "summary": "Comment sortir en douceur d'une apathie pesante grâce à de petits pas, un minimum corporel et la vérification des pensées sombres.",
+    "soothe": "S'il vous est pénible aujourd'hui ne serait-ce que de vous lever ou de vous laver le visage, cessez s'il vous plaît de vous accuser de « paresse ». Quand la batterie du système nerveux est déchargée, le monde perd littéralement ses couleurs et le cerveau prédit un avenir sans issue. <strong>C'est un état temporaire du cerveau, pas la vérité sur votre vie ni votre caractère.</strong> Aujourd'hui, aucun exploit n'est demandé : un seul micro-pas bienveillant suffit.",
+    "why": "Dans un épisode dépressif s'installe un cercle vicieux : baisse d'énergie → annulation des sorties, tâches et plaisirs → disparition des renforcements positifs → chute encore plus profonde. Attendre « l'inspiration » à ce stade est inutile : l'énergie revient <em>après</em> une action douce.",
+    "steps": [
+      "<strong>Minimum physique de la journée :</strong> un verre d'eau, un repas simple quel qu'il soit, 10 à 15 minutes de lumière du jour près d'une fenêtre ou dehors, et une heure de lever à peu près stable.",
+      "<strong>Choisissez 1 action de 5 minutes (activation comportementale) :</strong> pas « ranger tout l'appartement », mais « laver deux tasses » ; pas « courir 5 km », mais « marcher jusqu'au coin de la rue et revenir ».",
+      "<strong>Autorisez-vous le « à 30 % » :</strong> faire quelque chose imparfaitement aujourd'hui vaut mieux que de viser la perfection sans jamais commencer.",
+      "<strong>Un contact humain réel :</strong> un court message à un proche (sans obligation de se plaindre — vous pouvez simplement demander de ses nouvelles).",
+      "<strong>Notez la pensée la plus lourde dans un journal ABCDE :</strong> séparez le fait de l'interprétation filtrée par la dépression (« je suis épuisé(e) en ce moment » ≠ « je suis un échec pour toujours »)."
+    ],
+    "techniques": [
+      {
+        "name": "Activation comportementale (Behavioral Activation)",
+        "desc": "L'une des méthodes les plus validées contre la dépression : réintroduire progressivement de petites actions source de lien ou d'accomplissement pour relancer le circuit du renforcement.",
+        "src": "Jacobson / Martell et al.; StatPearls NBK470241"
+      },
+      {
+        "name": "Défusion cognitive (ACT)",
+        "desc": "Ajoutez devant une pensée sombre les mots « je remarque que j'ai en ce moment la pensée que… ». Cela crée instantanément une distance entre vous et la voix dépressive.",
+        "src": "Steven Hayes — Acceptance and Commitment Therapy"
+      },
+      {
+        "name": "Autocompassion (les 3 étapes de Neff)",
+        "desc": "(1) Reconnaître : « c'est vraiment difficile en ce moment » ; (2) Humanité commune : « des millions de personnes traversent cela » ; (3) Bienveillance : vous dire les mots que vous offririez à un ami cher.",
+        "src": "Kristin Neff — Self-Compassion"
+      }
+    ],
+    "script": "« C'est difficile en ce moment non parce que je suis faible, mais parce que mes réserves sont à zéro. Je ne suis pas obligé(e) de régler toute ma vie aujourd'hui — je vais simplement faire un petit pas de 5 minutes. »",
+    "trap": "N'attendez pas que la motivation arrive sur le canapé et ne vous lancez pas dans un bilan sévère de votre vie en pleine nuit (la fatigue amplifie toujours l'ampleur des problèmes).",
+    "flag": "Si l'abattement, la perte de plaisir et les troubles du sommeil ou de l'appétit durent <strong>≥ 2 semaines</strong>, ou si des pensées que la vie n'a plus de sens ou d'automutilation apparaissent, consultez impérativement un médecin psychiatre (l'association thérapie et traitement apporte souvent un grand soulagement) ou appelez une ligne d'écoute de crise. Il est également utile de faire contrôler la TSH, la NFS, la ferritine, la vitamine B12 et la vitamine D."
+  },
+  {
+    "id": "sleep",
+    "cat": "life",
+    "tag": "Sommeil",
+    "mod": "m1",
+    "readMin": "4 min",
+    "title": "Insomnie et ruminations à 02h30 du matin",
+    "summary": "Protocole TCC-I validé scientifiquement : cesser de lutter contre l'oreiller et retrouver un sommeil prévisible.",
+    "soothe": "Si vous lisez ceci au milieu de la nuit : <strong>détournez tout de suite le regard de l'horloge et baissez la luminosité de votre écran</strong>. Le corps supporte sans problème une mauvaise nuit isolée. Plus vous vous énervez contre vous-même de ne pas dormir, plus le cortisol augmente. Laissez simplement votre corps se reposer tranquillement dans l'obscurité.",
+    "why": "Le sommeil est régulé par deux mécanismes (modèle de Borbély) : l'<em>adénosine</em> accumulée pendant la journée (pression de sommeil) et l'<em>horloge circadienne</em> (lumière le matin, obscurité le soir). Lorsqu'on se tourne et se retourne des heures avec anxiété, le cerveau finit par associer le lit lui-même à l'agacement et à l'éveil.",
+    "steps": [
+      "<strong>Règle des 20 minutes (contrôle du stimulus) :</strong> si vous ne dormez pas au bout d'environ 20 minutes et ressentez de l'agacement, levez-vous, passez dans une autre pièce avec une lumière tamisée, lisez un livre papier calme et ne revenez vous coucher qu'en cas de somnolence franche.",
+      "<strong>Retournez le réveil :</strong> compter « il ne me reste plus que 3 heures 42 de sommeil » déclenche à coup sûr une décharge d'adrénaline.",
+      "<strong>Heure de lever fixe :</strong> même après une nuit difficile, levez-vous à peu près à la même heure (±30 min) et exposez-vous à la lumière du jour pendant 10 à 20 minutes dans la première heure.",
+      "<strong>Soirée dégagée :</strong> pas de caféine moins de 8 à 10 heures avant le coucher (elle bloque l'adénosine) ; n'utilisez pas l'alcool comme somnifère (il fragmente la seconde moitié de la nuit et altère le sommeil paradoxal REM).",
+      "<strong>« Décharge des soucis » en journée :</strong> écrivez vos affaires en suspens sur papier 2 à 3 heures avant le coucher pour ne pas avoir à les résoudre au lit."
+    ],
+    "techniques": [
+      {
+        "name": "TCC-I (référence contre l'insomnie)",
+        "desc": "La thérapie cognitivo-comportementale de l'insomnie offre des résultats plus durables que les somnifères sur le long terme, en réapprenant au cerveau à associer le lit exclusivement au sommeil.",
+        "src": "OpenStax Psychology 2e (chap. 4); recommandations cliniques AASM / StatPearls"
+      },
+      {
+        "name": "Temps d'inquiétude constructif",
+        "desc": "Réservez 15 minutes en journée (pas avant de dormir !) pour noter vos inquiétudes et une prochaine action concrète. La nuit, rappelez-vous : « j'y reviendrai demain à 17h00 ».",
+        "src": "TCC de l'anxiété généralisée et de l'insomnie"
+      },
+      {
+        "name": "Modèle à deux processus du sommeil (Borbély)",
+        "desc": "Une lumière matinale stable synchronise la mélatonine, tandis que limiter les longues siestes préserve une bonne pression d'adénosine pour le soir.",
+        "src": "Borbély — Two-Process Model of Sleep Regulation"
+      }
+    ],
+    "script": "« Le sommeil n'est pas une tâche qu'on peut forcer par la volonté. Même un repos calme dans le noir récupère déjà le corps ; si je ne m'endors pas maintenant, je change tranquillement de pièce pendant 15 minutes. »",
+    "trap": "Ne « rattrapez » pas jusqu'à midi après une mauvaise nuit et ne restez pas au lit la journée avec un ordinateur portable : cela effondre la pression de sommeil pour la nuit suivante.",
+    "flag": "En cas de ronflements sonores avec pauses respiratoires (suspicion d'apnée du sommeil), d'impatiences/mouvements des jambes ou d'insomnie durant plus de 3 mois, consultez un médecin ou un spécialiste du sommeil."
+  },
+  {
+    "id": "procrastination",
+    "cat": "life",
+    "tag": "Épuisement",
+    "mod": "m1",
+    "readMin": "4 min",
+    "title": "Procrastination, blocage et épuisement professionnel (burn-out)",
+    "summary": "Comment relancer une tâche en suspens sans autocritique et distinguer la vraie fatigue de l'évitement.",
+    "soothe": "Respirez. Vous n'êtes pas une personne « cassée ou paresseuse ». Si vous remettez une tâche importante depuis cinq heures, vous essayez très probablement de <strong>vous protéger d'une émotion désagréable</strong> — peur de mal faire, ennui ou flou total. Dès qu'on réduit la taille du premier pas, le blocage recule.",
+    "why": "La procrastination est un mécanisme de régulation émotionnelle à court terme (renforcement négatif) : on regarde son téléphone → on se sent un peu soulagé → le cerveau retient l'évitement comme une récompense. Quant au burn-out (CIM-11), c'est un épuisement systémique dû à une surcharge chronique sans vraie récupération.",
+    "steps": [
+      "<strong>Diagnostiquez en 10 secondes :</strong> « Est-ce que je manque physiquement d'énergie (besoin de sommeil/repos) ou est-ce que la tâche m'effraie (besoin d'un micro-pas) ? »",
+      "<strong>Nommez l'émotion d'évitement :</strong> « J'ai peur de me planter / je ne sais pas par où commencer / je m'ennuie profondément » — mettre un mot dessus réduit déjà la tension.",
+      "<strong>Seuil d'entrée de 5 minutes :</strong> définissez un pas ridiculement petit (« ouvrir le document et esquisser le titre et 3 puces »). Au bout de 5 minutes, vous avez le droit d'arrêter.",
+      "<strong>Formule « si — alors » (Gollwitzer) :</strong> « Quand j'aurai bu mon café du matin, alors je fermerai mes messageries pendant 20 minutes et je commencerai le premier point. »",
+      "<strong>Vraie récupération en cas de burn-out :</strong> posez le téléphone une heure, marchez, dormez, voyez des proches en personne — faire défiler les réseaux <em>ne repose pas</em> le cerveau."
+    ],
+    "techniques": [
+      {
+        "name": "Intentions de mise en œuvre (Implementation Intentions)",
+        "desc": "Relier d'avance une action précise à un signal de temps ou de lieu augmente nettement la probabilité de passer à l'acte sans épuiser sa volonté.",
+        "src": "Peter Gollwitzer (1999) — American Psychologist"
+      },
+      {
+        "name": "Régulation émotionnelle plutôt qu'autoflagellation",
+        "desc": "Les études montrent que se pardonner d'avoir procrastiné réduit mieux les rechutes de procrastination que la honte ou les reproches sévères.",
+        "src": "Sirois & Pychyl (2013) — Procrastination & Emotion Regulation"
+      },
+      {
+        "name": "Détachement psychologique (Sonnentag)",
+        "desc": "Couper mentalement avec le travail et les messages professionnels le soir est un facteur clé scientifiquement prouvé de récupération face au burn-out.",
+        "src": "Sabine Sonnentag — Recovery from Work Stress"
+      }
+    ],
+    "script": "« Je n'ai pas besoin de finir tout le projet aujourd'hui. Il me suffit de travailler calmement 5 minutes sur le tout premier morceau — puis je verrai comment ça se passe. »",
+    "trap": "Ne confondez pas autocritique et discipline, et ne vous punissez pas par des nuits blanches pour rattraper le retard : cela ne fait qu'alimenter le cycle d'évitement suivant.",
+    "flag": "Si un épuisement total, une apathie et un cynisme persistent après 2 semaines de sommeil et de repos corrects, faites un bilan de base (TSH, NFS, ferritine, B12, vitamine D3) et parlez-en à un médecin ou un psychothérapeute."
+  },
+  {
+    "id": "conflict",
+    "cat": "life",
+    "tag": "Relations",
+    "mod": "m2",
+    "readMin": "5 min",
+    "title": "Dispute, rancœur ou tension dans le couple",
+    "summary": "Comment stopper l'escalade quand les émotions débordent et exprimer l'essentiel sans attaque ni silence glacial.",
+    "soothe": "Dans une dispute, les deux partenaires défendent rarement le simple fait d'avoir raison, mais plutôt leur <strong>besoin d'être entendus et en sécurité</strong>. Si votre pouls s'emballe en ce moment, ce n'est pas le bon moment pour prouver qui a tort. Vous pouvez simplement faire une pause et reprendre la discussion à tête reposée.",
+    "why": "Lorsque le pouls dépasse environ 100 battements/min (submersion physiologique), le cortex préfrontal perd en flexibilité : on perçoit une menace à la place des mots du partenaire et on glisse vers les 4 cavaliers de Gottman — critique, mépris, posture défensive ou repli silencieux (« mur »).",
+    "steps": [
+      "<strong>Temps mort convenu (20–30 minutes) :</strong> si la colère monte, dites que vous reviendrez à une heure précise (« je prends 25 minutes pour me calmer et on reprend à 20h30 »). Ne partez pas en silence en claquant la porte.",
+      "<strong>Ne ruminez pas les reproches pendant la pause :</strong> passez-vous de l'eau sur le visage, marchez, respirez en 4–6 — sinon vous reviendrez encore plus en colère.",
+      "<strong>Démarrage en douceur + formule CNV :</strong> (1) un fait sans « tu toujours / jamais », (2) votre émotion, (3) votre besoin, (4) une petite demande concrète.",
+      "<strong>Vérification d'attribution :</strong> avant de conclure « il/elle s'en fiche », trouvez au moins 3 causes liées à la situation (fatigue, surcharge, manque de sommeil, malentendu).",
+      "<strong>Limite saine :</strong> ne dites pas « tu n'as pas le droit de crier », mais « si la conversation tourne aux cris, je la mets en pause et je reviens quand on pourra se parler calmement »."
+    ],
+    "techniques": [
+      {
+        "name": "Antidotes aux 4 cavaliers (J. Gottman)",
+        "desc": "Critique → démarrage en douceur ; mépris → culture de reconnaissance et de respect ; défense → reconnaître ne serait-ce que 5 % de sa part ; mur → apaisement physiologique de 20 min ou plus.",
+        "src": "John Gottman — Longitudinal Couples Research"
+      },
+      {
+        "name": "Communication NonViolente (CNV / NVC)",
+        "desc": "La structure en quatre étapes « observation → sentiment → besoin → demande » réduit les réflexes défensifs de l'autre et oriente la dispute vers une solution.",
+        "src": "Marshall Rosenberg — Nonviolent Communication"
+      },
+      {
+        "name": "Écoute réfléchissante",
+        "desc": "Avant de répondre, reformulez l'essentiel de ce que dit votre partenaire : « est-ce que j'ai bien compris que ce qui t'a blessé(e), c'est… ? ». Cela désamorce la moitié des conflits en 2 minutes.",
+        "src": "Thérapie de couple / BCcampus Social Psychology"
+      }
+    ],
+    "script": "« Notre relation compte pour moi et je ne veux pas te parler sous le coup de la colère. Quand on ne s'est pas mis d'accord sur l'horaire, je me suis senti(e) contrarié(e) et tendu(e), parce que j'ai besoin de prévisibilité. Est-ce qu'on pourrait se prévenir une heure à l'avance la prochaine fois ? »",
+    "trap": "Évitez les mots « toujours / jamais », ne ramenez pas dans une seule dispute toutes les rancœurs des trois dernières années et n'essayez pas de « tout régler jusqu'au bout » à 1 heure du matin.",
+    "flag": "Si la relation comporte des violences physiques, de l'intimidation, du harcèlement ou de la coercition, il ne s'agit <strong>pas</strong> d'un problème de compétences de communication : la priorité absolue est votre sécurité physique et le soutien de proches ou de services spécialisés."
+  },
+  {
+    "id": "shame",
+    "cat": "life",
+    "tag": "Trauma / honte",
+    "mod": "m5",
+    "readMin": "5 min",
+    "title": "Flashback, sidération ou honte toxique",
+    "summary": "Revenir en douceur dans l'« ici et maintenant », sortir de la sidération et apaiser la honte destructrice.",
+    "soothe": "Si vous vous sentez soudain « déconnecté(e) », figé(e) ou envahi(e) par le sentiment aigu « je suis entièrement défectueux(se) », arrêtez-vous et posez une main sur votre poitrine ou serrez un objet frais dans votre paume. <strong>Cette réaction n'est ni de la folie ni un défaut.</strong> Autrefois, votre système nerveux a appris à vous protéger ainsi. Aujourd'hui, vous pouvez lui rappeler doucement que le danger appartient au passé.",
+    "why": "Après un stress intense ou un traumatisme, la « fenêtre de tolérance » (Dan Siegel) se rétrécit : le psychisme bascule soit en <em>hyperactivation</em> (panique, rage), soit en <em>hypoactivation</em> (brouillard, engourdissement, sensation d'irréalité). Et la honte toxique, contrairement à la culpabilité saine, attaque non pas l'acte, mais l'identité entière.",
+    "steps": [
+      "<strong>Orientation (orienting) :</strong> tournez lentement la tête et observez attentivement les coins de la pièce, la porte, la fenêtre — nommez 3 objets réels ainsi que la date et l'année d'aujourd'hui.",
+      "<strong>Appui physique (en cas de sidération) :</strong> appuyez fermement vos pieds au sol, étirez-vous, passez de l'eau fraîche sur vos poignets, serrez puis relâchez les poings.",
+      "<strong>Double conscience :</strong> prononcez : <em>« Une partie de moi se souvient de cette situation ancienne, mais une autre partie voit cette pièce, mon âge actuel et le fait que je suis en sécurité. »</em>",
+      "<strong>Séparez culpabilité et honte :</strong> « J'ai commis une erreur dans cet acte » (culpabilité — réparable) ≠ « Je suis une mauvaise personne défectueuse » (honte toxique — paralysante).",
+      "<strong>Pause d'autocompassion :</strong> posez une main tiède sur votre poitrine ou votre épaule et dites-vous quelques phrases avec la même douceur que pour consoler un enfant ou un proche."
+    ],
+    "techniques": [
+      {
+        "name": "Fenêtre de tolérance (Dan Siegel)",
+        "desc": "En cas de panique, on « refroidit » doucement l'activation (longue expiration, silence) ; en cas d'engourdissement/sidération, on « réveille » au contraire le corps en douceur (mouvement, froid, textures, appui).",
+        "src": "Dan Siegel — Window of Tolerance"
+      },
+      {
+        "name": "Double conscience et ancrage",
+        "desc": "Aide à distinguer le souvenir traumatique passé du moment présent, réduisant l'intensité des flashbacks.",
+        "src": "Stabilisation informée par le trauma (préparation EMDR / TCC-T)"
+      },
+      {
+        "name": "Autocompassion (Kristin Neff)",
+        "desc": "Il est scientifiquement démontré qu'un soutien chaleureux envers soi réduit le cortisol et la honte tout en <em>augmentant</em> la réelle capacité à réparer ses erreurs.",
+        "src": "Kristin Neff — Self-Compassion Research"
+      }
+    ],
+    "script": "« En ce moment même, je suis en sécurité. J'ai mal et j'ai honte, mais cette émotion ne fait pas de moi une mauvaise personne. Je peux respirer et avancer d'un petit pas à la fois. »",
+    "trap": "Ne vous forcez pas, pendant un flashback, à raconter le traumatisme en détail : la stabilisation dans le présent passe toujours en premier.",
+    "flag": "Si des flashbacks réguliers, des cauchemars ou une dissociation perturbent votre quotidien (signes de TSPT ou de TSPT complexe), l'investissement le plus précieux est un accompagnement avec un psychothérapeute formé au trauma (EMDR, TCC-T / TF-CBT, CPT)."
+  },
+  {
+    "id": "shyness",
+    "cat": "sex",
+    "tag": "Gêne",
+    "mod": "m5",
+    "readMin": "4 min",
+    "title": "Gêne, crispation et malaise pendant la sexualité",
+    "summary": "Lever la peur du regard sur son corps, éteindre la « caméra critique » intérieure et se sentir à l'aise dans l'intimité.",
+    "soothe": "Si vous ressentez de la gêne face à votre corps, aux bruits, aux pauses ou aux petits moments maladroits pendant l'intimité, vous êtes loin d'être seul(e). La vraie intimité ressemble rarement aux scènes glacées avec un éclairage parfait et un réalisateur. <strong>Les vraies personnes rient, hésitent, demandent d'ajuster un oreiller et ont le trac — et c'est précisément là que naît une vraie tendresse.</strong>",
+    "why": "La gêne active le système d'inhibition (<strong>SIS1</strong>) et le phénomène de <em>spectatoring</em> : une partie de l'attention quitte la peau et la chaleur pour monter dans la tête — « à quoi ressemble mon ventre ? », « est-ce que je bouge bien ? ». Plus l'autocontrôle augmente, moins l'excitation parasympathique est accessible.",
+    "steps": [
+      "<strong>Rendez l'environnement physiquement confortable :</strong> une lumière chaude et tamisée (lampe/bougie plutôt qu'un plafonnier), une température agréable, votre propre rythme pour vous déshabiller — personne n'est obligé de « démarrer en 10 secondes ».",
+      "<strong>Dites une phrase simple dès le début :</strong> <em>« Je suis un peu intimidé(e), on peut y aller doucement ? »</em> Exprimer la gêne lui fait perdre presque aussitôt la moitié de son pouvoir.",
+      "<strong>Déplacez votre attention du miroir vers vos paumes :</strong> en cas de malaise, concentrez-vous sur une sensation concrète — la chaleur de la peau, la douceur d'un tissu, la respiration régulière du partenaire.",
+      "<strong>Appuyez-vous sur le consentement FRIES :</strong> savoir que vous pouvez à tout moment ralentir, rire ou demander une pause désactive immédiatement la tension défensive.",
+      "<strong>Petit pas — mini Sensate Focus :</strong> 10 minutes de câlins et de caresses non génitales calmes, habillé(e)s ou non, sans l'objectif d'« aller forcément jusqu'au rapport »."
+    ],
+    "techniques": [
+      {
+        "name": "Sortir du spectatoring (Masters et Johnson)",
+        "desc": "Ramener doucement l'attention de la « caméra » extérieure vers vos propres sensations tactiles (température, pression, texture) interrompt l'autocritique.",
+        "src": "Weiner & Avery-Clark (2014, 2017) — Sensate Focus"
+      },
+      {
+        "name": "Normalisation et modèle PLISSIT (P + LI)",
+        "desc": "Comprendre que l'embarras, les bruits corporels, la diversité des corps et les pauses sont parfaitement normaux réduit aussitôt le niveau de fond du SIS1.",
+        "src": "Jack Annon — PLISSIT Model"
+      },
+      {
+        "name": "Principe du consentement FRIES",
+        "desc": "Un consentement libre, réversible, éclairé, enthousiaste et spécifique envoie un signal neurobiologique de sécurité au système nerveux autonome.",
+        "src": "Goerling & Wolfe — Introduction to Human Sexuality (LibreTexts)"
+      }
+    ],
+    "script": "« Je suis bien avec toi, mais je suis un peu gêné(e) et tendu(e) en ce moment. Ça m'aiderait beaucoup si on allait tranquillement, simplement proches l'un de l'autre, sans attentes. »",
+    "trap": "Ne subissez pas un inconfort en silence « juste pour ne pas gâcher l'ambiance » et ne comparez pas votre vie réelle à la pornographie tournée avec des dizaines de prises et de montage.",
+    "flag": "Si la honte corporelle ou la peur de l'intimité sont insupportables et liées à un vécu douloureux ou traumatique, il est plus sûr d'avancer accompagné(e) par un sexothérapeute formé au trauma."
+  },
+  {
+    "id": "ed",
+    "cat": "sex",
+    "tag": "Érection / SIS1",
+    "mod": "m6",
+    "readMin": "5 min",
+    "title": "Panne sexuelle, dysfonction érectile ou anxiété de performance",
+    "summary": "Évaluer rapidement la part médicale et briser étape par étape le cycle de la peur de l'échec grâce au Sensate Focus.",
+    "soothe": "Une panne érectile ponctuelle ou temporaire est <strong>l'une des choses les plus fréquentes au monde</strong> (elle arrive à presque tous les hommes en cas de fatigue, de stress, d'alcool ou de trac). Votre corps n'est pas « cassé pour toujours » : il a simplement réagi à une tension excessive. Soufflons un bon coup et regardons cela calmement, sans honte.",
+    "why": "Après une panne isolée se déclenche souvent une boucle psychogène : la peur « et si ça ne marchait pas encore ? » active le <strong>SIS1</strong> et le système sympathique → les vaisseaux ne reçoivent plus le signal parasympathique de relâchement → la panne se répète → l'angoisse grandit. Il faut aussi vérifier honnêtement les facteurs organiques (vaisseaux, diabète, ISRS).",
+    "steps": [
+      "<strong>Filtre de 30 secondes (organique vs psychogène) :</strong> avez-vous des érections matinales ou nocturnes ? Est-ce que cela fonctionne en solo ? Le début a-t-il été brutal (stress, nouvelle relation) ou progressif ? Y a-t-il diabète, hypertension, prise d'ISRS ou de bêtabloquants ?",
+      "<strong>Si les marqueurs sont psychogènes — enlevez la pression de « l'examen » :</strong> convenez avec votre partenaire, à un moment neutre (hors du lit !), de suspendre pendant 2 à 3 semaines l'objectif de pénétration et d'orgasme.",
+      "<strong>Pratiquez le Sensate Focus 1 :</strong> 15 à 20 min de touchers non exigeants et non génitaux, où celui qui « donne » se concentre <em>uniquement sur ses propres mains</em> (chaleur, douceur, pression). Dès que l'attention part vers la peur, ramenez-la doucement dans la peau.",
+      "<strong>Passez ensuite au Sensate Focus 2 :</strong> uniquement lorsque l'anxiété de performance s'est apaisée, intégrez progressivement la poitrine et la zone génitale dans le même esprit calme, puis ouvrez le retour sensoriel.",
+      "<strong>Retour progressif à l'intimité :</strong> un contact tranquille, sans précipitation, avec la liberté d'arrêter à tout moment."
+    ],
+    "techniques": [
+      {
+        "name": "Sensate Focus 1 → 2 (Weiner et Avery-Clark)",
+        "desc": "La phase SF1 neutralise l'anxiété de performance et le spectatoring par une attention centrée sur ses propres sensations ; la phase SF2 réintroduit en sécurité l'échange mutuel et l'intimité.",
+        "src": "Weiner & Avery-Clark (2014, 2017; Current Sexual Health Reports 2019)"
+      },
+      {
+        "name": "Modèle du double contrôle (SES / SIS)",
+        "desc": "La réponse sexuelle est bloquée par un « frein » appuyé (SIS1 — peur de l'évaluation), pas par un « accélérateur » faible. Relâchez le frein, et le corps répondra naturellement.",
+        "src": "Bancroft & Janssen (2000, 2009); Janssen & Bancroft (2023)"
+      },
+      {
+        "name": "Dépistage médical de base (StatPearls)",
+        "desc": "Une dysfonction érectile progressive et généralisée invite à vérifier la santé vasculaire, la tension, la glycémie/HbA1c, les lipides, la TSH, la testostérone (à jeun le matin si indiqué) et les traitements en cours.",
+        "src": "NCBI Bookshelf / StatPearls: Erectile Dysfunction"
+      }
+    ],
+    "script": "« J'aime vraiment être proche de toi, mais ces derniers temps je m'inquiète trop du résultat — et ça bloque mon corps. Est-ce qu'on pourrait, pendant quelques semaines, enlever l'objectif “d'arriver au bout” et simplement profiter de touchers tranquilles ? »",
+    "trap": "Ne vous forcez pas à « prouver vite que tout fonctionne » et n'arrêtez jamais de vous-même des antidépresseurs ou médicaments cardiovasculaires prescrits par votre médecin pour préserver une érection.",
+    "flag": "Si la difficulté érectile s'aggrave progressivement, reste identique en solo, si les érections matinales ont disparu ou en cas de diabète, d'hypertension ou de tabagisme, consultez d'abord un <strong>urologue / andrologue ou un cardiologue</strong> (une DE peut être un signe précoce de risque vasculaire)."
+  },
+  {
+    "id": "desire",
+    "cat": "sex",
+    "tag": "Désir",
+    "mod": "m5",
+    "readMin": "4 min",
+    "title": "Désir en baisse ou décalage de désir dans le couple",
+    "summary": "Cesser de se croire « cassé(e) », comprendre le désir réactif et retrouver la tendresse sans sentiment d'obligation.",
+    "soothe": "Dans les relations durables, presque tous les couples connaissent un moment où le désir spontané des premiers mois s'apaise — ou lorsque les niveaux de désir diffèrent entre partenaires. <strong>Cela ne veut ni dire que l'amour s'est éteint ni qu'il y a un problème avec vous.</strong> Votre système a simplement besoin d'un peu plus de contexte, de repos et de sécurité.",
+    "why": "Rosemary Basson a montré que le désir ne fonctionne pas toujours de façon spontanée (« avoir envie d'un coup »), mais souvent de manière <em>réactive</em> : d'abord viennent la sécurité, la tendresse et une stimulation agréable — puis l'envie elle-même se réveille. Or le manque chronique de sommeil, la charge mentale, les rancœurs et certains médicaments maintiennent le frein (SIS) appuyé.",
+    "steps": [
+      "<strong>Retirez les reproches et le « devoir » :</strong> le désir ne se réveille jamais sous la pression d'un « il faudrait » ou « ça fait longtemps ». Discutez non de la fréquence, mais des <em>conditions</em> dans lesquelles chacun se sent bien.",
+      "<strong>Faites l'inventaire des freins (SIS) :</strong> sommeil, stress, partage des tâches ménagères, rancœurs non réglées, peur de la douleur ou d'une panne, nouveaux médicaments (surtout ISRS/IRSN et certains contraceptifs hormonaux).",
+      "<strong>Créez des « ponts » sans pression :</strong> câlins, massage des épaules, soirée à deux sans écrans où le sexe n'est pas sous-entendu « par défaut ».",
+      "<strong>Planifiez un contexte favorable :</strong> pour le désir réactif, il est tout à fait normal de convenir d'une soirée calme et de préliminaires suffisamment longs et sans hâte.",
+      "<strong>Explorez différents formats d'intimité :</strong> lorsque l'un a beaucoup d'énergie et l'autre seulement envie de tendresse et de chaleur, trouvez ensemble une option confortable pour les deux."
+    ],
+    "techniques": [
+      {
+        "name": "Modèle circulaire de Rosemary Basson",
+        "desc": "Légitime la normalité du désir réactif (responsive desire) : l'envie de départ peut être simplement un besoin de tendresse et de proximité, et la passion s'invite ensuite en cours de route.",
+        "src": "Basson (2000); LibreTexts Introduction to Human Sexuality"
+      },
+      {
+        "name": "Audit contextuel SES / SIS",
+        "desc": "Au lieu de chercher une « pilule magique pour l'accélérateur », on commence par alléger les freins : sommeil, sécurité, apaisement des rancœurs et temps suffisant.",
+        "src": "Bancroft & Janssen; Nagoski (Come As You Are)"
+      },
+      {
+        "name": "Dépistage biopsychosocial",
+        "desc": "En cas de chute brutale du désir, il convient d'écarter hypothyroïdie, hyperprolactinémie, carence en fer, périménopause et effets indésirables médicamenteux.",
+        "src": "CIM-11 (chapitre 17) / NCBI Bookshelf"
+      }
+    ],
+    "script": "« Notre intimité compte pour moi. Je remarque que mon désir ne naît pas d'un seul coup, mais quand je suis reposé(e) et qu'on ne se presse pas. Qu'est-ce qui t'aide, toi, à décrocher de la journée pour entrer en contact ? »",
+    "trap": "N'ayez pas de rapports par culpabilité (« bon, je vais prendre sur moi ») : cela installe progressivement une aversion corporelle et renforce l'évitement.",
+    "flag": "Si le désir a disparu brutalement sur fond de fatigue, prise de poids, troubles du cycle, abattement ou nouveau traitement, faites vérifier le bilan hormonal et métabolique (TSH, prolactine, ferritine, œstrogènes/androgènes selon avis médical)."
+  },
+  {
+    "id": "pain_pe",
+    "cat": "sex",
+    "tag": "Douleur / EP",
+    "mod": "m6",
+    "readMin": "5 min",
+    "title": "Douleur pendant les rapports (HA20/GPPPD) ou éjaculation prématurée",
+    "summary": "Repère multidisciplinaire étape par étape : briser en sécurité le cycle douleur/spasme et entraîner le contrôle.",
+    "soothe": "Ces deux difficultés suscitent beaucoup de honte inutile, alors qu'elles répondent très bien aux approches actuelles fondées sur les preuves. <strong>Vous n'avez ni à subir la douleur ni à vous blâmer</strong> : les deux mécanismes reposent sur des réflexes musculaires et nerveux qu'on peut rééduquer calmement et progressivement.",
+    "why": "Dans la <em>douleur sexuelle / trouble de la pénétration (CIM-11 : HA20 ; DSM-5 : GPPPD)</em> se crée un cycle : appréhension de la douleur → spasme réflexe du plancher pelvien et sécheresse → douleur → peur renforcée. Dans l'<em>éjaculation prématurée (EP)</em> interviennent souvent une sensibilité accrue à l'emballement sympathique, la régulation sérotoninergique ou une anxiété/prostatite associée.",
+    "steps": [
+      "<strong>Douleur / spasme — règle n°1 : stopper la douleur.</strong> Ne poursuivez jamais une pénétration « en serrant les dents » : le cerveau grave instantanément le réflexe de spasme.",
+      "<strong>Écartez une cause organique auprès d'un gynécologue ou urologue :</strong> infections, inflammation, dermatoses vulvaires, endométriose, atrophie, prostatite.",
+      "<strong>Travail du plancher pelvien et désensibilisation graduée (HA20/GPPPD) :</strong> relâchement musculaire doux (respiration abdominale, « Kegels inversés ») et, quand vous êtes prête, exercices progressifs contrôlés à 100 % par la patiente, sans aucune douleur.",
+      "<strong>EP — technique « stop-start » (Semans/Kaplan) :</strong> pendant la stimulation, suivez votre niveau d'excitation de 1 à 10 ; à 7–8 (avant le point de non-retour), faites une pause jusqu'à la baisse. Répétez 3 à 4 fois (d'abord en solo, puis à deux).",
+      "<strong>Méthode de compression (Masters et Johnson) :</strong> à l'approche du pic, comprimez modérément le gland pendant 10 à 20 secondes afin de réduire par réflexe l'envie d'éjaculer."
+    ],
+    "techniques": [
+      {
+        "name": "Désensibilisation graduée + kinésithérapie du plancher pelvien",
+        "desc": "Approche de référence pour HA20/GPPPD : apprend aux muscles à relâcher le spasme de défense et au cerveau à anticiper la sécurité plutôt que la douleur.",
+        "src": "CIM-11 HA20 / NCBI Bookshelf: GPPPD; Binik & Hall"
+      },
+      {
+        "name": "« Stop-start » et méthode de compression",
+        "desc": "Entraînent la reconnaissance fine du « point de non-retour » et calment l'emballement sympathique sans supprimer le plaisir.",
+        "src": "Kaplan (The New Sex Therapy); Masters & Johnson; StatPearls: PE"
+      },
+      {
+        "name": "Options médicales (uniquement avec un médecin)",
+        "desc": "Pour une EP primaire, l'urologue peut proposer des anesthésiques locaux ou un traitement adapté ; pour la douleur, des hydratants locaux, œstrogènes ou le traitement de la cause.",
+        "src": "Recommandations cliniques en santé sexuelle"
+      }
+    ],
+    "script": "« J'ai envie d'être proche de toi, mais c'est important pour moi qu'il n'y ait ni douleur ni précipitation. Passons maintenant à des caresses qui nous font vraiment du bien, à notre rythme. »",
+    "trap": "Face à la douleur, il ne faut jamais « juste se détendre avec un verre de vin et serrer les dents ». Et face à l'EP, ne cherchez pas à vous distraire avec des pensées désagréables (cela coupe le contact avec le corps et fragilise l'érection).",
+    "flag": "Toute douleur persistante, brûlure, lésion, perte inhabituelle ou saignement lors des rapports nécessite une <strong>consultation en présentiel chez un gynécologue ou un urologue</strong>. En cas d'EP secondaire (si la durée était auparavant plus longue), il faut écarter une prostatite, une hyperthyroïdie ou une DE sous-jacente."
+  },
+  {
+    "id": "rumination",
+    "cat": "life",
+    "tag": "Pensées / TOC",
+    "mod": "m4",
+    "readMin": "5 min",
+    "title": "Pensées intrusives et rumination (« impossible d'arrêter ma tête »)",
+    "summary": "Cesser de nourrir la rumination anxieuse et distinguer la réflexion utile de la recherche compulsive de certitudes.",
+    "soothe": "Avoir une pensée effrayante, étrange ou répétitive <strong>n'en fait ni une vérité, ni un projet d'action, ni le reflet de votre caractère</strong>. Des milliers de pensées aléatoires traversent chaque jour un cerveau en bonne santé : le problème ne surgit que lorsque nous prenons peur face à l'une d'elles et tentons de la chasser d'urgence ou de la « résoudre jusqu'au bout ».",
+    "why": "Le cerveau déteste l'incertitude. Dans la boucle de rumination ou de TOC, on cherche une garantie à 100 % (vérifications répétées, recherches Google sur des symptômes, demandes de réassurance aux proches). Cela soulage 5 minutes (renforcement négatif), puis l'anxiété revient encore plus fort.",
+    "steps": [
+      "<strong>Faites le test « solution ou rumination ? » :</strong> si vous tournez la situation en boucle depuis plus de 15 minutes sans nouvelle action concrète, c'est de la rumination.",
+      "<strong>Nommez le processus, pas le contenu (ACT) :</strong> <em>« Je remarque que mon cerveau relance une boucle anxieuse en ce moment. »</em>",
+      "<strong>Règle du report (thérapie métacognitive) :</strong> au lieu de débattre avec la pensée, dites : « j'y réfléchirai aujourd'hui à 18h00 précises pendant 10 minutes » — et ramenez vos mains vers votre activité en cours.",
+      "<strong>Retirez la quête de certitude à 100 % (EPR/ERP) :</strong> ne cherchez pas le symptôme une dixième fois, ne relisez pas l'échange, ne demandez pas au partenaire de jurer que « tout va vraiment bien ». Tolérez 10 minutes de léger inconfort : il retombera de lui-même.",
+      "<strong>Ramenez l'attention dans le corps :</strong> une tâche sensorielle simple (préparer un thé, marcher, nommer 5 sons par la fenêtre) coupe la boucle verbale plus vite que d'essayer de « penser à autre chose »."
+    ],
+    "techniques": [
+      {
+        "name": "Défusion cognitive (ACT)",
+        "desc": "Prendre de la distance par rapport à la pensée (« j'ai la pensée X » au lieu de « X est un fait absolu ») diminue nettement son emprise émotionnelle.",
+        "src": "Steven Hayes — Acceptance and Commitment Therapy"
+      },
+      {
+        "name": "Prévention des rituels (EPR / ERP)",
+        "desc": "Renoncer aux revérifications et à la recherche de réassurance apprend au cerveau à tolérer l'incertitude ordinaire de la vie sans catastrophe.",
+        "src": "StatPearls NBK470241; protocoles cliniques du TOC"
+      },
+      {
+        "name": "Report de l'inquiétude (Postponement)",
+        "desc": "Déplacer les pensées anxieuses dans un créneau dédié en journée (15 min) réduit la rumination de fond le jour et la nuit.",
+        "src": "Adrian Wells — Metacognitive Therapy"
+      }
+    ],
+    "script": "« Je n'ai pas besoin d'une garantie à 100 % tout de suite. Cette pensée est juste une radio en bruit de fond : je peux la laisser tourner à côté et continuer tranquillement ce que je fais. »",
+    "trap": "N'essayez pas de vous « prouver que ce n'est vraiment pas vrai » une centième fois : chaque débat logique dans votre tête confirme à l'amygdale que la pensée est réellement dangereuse.",
+    "flag": "Si les pensées intrusives ou les rituels (lavage, vérifications, comptage, recherche de réassurance) vous prennent plus d'une heure par jour et vous épuisent, consultez un psychiatre ou un thérapeute TCC pratiquant le protocole EPR/ERP."
+  },
+  {
+    "id": "anger",
+    "cat": "life",
+    "tag": "Colère / débordements",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Colère, irritabilité et débordement émotionnel",
+    "summary": "Comment ne pas exploser sur le moment, entendre le besoin caché sous la colère et préserver le respect de soi et des autres.",
+    "soothe": "La colère en elle-même n'est <strong>pas une « mauvaise » émotion</strong>. C'est un signal de protection : vos limites ont été touchées, vous êtes très fatigué(e) ou vous avez mal/peur. L'objectif n'est pas de vous interdire à jamais d'être en colère, mais de choisir d'<em>agir</em> depuis votre force plutôt que depuis l'explosion.",
+    "why": "La colère joue souvent le rôle d'une « émotion secondaire » — une armure posée sur des sentiments plus vulnérables (blessure, impuissance, honte, surcharge, manque de sommeil). Au pic d'adrénaline, nous disons des paroles dures que nous regrettons ensuite.",
+    "steps": [
+      "<strong>Pause physique (10 secondes minimum) :</strong> n'envoyez pas le message, ne haussez pas la voix, faites un pas en arrière ou sortez dans une autre pièce.",
+      "<strong>Déchargez la tension par le corps :</strong> 5 minutes de marche rapide, quelques flexions ou de l'eau froide sur le visage (DBT TIPP) pour évacuer l'adrénaline.",
+      "<strong>« Surfer sur la vague » (Urge Surfing) :</strong> observez le pic de colère (poings serrés, chaleur au visage) comme une vague : elle monte, tient 1 à 2 minutes puis commence à redescendre si on ne l'alimente pas.",
+      "<strong>Regardez sous la colère :</strong> « Qu'est-ce qui fait réellement mal dessous ? Est-ce que j'ai faim, suis en manque de sommeil, ressens une injustice ou ai peur de perdre le contrôle ? »",
+      "<strong>Si le débordement a déjà eu lieu — réparez :</strong> des excuses courtes et franches sans « mais toi aussi… », suivies d'un accord pour la prochaine fois."
+    ],
+    "techniques": [
+      {
+        "name": "Urge Surfing (observer l'impulsion)",
+        "desc": "Vivre consciemment le pic de l'envie d'« exploser » sans passer à l'acte réduit l'automatisme des débordements.",
+        "src": "Marlatt / DBT Distress Tolerance"
+      },
+      {
+        "name": "Action opposée (DBT Opposite Action)",
+        "desc": "Quand la colère dépasse la réalité de la situation, un ton doux, des épaules relâchées et un pas de côté apaisent l'ébullition intérieure plus vite que de « se défouler » en criant.",
+        "src": "Marsha Linehan — DBT Skills Training"
+      },
+      {
+        "name": "Repérage de l'émotion secondaire",
+        "desc": "Permet de transformer une attaque (« tu m'énerves ! ») en une demande honnête (« je suis blessé(e) et fatigué(e), j'ai besoin de calme pendant 20 minutes »).",
+        "src": "Modèles centrés sur les émotions (EFT) et TCC"
+      }
+    ],
+    "script": "« Je suis très en colère en ce moment et je ne veux pas dire des choses que je regretterais. J'ai besoin de 20 minutes pour redescendre, puis je t'expliquerai calmement ce qui m'a blessé(e). »",
+    "trap": "Le mythe du « défouloir » : frapper des coussins, crier ou se disputer violemment ne « vide » pas la colère — les recherches montrent qu'au contraire, cela entraîne et amplifie la réaction agressive.",
+    "flag": "Si les accès de colère deviennent incontrôlables, accompagnés de menaces, de bris d'objets, de violence ou d'une irritabilité sombre durable, consultez un médecin psychiatre et un psychothérapeute (pensez aussi à vérifier le sommeil et la thyroïde)."
+  },
+  {
+    "id": "grief",
+    "cat": "life",
+    "tag": "Deuil / solitude",
+    "mod": "m4",
+    "readMin": "5 min",
+    "title": "Solitude, rupture et traversée d'un deuil",
+    "summary": "Un appui bienveillant lors d'une séparation douloureuse ou d'une perte — sans positivité toxique ni pression du « passe à autre chose ».",
+    "soothe": "Si vous ressentez une grande douleur ou un grand vide en ce moment, <strong>n'essayez pas d'accélérer les choses avec de « bonnes pensées »</strong>. La douleur d'une perte ou d'une rupture est à la mesure de ce que le lien signifiait pour vous. Il n'y a rien d'anormal chez vous. Vous avez le droit de faire votre deuil lentement, par vagues et à votre propre rythme.",
+    "why": "Le modèle contemporain du deuil (Stroebe et Schut) montre que l'adaptation saine est un <em>balancier</em> naturel entre deux pôles : un temps pour la tristesse et les souvenirs, et un temps pour la reconstruction de la vie quotidienne (gestes simples, rencontres, nouveaux repères). Les deux côtés comptent.",
+    "steps": [
+      "<strong>Acceptez les vagues :</strong> une bonne journée ne veut pas dire que vous avez « oublié », et une vague de larmes soudaine un mois plus tard n'est pas une régression.",
+      "<strong>Appuyez-vous sur le rythme de la journée :</strong> en cas de chagrin intense, le cortisol perturbe le sommeil et l'appétit — gardez des ancres simples (petit-déjeuner chaud, douche, promenade à la lumière du jour).",
+      "<strong>Hygiène numérique (en cas de rupture) :</strong> évitez temporairement de consulter les réseaux sociaux de votre ex-partenaire — chaque visite rouvre la plaie et prolonge le manque dopaminergique.",
+      "<strong>Micro-ponts contre la solitude :</strong> au lieu de l'objectif écrasant « trouver l'amour de ma vie », choisissez un lieu simple avec du monde (café, salle de sport, club, appel à un vieil ami).",
+      "<strong>Ancrage existentiel (MCP) :</strong> demandez-vous doucement : « Quelle part de moi, de mes valeurs et de mon respect pour ce que j'ai vécu reste avec moi pour la suite ? »"
+    ],
+    "techniques": [
+      {
+        "name": "Modèle à double processus du deuil (Dual Process Model)",
+        "desc": "Alterner consciemment des moments de chagrin et des pauses tournées vers le quotidien évite à la fois le refoulement des émotions et l'enlisement complet dans la douleur.",
+        "src": "Stroebe & Schut (1999) — Death Studies"
+      },
+      {
+        "name": "Adaptation centrée sur le sens (Meaning-Centered Coping, MCP)",
+        "desc": "Travailler avec ses valeurs et le sens aide à traverser des pertes irréparables sans jamais minimiser la souffrance.",
+        "src": "NCBI Bookshelf / StatPearls: Meaning-Centered Psychotherapy"
+      },
+      {
+        "name": "Micro-contacts sociaux",
+        "desc": "Même un bref échange bienveillant réduit le stress physiologique de l'isolement et ravive le sentiment d'appartenance.",
+        "src": "Psychologie sociale de la santé (BCcampus)"
+      }
+    ],
+    "script": "« J'ai très mal en ce moment, et cette douleur est le prix de ma capacité à m'attacher sincèrement. J'ai le droit d'avoir mal par vagues tout en prenant soin de moi, un pas après l'autre, aujourd'hui. »",
+    "trap": "N'anesthésiez pas la douleur avec l'alcool, ne plongez pas dès la première semaine dans des relations pansements et ne croyez pas la formule « le temps guérit tout seul, oublie simplement ».",
+    "flag": "Si au bout de 6 à 12 mois la douleur reste aussi vive et paralyse complètement votre vie (signes de deuil prolongé selon la CIM-11), ou si l'envie de ne plus vivre apparaît, consultez impérativement un psychothérapeute ou un psychiatre."
+  },
+  {
+    "id": "impostor",
+    "cat": "life",
+    "tag": "Estime de soi",
+    "mod": "m2",
+    "readMin": "4 min",
+    "title": "Peur du jugement et syndrome de l'imposteur",
+    "summary": "Cesser de vivre sous un projecteur imaginaire, s'appuyer sur des faits de compétence et ne plus dévaloriser ses réussites.",
+    "soothe": "Presque chaque personne compétente et réfléchie s'est déjà dit au moins une fois que « tout le monde en sait plus qu'elle et qu'on va bientôt la démasquer ». Plus vous maîtrisez un sujet, plus vous voyez l'étendue de ce qu'il reste à apprendre — <strong>ce n'est pas de la bêtise, c'est le signe d'un regard lucide</strong>.",
+    "why": "C'est l'<em>effet projecteur</em> (Gilovich) qui joue : nous avons l'impression que tout le monde note attentivement chacune de nos maladresses, alors qu'en réalité les gens sont à 90 % absorbés par leurs propres préoccupations. De plus, un filtre cognitif attribue les échecs à « soi » et les réussites à la « chance ».",
+    "steps": [
+      "<strong>Constituez un dossier de faits (« Evidence Log ») :</strong> notez 5 tâches concrètes que vous avez menées à terme et 3 remerciements ou résultats précis (non des jugements, mais des faits neutres).",
+      "<strong>Remplacez « je suis un imposteur » par « je suis en train d'apprendre » :</strong> personne n'est censé savoir 100 % au départ — on progresse en posant des questions, pas en étant omniscient.",
+      "<strong>Expérience comportementale :</strong> posez une question honnête en réunion (« pouvez-vous préciser si j'ai bien compris… ? ») et vérifiez si l'on vous trouve réellement stupide.",
+      "<strong>Ramenez le perfectionnisme à « suffisamment bien » :</strong> la règle du 80/20 préserve votre système nerveux et produit davantage de résultats concrets.",
+      "<strong>Regardez les autres avec réalisme :</strong> la majorité des gens doutent aussi de la moitié de leurs décisions — simplement, ils ne l'annoncent pas au micro."
+    ],
+    "techniques": [
+      {
+        "name": "Effet projecteur (Spotlight Effect)",
+        "desc": "Les expériences montrent que nous surestimons au moins d'un facteur 2 l'attention que les autres portent à nos petites erreurs.",
+        "src": "Thomas Gilovich et al. (2000) — J. Pers. Soc. Psychol."
+      },
+      {
+        "name": "Journal de preuves objectives (TCC)",
+        "desc": "Consigner régulièrement des faits concrets de compétence rééduque le filtre intérieur de dévalorisation.",
+        "src": "Judith Beck — Cognitive Behavior Therapy"
+      },
+      {
+        "name": "Vérification des attributions succès/échec",
+        "desc": "Repérez l'asymétrie : ne laissez pas toutes vos réussites au « hasard » ni toutes vos erreurs à une prétendue « incapacité ».",
+        "src": "Cognition sociale (BCcampus)"
+      }
+    ],
+    "script": "« Je n'ai pas à tout savoir. J'ai réellement mené à bien mes tâches passées, je sais poser des questions et apprendre — c'est largement suffisant pour avoir légitimement ma place ici. »",
+    "trap": "Ne compensez pas votre peur en travaillant jusqu'à 02h00 du matin (le piège de « prouver que j'en vaux la peine » mène tout droit au burn-out).",
+    "flag": "Si la peur du jugement et la honte conduisent à un isolement complet ou au refus du travail ou des relations, une TCC de l'anxiété sociale est recommandée."
+  },
+  {
+    "id": "decisions",
+    "cat": "life",
+    "tag": "Décisions",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Prendre des décisions difficiles et sortir de la paralysie du choix",
+    "summary": "Sortir du calcul sans fin des options, apaiser la peur de l'erreur et choisir en s'appuyant sur ses valeurs.",
+    "soothe": "Lorsqu'une décision est difficile, cela signifie la plupart du temps que <strong>les deux options comportent à la fois des avantages et des pertes</strong>. Chercher une réponse parfaite sans aucun risque ne mène qu'à un blocage épuisant. Vous n'avez pas besoin d'un choix parfait, mais d'un choix <em>suffisamment bon et vivant</em>.",
+    "why": "Barry Schwartz a décrit la différence entre les « maximisateurs » (qui cherchent l'option absolument optimale et regrettent sans fin après coup) et les « satisfaisants » (qui retiennent la première option répondant à leurs critères essentiels). La dissonance cognitive amplifie quant à elle la peur : « et si je le regrettais ensuite ? »",
+    "steps": [
+      "<strong>Séparez les décisions réversibles des irréversibles :</strong> 80 % des choix peuvent être réajustés au bout de 3 à 6 mois — inutile d'y consacrer des semaines.",
+      "<strong>Limitez l'analyse avec un minuteur :</strong> choisissez au maximum 3 critères majeurs et fixez une échéance précise (par exemple « je tranche avant vendredi 18h00 »).",
+      "<strong>Règle du « 10–10–10 » (Suzy Welch) :</strong> que penserai-je de cette décision dans 10 minutes, dans 10 mois et dans 10 ans ?",
+      "<strong>Test des valeurs (ACT) :</strong> « Quelle option me rapproche de la personne que je veux être (honnêteté, liberté, soin, évolution), et laquelle est uniquement dictée par la peur ? »",
+      "<strong>Une fois le choix fait, refermez les alternatives :</strong> rejouer mentalement les options écartées alimente la dissonance post-décisionnelle."
+    ],
+    "techniques": [
+      {
+        "name": "« Satisficing » plutôt que maximisation",
+        "desc": "Choisir une option qui atteint un bon seuil de qualité augmente la satisfaction de vie et diminue les regrets.",
+        "src": "Barry Schwartz — The Paradox of Choice"
+      },
+      {
+        "name": "Boussole des valeurs (ACT)",
+        "desc": "Quand l'avenir est imprévisible, s'appuyer sur ses valeurs personnelles est plus fiable que de tenter de prévoir tous les risques.",
+        "src": "Steven Hayes — ACT"
+      },
+      {
+        "name": "Cadrage expérimental",
+        "desc": "Considérez la décision comme une hypothèse réversible : « j'essaie cette voie pendant 3 mois, puis je refais le point avec les faits ».",
+        "src": "TCC et pensée scientifique (Module 1)"
+      }
+    ],
+    "script": "« L'option parfaite sans aucun coût n'existe pas. Je choisis la meilleure qui m'est accessible aujourd'hui selon mes valeurs — et je me fais confiance pour gérer ce que demain apportera. »",
+    "trap": "Ne recueillez pas l'avis de 15 amis supplémentaires en espérant transférer la responsabilité : cela multiplie les doutes et masque vos propres priorités.",
+    "flag": "Si la peur de l'erreur et l'impossibilité de choisir touchent même les petits détails (que manger, quel message envoyer) sur fond d'anxiété ou d'apathie, parlez-en à un psychothérapeute."
+  },
+  {
+    "id": "orgasm",
+    "cat": "sex",
+    "tag": "Orgasme",
+    "mod": "m6",
+    "readMin": "5 min",
+    "title": "Difficultés à atteindre l'orgasme (retard ou anorgasmie)",
+    "summary": "Sans pression ni honte : pourquoi courir après le « final » l'éloigne et comment retrouver la libre réponse du corps.",
+    "soothe": "L'orgasme n'est ni un examen ni une preuve d'« amour » ou de « valeur ». <strong>Plus vous lui mettez la pression (« allez, plus vite ! »), plus il s'éloigne.</strong> Votre corps sait parfaitement répondre : il a seulement besoin d'une stimulation adaptée, de temps et de lâcher le contrôle.",
+    "why": "Chez la majorité des femmes (plus de 70–80 %), l'orgasme nécessite une <strong>stimulation clitoridienne</strong> directe ou indirecte, et pas uniquement une pénétration vaginale. Chez tous les sexes, l'orgasme est freiné par un SIS1 élevé (peur de « ne pas y arriver / faire attendre le partenaire »), la fatigue, le stress et surtout les médicaments — en premier lieu les <strong>ISRS/IRSN</strong> (via la voie sérotoninergique 5-HT₂A/2C).",
+    "steps": [
+      "<strong>Revue des médicaments et de la santé :</strong> cette difficulté coïncide-t-elle avec le début d'un antidépresseur (ISRS), d'un traitement hormonal, d'une baisse d'œstrogènes/androgènes ou d'un fort manque de sommeil ?",
+      "<strong>Enlevez « l'obligation d'orgasme » dans le couple :</strong> convenez qu'un moment intime est pleinement réussi et agréable même sans lui — cela lève un immense poids de SIS1.",
+      "<strong>Exploration en solo sans chronomètre :</strong> découvrez votre propre carte des sensations (rythme, pression, température, jouets/vibrations si vous êtes à l'aise) — sans objectif « en 5 minutes ».",
+      "<strong>Ajoutez la stimulation clitoridienne et indirecte :</strong> à deux, il est tout à fait normal d'intégrer les mains, différentes positions ou un vibromasseur pendant l'intimité (ce n'est pas un « échec », juste de l'anatomie !).",
+      "<strong>Respiration et relâchement du plancher pelvien :</strong> retenir brusquement son souffle et essayer de « pousser » l'orgasme casse souvent le réflexe — privilégiez une expiration douce et rythmée avec de légères alternances de tension/relâchement."
+    ],
+    "techniques": [
+      {
+        "name": "Allègement cognitif de l'objectif (Sensate Focus)",
+        "desc": "Déplacer l'attention de l'orgasme vu comme un « rendement » vers le plaisir du moment rétablit la réponse parasympathique et baisse le SIS1.",
+        "src": "Weiner & Avery-Clark; Binik & Hall"
+      },
+      {
+        "name": "Psychoéducation anatomique",
+        "desc": "Comprendre l'anatomie interne du complexe clitoridien efface le mythe d'un « seul bon orgasme » et fait reculer la honte.",
+        "src": "LibreTexts Introduction to Human Sexuality (Goerling & Wolfe)"
+      },
+      {
+        "name": "Ajustement des causes iatrogènes avec le médecin",
+        "desc": "En cas de retard d'orgasme sous ISRS, le psychiatre peut discuter en toute sécurité d'un changement de molécule, de posologie ou d'un traitement correcteur.",
+        "src": "NCBI Bookshelf / StatPearls"
+      }
+    ],
+    "script": "« C'est très agréable d'être avec toi. J'ai besoin d'un peu plus de temps et d'un certain type de stimulation — et je me détends tellement mieux quand on ne court pas après l'orgasme comme une ligne d'arrivée obligatoire. »",
+    "trap": "Ne simulez pas l'orgasme « pour ne pas vexer » : cela fige une stimulation inadaptée et éloigne progressivement le couple d'un plaisir sincère. Et n'arrêtez pas un ISRS sans avis médical.",
+    "flag": "Si l'orgasme a disparu subitement (anorgasmie secondaire) après une opération, un traumatisme, un accouchement, sur fond d'engourdissement ou de trouble hormonal, consultez un gynécologue, urologue, neurologue ou endocrinologue."
+  },
+  {
+    "id": "compulsive_porn",
+    "cat": "sex",
+    "tag": "Habitudes / honte",
+    "mod": "m1",
+    "readMin": "5 min",
+    "title": "Consommation compulsive de pornographie, perte de contrôle et honte",
+    "summary": "Une approche scientifique sans moralisation : briser la boucle « stress → rechute → honte » et retrouver une vraie sensibilité.",
+    "soothe": "Si vous vous surprenez à rouvrir encore et encore de la pornographie contre votre souhait, puis à sombrer dans la honte, <strong>arrêtez de vous flageller</strong>. La honte ne guérit jamais une habitude : c'est souvent elle qui déclenche la rechute suivante (« de toute façon je suis faible, à quoi bon »). C'est une boucle neurobiologique classique de dopamine rapide et d'évitement de l'ennui ou du stress.",
+    "why": "Un puissant cycle de conditionnement opérant s'enclenche : déclencheur (solitude, anxiété, ennui, fatigue du soir) → stimulation instantanée intense (pic rapide de dopamine et soulagement) → retombée et honte écrasante → montée du stress → nouveau tour de boucle. L'habitude s'ancre comme un moyen d'« éteindre les émotions ».",
+    "steps": [
+      "<strong>Retirez l'étiquette « péché / cassé » et observez en chercheur :</strong> tenez un bref relevé : <em>à quelle heure, à quel endroit et après quelle émotion</em> l'envie apparaît-elle ?",
+      "<strong>Identifiez le besoin réel :</strong> sous l'envie se cachent presque toujours l'ennui, la solitude, le manque chronique de sommeil ou la tension du travail — nommez-le clairement.",
+      "<strong>Ajoutez de la friction dans l'environnement :</strong> ne laissez pas votre téléphone dans la chambre la nuit (achetez un réveil simple) et utilisez des bloqueurs aux heures sensibles : c'est bien plus efficace que la seule « volonté ».",
+      "<strong>Urge Surfing (10–15 minutes) :</strong> observez l'impulsion dans le corps, respirez en 4–6 et occupez vos mains/votre corps autrement (marche, douche, sport, appel à un ami) — le pic retombe en 15 à 20 minutes.",
+      "<strong>Après une rechute — analyse plutôt qu'autoflagellation :</strong> « Qu'est-ce qui s'est joué juste avant, et quel petit changement d'environnement vais-je ajouter demain ? »"
+    ],
+    "techniques": [
+      {
+        "name": "Analyse en chaîne du comportement (TCC / DBT)",
+        "desc": "Décortiquer les maillons « vulnérabilité → déclencheur → pensée → action → coût » révèle le point précoce où l'habitude est beaucoup plus facile à interrompre.",
+        "src": "TCC / DBT Behavioral Chain Analysis"
+      },
+      {
+        "name": "Urge Surfing (Marlatt)",
+        "desc": "Traverser consciemment le pic d'envie sans y céder automatiquement affaiblit le réflexe conditionné.",
+        "src": "Marlatt & Gordon — Relapse Prevention"
+      },
+      {
+        "name": "Sortir de la honte toxique (autocompassion)",
+        "desc": "La recherche montre que réduire la honte diminue le risque de rechute et ravive le désir de relations réelles.",
+        "src": "Kristin Neff; revues sur le trouble du comportement sexuel compulsif (CIM-11)"
+      }
+    ],
+    "script": "« En ce moment je m'ennuie / suis anxieux(se) / seul(e), et mon cerveau réclame l'antidouleur le plus rapide. Je peux laisser passer cette vague de 15 minutes et choisir une façon de me sentir mieux après, pas pire. »",
+    "trap": "Ne tenez pas un compteur perfectionniste rigide « j'ai craqué le 12e jour, tout est fichu, autant continuer jusqu'au matin » (effet de violation de l'abstinence). Ce qui compte est la baisse progressive de la fréquence et le retour du contrôle, pas le zéro absolu du premier coup.",
+    "flag": "Si le comportement sexuel compulsif nuit gravement au travail, au couple ou au budget, ou s'accompagne de prises de risque et d'une impossibilité de s'arrêter depuis des mois, il s'agit d'un trouble clinique reconnu dans la CIM-11 : consultez un psychothérapeute (TCC/ACT) ou un psychiatre."
+  },
+  {
+    "id": "crisis_shelter",
+    "cat": "crisis",
+    "tag": "Danger aigu",
+    "mod": "m2",
+    "readMin": "4 min",
+    "title": "Bombardement, alerte aérienne ou danger vital immédiat",
+    "summary": "La sécurité physique et la mise à l'abri d'abord, puis des gestes courts pour freiner la panique et éviter la sidération.",
+    "soothe": "Si vous êtes en danger en ce moment même : <strong>la priorité absolue est votre corps et votre abri, pas les exercices de respiration</strong>. Rejoignez un lieu sûr en suivant les consignes officielles de la sécurité civile / des secours. La peur, les tremblements et le cœur qui bat fort ne sont ni une faiblesse ni un « effondrement » : c'est votre système biologique normal de survie.",
+    "why": "Face à une menace vitale réelle (sirène, explosions, évacuation), l'amygdale reprend instantanément le contrôle au cortex préfrontal : le sang afflue vers les muscles, le champ de vision se rétrécit « en tunnel », des tremblements ou un gel temporaire surviennent. Des actions physiques courtes et concrètes ramènent la clarté d'esprit plus vite que de longues réflexions.",
+    "steps": [
+      "<strong>Étape 0 — sécurité physique (avant tout le reste) :</strong> éloignez-vous des fenêtres, des façades vitrées et des murs extérieurs. Rejoignez un abri ou appliquez la règle des « deux murs » (au moins deux murs porteurs entre vous et la rue, de préférence sans fenêtre). Suivez les alertes officielles et les consignes des secours.",
+      "<strong>Si la panique ou les tremblements montent — longue expiration dans l'abri :</strong> une fois en sécurité, faites 3 à 5 « soupirs cycliques » (Balban et al., 2023) : inspiration par le nez → courte inspiration supplémentaire → très lente expiration par la bouche. Ne cherchez pas le calme total : visez juste de faire baisser la tension de 10/10 à 6/10.",
+      "<strong>Appui corporel (ancrage) :</strong> posez fermement les pieds au sol, asseyez-vous dos à un mur solide, tenez un objet dur dans vos mains (bouteille d'eau, clés, sangle de sac) et notez sa température et son poids.",
+      "<strong>Règle du micro-pas unique :</strong> n'essayez pas d'imaginer toute la semaine. Formulez seulement <em>l'action suivante</em> : « prendre l'eau et les papiers » → « atteindre le couloir » → « m'asseoir 5 minutes au calme » → « envoyer un message bref : je suis à l'abri ».",
+      "<strong>Économisez vos forces et votre batterie :</strong> baissez la luminosité de l'écran et fermez les fils d'actualités pendant l'alerte — visionner des vidéos d'explosions en boucle maintient le cortisol au maximum et vide la batterie. Gardez uniquement les alertes officielles."
+    ],
+    "techniques": [
+      {
+        "name": "Principe LOOK des Premiers Secours Psychologiques (OMS PFA, 2011)",
+        "desc": "Avant toute aide psychologique, vérifiez trois points : la sécurité physique environnante, les besoins essentiels urgents (eau, chaleur, soins aux blessés) et les personnes en détresse aiguë.",
+        "src": "WHO (2011), Psychological First Aid: Guide for Field Workers"
+      },
+      {
+        "name": "Soupir cyclique (Physiological Sigh)",
+        "desc": "La double inspiration nasale suivie d'une longue expiration buccale ralentit mécaniquement le rythme cardiaque via le nerf vague, même dans un environnement bruyant et tendu.",
+        "src": "Balban et al. (2023), Cell Reports Medicine (Stanford)"
+      },
+      {
+        "name": "Auto-instruction brève (action plutôt que sidération)",
+        "desc": "Des phrases courtes au présent (« lève-toi, prends le sac, va dans le couloir ») aident le cortex préfrontal à reprendre la main et atténuent le sentiment d'impuissance.",
+        "src": "Hobfoll et al. (2007), Five Essential Elements of Mass Trauma Intervention"
+      }
+    ],
+    "script": "« C'est normal d'avoir peur en ce moment. Ma seule tâche pour cette minute : rester en lieu sûr, expirer lentement et accomplir une seule action simple à la fois. »",
+    "trap": "Ne restez jamais à découvert ni près d'une fenêtre pour « prendre une photo » ou « finir de lire une nouvelle », et n'exigez pas de vous un calme absolu : pendant une menace, il suffit d'être assez lucide pour vous protéger et protéger vos proches.",
+    "flag": "Si vous ou une personne proche êtes blessés ou exposés à une onde de choc (nausées, bourdonnements d'oreilles, désorientation, maux de tête violents, vomissements), contactez immédiatement les secours d'urgence (<strong>112 / 15</strong> ou le numéro d'urgence de votre pays) dès que cela est sûr."
+  },
+  {
+    "id": "crisis_shock",
+    "cat": "crisis",
+    "tag": "Premiers secours (PFA)",
+    "mod": "m2",
+    "readMin": "5 min",
+    "title": "Choc aigu, sidération ou crise de panique/larmes (chez soi ou un proche)",
+    "summary": "Premiers Secours Psychologiques étape par étape (OMS PFA : Regarder — Écouter — Relier) et les 5 piliers de Hobfoll.",
+    "soothe": "Les cris intenses, les larmes, les tremblements ou le « gel » complet (sidération) sont des <strong>réactions automatiques aiguës d'un système nerveux submergé</strong>, ni de la folie ni un « mauvais comportement ». La présence calme d'un autre humain et une consigne simple redonnent souvent pied en quelques minutes.",
+    "why": "Sous un stress extrême, l'organisme bascule dans l'un de ces trois modes : mobilisation (agitation, fuite, panique chaotique), décharge émotionnelle (cris, larmes incontrôlables) ou freinage de protection (sidération/stupeur). À cet instant, le cortex assimile mal les longues explications logiques : seuls fonctionnent la voix, la chaleur, les mots brefs et un geste physique simple.",
+    "steps": [
+      "<strong>Regarder (Look — sécurité) :</strong> assurez-vous que vous êtes tous les deux en sécurité ; vérifiez l'absence de blessures physiques, de saignements ou de besoin médical urgent.",
+      "<strong>Écouter (Listen — contact calme) :</strong> mettez-vous à hauteur des yeux, présentez-vous et parlez d'une voix lente, régulière et douce : <em>« Je suis là. On est à l'abri / en sécurité maintenant. Est-ce que tu m'entends ? »</em> Ne bombardez pas de questions.",
+      "<strong>Sortir de la sidération par une seule tâche simple :</strong> confiez une action physique concrète (sans choix multiple) : <em>« Prends cette bouteille d'eau »</em>, <em>« Assieds-toi sur cette chaise »</em>, <em>« Regarde-moi et serre mes mains »</em>. Un petit mouvement restaure le lien avec le corps.",
+      "<strong>En cas de crise de larmes/panique — éloignez les « spectateurs » et respirez ensemble :</strong> si possible, installez-vous dans un coin plus calme, proposez de l'eau par petites gorgées et synchronisez doucement la respiration : <em>« Expire avec moi… lentement. »</em>",
+      "<strong>Relier (Link — soutien et suite) :</strong> aidez à couvrir un besoin essentiel (couverture, eau, chargeur, appel à la famille) et donnez des informations claires sur ce qui va se passer ensuite."
+    ],
+    "techniques": [
+      {
+        "name": "OMS PFA : Regarder — Écouter — Relier (Look, Listen, Link)",
+        "desc": "Norme internationale de soutien humanitaire immédiat, sans imposer d'interrogatoires « thérapeutiques » ni risquer de retraumatiser la personne.",
+        "src": "WHO (2011), Psychological First Aid: Guide for Field Workers"
+      },
+      {
+        "name": "5 piliers fondés sur les preuves en trauma collectif (Hobfoll et al., 2007)",
+        "desc": "Chaque geste de crise doit renforcer : 1) le sentiment de sécurité, 2) l'apaisement, 3) le sentiment de capacité d'agir (auto-efficacité), 4) le lien avec les proches, 5) un espoir réaliste.",
+        "src": "Hobfoll et al. (2007), Psychiatry (Five Essential Elements)"
+      },
+      {
+        "name": "Ce qu'il ne faut PAS dire à une personne en choc aigu",
+        "desc": "Évitez les phrases : « calme-toi », « n'aie pas peur », « ressaisis-toi », « d'autres sont dans une pire situation », « tu as rêvé » ou « raconte-moi tout en détail tout de suite ».",
+        "src": "WHO PFA / IASC Guidelines on MHPSS in Emergency Settings"
+      }
+    ],
+    "script": "« Je suis ici, avec toi. Tu es en sécurité maintenant. Tu n'as rien besoin d'expliquer ni de te retenir : assieds-toi simplement, bois une gorgée d'eau et expire lentement avec moi. »",
+    "trap": "Ne secouez jamais les épaules, ne giflez pas et ne criez pas sur une personne en sidération — toute violence physique aggrave la terreur et la dissociation. Ne promettez pas non plus ce que vous ne pouvez garantir (« tout sera sûrement fini demain »).",
+    "flag": "Si la personne perd connaissance, reste durablement désorientée dans le temps ou l'espace, présente une agitation agressive incontrôlable, menace sa vie ou celle d'autrui, ou ne peut plus bouger ni parler pendant des heures, appelez immédiatement les secours médicaux (112 / 15 ou équivalent local)."
+  },
+  {
+    "id": "crisis_children",
+    "cat": "crisis",
+    "tag": "Soutien aux enfants",
+    "mod": "m2",
+    "readMin": "5 min",
+    "title": "Comment soutenir les enfants dans un abri ou face à un grand danger",
+    "summary": "Le corps calme de l'adulte comme ancre principale, des réponses honnêtes et brèves adaptées à l'âge et des jeux de respiration.",
+    "soothe": "Vous n'avez pas besoin d'être un super-héros parfait et sans peur. Les enfants n'attendent pas que vous n'ayez aucune frayeur : ils ont besoin de sentir qu'<strong>un adulte fiable est tout près et connaît la prochaine étape</strong>. Commencez par expirer vous-même quelques secondes avant de parler à l'enfant.",
+    "why": "Le système nerveux de l'enfant (en particulier en maternelle et primaire) s'appuie sur la <em>corégulation</em> : il évalue la sécurité d'après le rythme de votre voix, votre visage, votre posture et votre respiration. Le chaos, les mensonges ou les disputes paniquées d'adultes près de lui l'effraient parfois plus que la sirène elle-même.",
+    "steps": [
+      "<strong>20 secondes pour vous :</strong> avant de parler, relâchez vos épaules, desserrez votre mâchoire et faites 2 longues expirations. Votre calme corporel est le principal outil d'apaisement de l'enfant.",
+      "<strong>Une vérité courte adaptée à l'âge :</strong> parlez franchement mais sans détails effrayants ni débats politiques : <em>« L'alarme sonne, donc nous allons à notre endroit sûr comme prévu. Les adultes font tout pour nous protéger. »</em>",
+      "<strong>Contact physique et prévisibilité :</strong> serrez-le dans vos bras, asseyez-le près de vous ou tenez-lui la main (s'il le souhaite). Répétez une suite rassurante : « on s'assoit ici → on boit de l'eau → on lit ou on joue → on attend la fin de l'alerte ».",
+      "<strong>Respiration ludique et mains occupées :</strong> avec les plus petits, transformez l'expiration en jeu (« souffle sur le thé chaud », « éteins la bougie », « gonfle un ballon invisible géant »), proposez de la pâte à modeler, du dessin, du coloriage ou son doudou.",
+      "<strong>Redonnez un petit choix (sentiment de contrôle) :</strong> <em>« Quel livre prend-on — celui du chat ou de l'espace ? », « Tu portes la lampe ou la couverture ? »</em> Choisir atténue le sentiment d'impuissance."
+    ],
+    "techniques": [
+      {
+        "name": "Corégulation (théorie de l'attachement)",
+        "desc": "Un contact chaleureux et prévisible avec un adulte de confiance réduit les hormones de stress de l'enfant et évite le sentiment « je suis tout seul face à un immense danger ».",
+        "src": "Bowlby & Ainsworth; revues IASC / WHO PFA for Children"
+      },
+      {
+        "name": "Limiter l'exposition aux écrans",
+        "desc": "Les enfants sont extrêmement sensibles aux images répétées de destructions et aux cris dans les médias : gardez la télévision et les vidéos d'actualités bruyantes éteintes en leur présence.",
+        "src": "WHO (2011) PFA / recommandations pour la protection des enfants en situation de crise"
+      },
+      {
+        "name": "Protéger une routine de base (sommeil, eau, repas, jeu)",
+        "desc": "Même dans un abri ou une nouvelle ville, de petits rituels répétés (histoire du soir, couverture familière, goûter) envoient au cerveau de l'enfant un signal de stabilité.",
+        "src": "Hobfoll et al. (2007); UNICEF MHPSS"
+      }
+    ],
+    "script": "« Tu entends, c'est fort — ça fait peur, je comprends. Tu as le droit d'avoir peur ou d'être en colère, moi aussi je suis un peu inquiet(e). Mais je suis tout près, et on est dans l'endroit le plus protégé possible. Tu veux un câlin ou éclairer le livre avec la lampe ? »",
+    "trap": "Ne promettez pas « rien n'arrivera jamais » (si l'alerte recommence, l'enfant perdra confiance en votre parole), et ne le grondez pas pour ses pleurs, caprices ou régressions (« tu es grand maintenant, arrête ») : sous stress, un retour temporaire à des comportements plus petits est tout à fait normal.",
+    "flag": "Si après une période de danger l'enfant refuse durablement de manger ou dormir pendant des semaines, reste mutique, souffre de cauchemars sévères, d'une forte régression ou d'un état figé, consultez un psychologue pour enfants ou un spécialiste formé au trauma (ou appelez le 112 / 15 / services d'urgence locaux en cas de danger immédiat)."
+  },
+  {
+    "id": "crisis_chronic",
+    "cat": "crisis",
+    "tag": "Survie / exil",
+    "mod": "m4",
+    "readMin": "6 min",
+    "title": "Vie prolongée sous la menace, perte du foyer et déplacement forcé",
+    "summary": "Mode économie d'énergie, hygiène de l'information, micro-routine et apaisement doux de la culpabilité du survivant.",
+    "soothe": "Quand le danger et l'incertitude s'étirent sur des mois, le psychisme <strong>passe en mode économie de batterie</strong> : les émotions s'émoussent, la mémoire baisse, l'irritabilité ou la culpabilité apparaissent (« d'autres souffrent plus, je n'ai pas le droit d'être fatigué(e) »). Ce n'est ni un déclin ni de la froideur : c'est l'armure protectrice de votre organisme face à des conditions anormales.",
+    "why": "Une menace durable maintient l'axe du stress (hypothalamus–hypophyse–surrénales) constamment activé. Le cortisol chronique dégrade le sommeil, la concentration et l'immunité, et l'incertitude épuise le cerveau plus vite que le travail lui-même. La sortie ne consiste pas à exiger de vous une productivité « d'avant », mais à bâtir un solide « cadre d'économie d'énergie ».",
+    "steps": [
+      "<strong>Abaissez la barre au « mode survie » :</strong> séparez vos tâches entre « critique pour ma sécurité et me nourrir aujourd'hui » et « tout le reste peut attendre ». Un seul repère accompli dans la journée suffit déjà.",
+      "<strong>Hygiène stricte de l'information :</strong> consultez des canaux officiels fiables 2 à 3 fois par jour pendant 10 minutes (par exemple matin, midi et 2 heures avant de dormir). Désactivez les notifications des comptes émotionnels.",
+      "<strong>Préparez une « boîte de clarté » une bonne fois pour toutes :</strong> documents et copies dans le cloud, réserve d'eau, médicaments essentiels, chargeur/batterie externe, vêtement chaud, liste papier des numéros importants. Quand la préparation est concrète, l'anxiété cesse de tourner en boucle.",
+      "<strong>3 ancres de micro-routine :</strong> dans n'importe quelle ville ou logement provisoire, maintenez trois gestes simples : 1) lever/coucher à heure à peu près régulière, 2) eau et repas chaud, 3) 10 minutes de lumière du jour ou de marche calme.",
+      "<strong>Normalisez la culpabilité du survivant et transformez-la en action :</strong> si vous êtes en sécurité et pas vos proches, souffrir n'aide personne. Choisissez un geste concret à votre portée (un appel, une aide administrative, un don, soutenir quelqu'un) et autorisez-vous à récupérer vos forces."
+    ],
+    "techniques": [
+      {
+        "name": "Auto-efficacité et lien social (Hobfoll et al., 2007)",
+        "desc": "Sentir « j'ai prise sur au moins une petite parcelle de ma vie » et garder un contact régulier avec au moins 1 ou 2 personnes chaleureuses réduit fortement le risque de dépression et d'épuisement sévère.",
+        "src": "Hobfoll et al. (2007), Psychiatry"
+      },
+      {
+        "name": "Stabilisation comportementale (micro-ancres BA)",
+        "desc": "En cas de perte du foyer et du cadre habituel, la structure de la journée revient par de petits gestes corporels prévisibles, et non en attendant « la motivation ».",
+        "src": "Martell — Behavioral Activation"
+      },
+      {
+        "name": "Autocompassion plutôt que culpabilité du survivant",
+        "desc": "Préserver ses forces n'est pas une trahison. Une personne qui a retrouvé un minimum de sommeil et d'équilibre peut aider ses proches bien davantage qu'une personne au bord de l'effondrement.",
+        "src": "Kristin Neff — Self-Compassion; revues sur la blessure morale et la culpabilité du survivant"
+      }
+    ],
+    "script": "« Je vis une réalité difficile et anormale, et j'ai le droit d'être fatigué(e). Ma tâche n'est pas de porter tout le monde sur mes épaules, mais de ménager mes forces, de rester en lien et de faire le prochain pas concret. »",
+    "trap": "Ne vous interdisez pas un bref moment de joie, un rire, une promenade ou une bonne nuit de sommeil par culpabilité : vous couper totalement de la vie ne crée pas de solidarité, mais un épuisement profond. N'essayez pas non plus d'anesthésier l'anxiété avec l'alcool.",
+    "flag": "Si le désespoir, la sensation de vide, l'incapacité à vous lever ou à prendre soin de vous, ou l'envie de ne plus vivre durent plus de 2 semaines, contactez impérativement une ligne d'écoute de crise de votre pays (ou le 112 / 15 / services d'urgence locaux), un médecin ou un psychothérapeute."
+  },
+  {
+    "id": "crisis_after",
+    "cat": "crisis",
+    "tag": "Récupération",
+    "mod": "m3",
+    "readMin": "5 min",
+    "title": "Après une situation dangereuse : réaction aiguë au stress et prévention du TSPT",
+    "summary": "Ce qui est normal les premières semaines après un danger, comment aider le corps à « clore l'alerte » et quand consulter.",
+    "soothe": "Lorsque la menace physique est passée mais que vous continuez de trembler, de mal dormir, de sursauter au moindre bruit ou de revoir des images intrusives, <strong>vous n'êtes pas « cassé(e) pour toujours »</strong>. Durant les premiers jours et semaines, votre psychisme digère simplement ce qui s'est produit, et pour la majorité des personnes l'intensité diminue progressivement grâce aux soins de base et au soutien.",
+    "why": "Après un stress intense, le cerveau reste un moment en état d'hypervigilance. Dans la CIM-11, la <em>réaction aiguë au stress</em> des premiers jours est un processus normal d'adaptation ; le diagnostic de <strong>TSPT (6B40)</strong> n'est envisagé que si la triade de symptômes (reviviscences/flashbacks, évitement persistant, sentiment de menace actuelle) se maintient <strong>plusieurs semaines</strong> et gêne la vie quotidienne.",
+    "steps": [
+      "<strong>4 piliers biologiques dans les 72 premières heures :</strong> chaleur, eau, alimentation simple et régulière, et sommeil protégé (bouchons d'oreilles, masque, coin familier et calme). Le manque de sommeil décuple les souvenirs intrusifs.",
+      "<strong>Ne vous forcez pas à raconter les détails :</strong> si vous avez besoin de silence, taisez-vous ; si vous voulez parler de vos émotions, choisissez un auditeur sûr, mais ne rejouez pas en boucle les détails traumatiques.",
+      "<strong>Mouvement doux pour évacuer l'adrénaline :</strong> marche calme, étirements, douche chaude, ranger son bureau. La décharge physique aide le corps à comprendre que la séquence « fuir/combattre » est terminée.",
+      "<strong>Ancres « ici et maintenant » en cas de flashback ou de sursaut :</strong> ouvrez les yeux, nommez la date du jour, votre ville et 3 objets sûrs autour de vous : <em>« On est en 2026, c'était juste un claquement de porte, je ne suis plus là-bas — je suis dans ma chambre. »</em>",
+      "<strong>Auto-observation bienveillante (sans autodiagnostic la première semaine) :</strong> observez si le sommeil et le calme s'améliorent un peu au bout de 2 à 4 semaines. Sinon, c'est un signal précieux pour consulter un spécialiste, pas une raison de « tenir bon seul(e) »."
+    ],
+    "techniques": [
+      {
+        "name": "Refus du débriefing forcé (OMS / NICE)",
+        "desc": "Il est démontré que raconter de force le traumatisme en détail dans les premières heures ou jours ne réduit pas — et parfois augmente — le risque de TSPT. Ce qui aide, c'est le soutien, la sécurité et un temps respectueux.",
+        "src": "WHO Guidelines on Conditions Specifically Related to Stress; NICE PTSD Guidelines"
+      },
+      {
+        "name": "Discrimination « alors vs maintenant »",
+        "desc": "Ramener brièvement l'attention sur la date, la pièce, les odeurs et les sensations présentes aide le cerveau à séparer le souvenir de la réalité actuelle.",
+        "src": "Ehlers & Clark — Cognitive Therapy for PTSD; CIM-11 6B40"
+      },
+      {
+        "name": "Approches éprouvées en cas de symptômes persistants",
+        "desc": "Si les symptômes persistent au-delà d'environ 4 semaines, les références thérapeutiques sont la TCC centrée sur le trauma (TF-CBT), la CPT, l'exposition prolongée (PE) ou l'EMDR avec un praticien formé.",
+        "src": "WHO / NICE / APA Clinical Practice Guideline for PTSD"
+      }
+    ],
+    "script": "« Mon organisme évacue simplement une immense surcharge. Je peux prendre mon temps et m'accorder du repos, du sommeil et de la chaleur. Ce qui est arrivé est derrière moi — en ce moment je suis en sécurité. »",
+    "trap": "N'essayez pas de « noyer » l'anxiété ou l'insomnie dans l'alcool (il détruit le sommeil paradoxal REM dont le cerveau a besoin pour traiter les souvenirs), et ne prenez pas de calmants forts ou benzodiazépines au hasard sans prescription médicale — ils peuvent entraver la récupération naturelle.",
+    "flag": "Consultez un psychiatre ou un thérapeute spécialisé dans le trauma si, au bout d'environ 4 semaines, persistent des flashbacks ou cauchemars pénibles, l'évitement de tout ce qui rappelle l'événement, une impression permanente de danger, un engourdissement émotionnel ou une insomnie sévère. Ces soins sont très efficaces."
+  }
+]
