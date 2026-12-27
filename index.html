@@ -3,39 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#26473a" />
+  <meta name="theme-color" content="#1e4533" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="SoulSpace" />
-  <link rel="manifest" href="./manifest.webmanifest?v=310" />
-  <link rel="icon" href="./icon.svg?v=310" type="image/svg+xml" />
-  <link rel="icon" href="./favicon-32.png?v=310" sizes="32x32" type="image/png" />
-  <link rel="icon" href="./icon-192.png?v=310" sizes="192x192" type="image/png" />
-  <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=310" sizes="180x180" />
-  <link rel="apple-touch-icon-precomposed" href="./apple-touch-icon.png?v=310" />
+  <link rel="manifest" href="./manifest.webmanifest?v=320" />
+  <link rel="icon" href="./icon.svg?v=320" type="image/svg+xml" />
+  <link rel="icon" href="./favicon-32.png?v=320" sizes="32x32" type="image/png" />
+  <link rel="icon" href="./icon-192.png?v=320" sizes="192x192" type="image/png" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=320" sizes="180x180" />
+  <link rel="apple-touch-icon-precomposed" href="./apple-touch-icon.png?v=320" />
   <title>SoulSpace — Психология, психотерапия и сексология</title>
   <style>
     :root {
       color-scheme: light;
-      --bg: #d9e1d9;
-      --surface: rgba(232, 238, 231, 0.80);
-      --surface-solid: #e4ebe3;
-      --surface-alt: rgba(214, 223, 213, 0.78);
-      --text: #1c2620;
-      --text-muted: #4c5d53;
-      --border: rgba(34, 56, 44, 0.15);
-      --accent: #2f614d;
-      --accent-hover: #244d3d;
-      --accent-soft: rgba(47, 97, 77, 0.13);
-      --ok: #366953;
-      --ok-soft: rgba(54, 105, 83, 0.14);
-      --warn: #8c6a38;
-      --warn-soft: rgba(140, 106, 56, 0.15);
-      --err: #9c474f;
-      --err-soft: rgba(156, 71, 79, 0.12);
-      --shadow: 0 10px 28px rgba(20, 36, 28, 0.09), 0 1px 0 rgba(242,247,241,0.65) inset;
-      --shadow-sm: 0 4px 12px rgba(20, 36, 28, 0.07);
+      --bg: #c3d0c1;
+      --surface: rgba(212, 222, 209, 0.84);
+      --surface-solid: #cdd8ca;
+      --surface-alt: rgba(190, 204, 188, 0.82);
+      --text: #15211a;
+      --text-muted: #394d42;
+      --border: rgba(28, 52, 38, 0.18);
+      --accent: #246346;
+      --accent-hover: #1b4e37;
+      --accent-soft: rgba(36, 99, 70, 0.14);
+      --gold: #b8872c;
+      --gold-soft: rgba(184, 135, 44, 0.16);
+      --ok: #2c6d4d;
+      --ok-soft: rgba(44, 109, 77, 0.15);
+      --warn: #9e7322;
+      --warn-soft: rgba(184, 135, 44, 0.17);
+      --err: #9a424a;
+      --err-soft: rgba(154, 66, 74, 0.13);
+      --shadow: 0 12px 30px rgba(18, 34, 24, 0.12), 0 1px 0 rgba(232,240,228,0.52) inset;
+      --shadow-sm: 0 4px 12px rgba(18, 34, 24, 0.09);
       --radius: 18px;
       --radius-sm: 12px;
       --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -45,24 +47,26 @@
 
     body.dark {
       color-scheme: dark;
-      --bg: #0f1613;
-      --surface: rgba(25, 35, 30, 0.80);
-      --surface-solid: #1c2722;
-      --surface-alt: rgba(34, 46, 40, 0.76);
-      --text: #dce6de;
-      --text-muted: #93a79a;
-      --border: rgba(190, 216, 198, 0.11);
-      --accent: #74ad91;
-      --accent-hover: #90c4aa;
-      --accent-soft: rgba(116, 173, 145, 0.15);
-      --ok: #7db599;
-      --ok-soft: rgba(125, 181, 153, 0.14);
-      --warn: #c7a670;
-      --warn-soft: rgba(199, 166, 112, 0.14);
-      --err: #cc7b83;
-      --err-soft: rgba(204, 123, 131, 0.14);
-      --shadow: 0 16px 36px rgba(0, 0, 0, 0.44), 0 1px 0 rgba(220,238,225,0.05) inset;
-      --shadow-sm: 0 6px 16px rgba(0, 0, 0, 0.30);
+      --bg: #0b120e;
+      --surface: rgba(20, 31, 25, 0.85);
+      --surface-solid: #16221b;
+      --surface-alt: rgba(28, 42, 34, 0.82);
+      --text: #dce5dc;
+      --text-muted: #95aa9b;
+      --border: rgba(182, 210, 188, 0.12);
+      --accent: #6dbe8d;
+      --accent-hover: #8bd0a6;
+      --accent-soft: rgba(109, 190, 141, 0.16);
+      --gold: #dfb057;
+      --gold-soft: rgba(223, 176, 87, 0.15);
+      --ok: #70be90;
+      --ok-soft: rgba(112, 190, 144, 0.15);
+      --warn: #dfb057;
+      --warn-soft: rgba(223, 176, 87, 0.16);
+      --err: #d17c84;
+      --err-soft: rgba(209, 124, 132, 0.15);
+      --shadow: 0 16px 38px rgba(0, 0, 0, 0.50), 0 1px 0 rgba(212, 232, 216, 0.05) inset;
+      --shadow-sm: 0 6px 16px rgba(0, 0, 0, 0.34);
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -640,7 +644,7 @@
       align-items: center;
     }
     .hero-cta-primary {
-      background: linear-gradient(135deg, #2b5a47, #487862);
+      background: linear-gradient(135deg, #225e42, #5f7a44);
       color: #ffffff;
       border: 1px solid rgba(255,255,255,0.18);
       box-shadow: 0 3px 10px rgba(15, 23, 42, 0.14);
@@ -650,7 +654,7 @@
       gap: 7px;
     }
     .hero-cta-primary:hover {
-      background: linear-gradient(135deg, #214637, #3b6652);
+      background: linear-gradient(135deg, #1b4b35, #4e6637);
       color: #ffffff;
       box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
       transform: translateY(-1px);
@@ -1378,7 +1382,7 @@
       width: 68px;
       height: 68px;
       border-radius: 999px;
-      background: radial-gradient(circle at 35% 35%, #8ec2a6, #32614d);
+      background: radial-gradient(circle at 32% 30%, #e4b964, #2b6e4e 72%);
       box-shadow: 0 0 0 10px rgba(111, 150, 126, 0.16);
       display: flex;
       align-items: center;
@@ -1533,13 +1537,13 @@
       margin-top: 9px;
     }
 
-    /* === SoulSpace Muted Warm Sage Palette + Subtle Grain + Soft Glass === */
+    /* === SoulSpace v3.2: Deep Lifesum-Inspired Green + Warm Honey-Gold + Visible Grain === */
     body {
       background:
-        radial-gradient(ellipse 72% 52% at 10% 0%, rgba(102, 145, 120, 0.22), transparent 62%),
-        radial-gradient(ellipse 68% 50% at 92% 8%, rgba(84, 122, 108, 0.18), transparent 60%),
-        radial-gradient(ellipse 62% 48% at 50% 100%, rgba(128, 152, 130, 0.16), transparent 62%),
-        #d9e1d9;
+        radial-gradient(ellipse 72% 52% at 10% 0%, rgba(56, 118, 82, 0.28), transparent 62%),
+        radial-gradient(ellipse 68% 50% at 92% 6%, rgba(196, 152, 62, 0.24), transparent 60%),
+        radial-gradient(ellipse 62% 48% at 48% 100%, rgba(102, 134, 78, 0.22), transparent 62%),
+        #c3d0c1;
       background-attachment: fixed;
     }
     body::after {
@@ -1548,130 +1552,134 @@
       inset: 0;
       z-index: 9999;
       pointer-events: none;
-      opacity: 0.038;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      opacity: 0.105;
+      mix-blend-mode: multiply;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
     }
     body.dark {
       background:
-        radial-gradient(ellipse 72% 52% at 10% 0%, rgba(56, 102, 82, 0.24), transparent 62%),
-        radial-gradient(ellipse 66% 48% at 92% 8%, rgba(44, 82, 74, 0.20), transparent 60%),
-        radial-gradient(ellipse 58% 46% at 50% 100%, rgba(72, 92, 78, 0.16), transparent 62%),
-        #0f1613;
+        radial-gradient(ellipse 72% 52% at 10% 0%, rgba(38, 96, 68, 0.30), transparent 62%),
+        radial-gradient(ellipse 64% 48% at 92% 6%, rgba(176, 134, 48, 0.18), transparent 60%),
+        radial-gradient(ellipse 58% 46% at 50% 100%, rgba(72, 102, 58, 0.20), transparent 62%),
+        #0b120e;
       background-attachment: fixed;
     }
-    body.dark::after { opacity: 0.048; }
+    body.dark::after {
+      opacity: 0.125;
+      mix-blend-mode: overlay;
+    }
     header.app-header {
-      background: rgba(218, 227, 217, 0.80);
+      background: rgba(198, 211, 195, 0.84);
       backdrop-filter: blur(22px) saturate(150%);
       -webkit-backdrop-filter: blur(22px) saturate(150%);
-      border-bottom: 1px solid rgba(34, 56, 44, 0.13);
-      box-shadow: 0 4px 18px rgba(18, 34, 26, 0.06);
+      border-bottom: 1px solid rgba(28, 52, 38, 0.16);
+      box-shadow: 0 4px 18px rgba(16, 32, 22, 0.09);
     }
     body.dark header.app-header {
-      background: rgba(16, 24, 20, 0.82);
-      border-bottom: 1px solid rgba(190, 216, 198, 0.09);
-      box-shadow: 0 6px 22px rgba(0, 0, 0, 0.34);
+      background: rgba(12, 19, 15, 0.84);
+      border-bottom: 1px solid rgba(182, 210, 188, 0.10);
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.38);
     }
     .card, nav.sidebar {
       border-radius: 22px;
-      background: rgba(232, 238, 231, 0.80);
+      background: rgba(212, 222, 209, 0.84);
       backdrop-filter: blur(20px) saturate(145%);
       -webkit-backdrop-filter: blur(20px) saturate(145%);
-      border: 1px solid rgba(246, 250, 245, 0.65);
+      border: 1px solid rgba(232, 240, 228, 0.56);
       box-shadow:
-        0 10px 28px rgba(20, 36, 28, 0.08),
-        0 1px 0 rgba(248, 252, 247, 0.72) inset;
+        0 10px 28px rgba(16, 32, 22, 0.10),
+        0 1px 0 rgba(238, 245, 234, 0.55) inset;
     }
     body.dark .card, body.dark nav.sidebar {
-      background: rgba(25, 35, 30, 0.80);
-      border: 1px solid rgba(190, 216, 198, 0.10);
+      background: rgba(20, 31, 25, 0.84);
+      border: 1px solid rgba(182, 210, 188, 0.10);
       box-shadow:
-        0 14px 36px rgba(0, 0, 0, 0.38),
-        0 1px 0 rgba(220, 238, 225, 0.06) inset;
+        0 14px 36px rgba(0, 0, 0, 0.42),
+        0 1px 0 rgba(212, 232, 216, 0.06) inset;
     }
     .hero-banner {
       background:
-        radial-gradient(ellipse 68% 92% at 6% 0%, rgba(86, 134, 110, 0.24), transparent 62%),
-        radial-gradient(ellipse 60% 84% at 96% 100%, rgba(62, 108, 90, 0.20), transparent 60%),
-        rgba(226, 234, 225, 0.90);
-      border: 1px solid rgba(47, 97, 77, 0.20);
+        radial-gradient(ellipse 68% 92% at 6% 0%, rgba(56, 124, 86, 0.28), transparent 62%),
+        radial-gradient(ellipse 58% 82% at 96% 8%, rgba(208, 162, 66, 0.26), transparent 60%),
+        rgba(204, 216, 200, 0.90);
+      border: 1px solid rgba(36, 99, 70, 0.24);
     }
     body.dark .hero-banner {
       background:
-        radial-gradient(ellipse 68% 92% at 6% 0%, rgba(66, 116, 92, 0.26), transparent 62%),
-        radial-gradient(ellipse 60% 84% at 96% 100%, rgba(44, 86, 72, 0.22), transparent 60%),
-        rgba(25, 36, 31, 0.90);
-      border-color: rgba(140, 186, 158, 0.16);
+        radial-gradient(ellipse 68% 92% at 6% 0%, rgba(46, 108, 76, 0.30), transparent 62%),
+        radial-gradient(ellipse 58% 82% at 96% 8%, rgba(192, 148, 56, 0.20), transparent 60%),
+        rgba(20, 32, 26, 0.92);
+      border-color: rgba(140, 186, 152, 0.18);
     }
     .hero-cta-ghost {
-      background: rgba(235, 241, 234, 0.92);
+      background: rgba(218, 228, 215, 0.94);
       color: var(--text);
-      border: 1px solid rgba(47, 97, 77, 0.26);
-      box-shadow: 0 2px 6px rgba(20, 36, 28, 0.06);
+      border: 1px solid rgba(36, 99, 70, 0.28);
+      box-shadow: 0 2px 6px rgba(16, 32, 22, 0.08);
     }
     body.dark .hero-cta-ghost {
-      background: rgba(34, 46, 40, 0.92);
-      border-color: rgba(116, 173, 145, 0.30);
-      color: #dce6de;
+      background: rgba(28, 42, 34, 0.92);
+      border-color: rgba(223, 176, 87, 0.30);
+      color: #dce5dc;
     }
     .hero-cta-help {
-      background: rgba(47, 97, 77, 0.14);
-      color: #25523f;
-      border: 1px solid rgba(47, 97, 77, 0.36);
+      background: rgba(184, 135, 44, 0.18);
+      color: #5e4410;
+      border: 1px solid rgba(184, 135, 44, 0.44);
     }
     body.dark .hero-cta-help {
-      background: rgba(116, 173, 145, 0.16);
-      color: #a6d1b9;
-      border-color: rgba(116, 173, 145, 0.38);
+      background: rgba(223, 176, 87, 0.18);
+      color: #f0ca7d;
+      border-color: rgba(223, 176, 87, 0.42);
     }
     .stat-tile, .mod-card, .pb-section, .glossary-card {
       border-radius: 18px;
-      background: rgba(230, 236, 229, 0.82);
-      border: 1px solid rgba(34, 56, 44, 0.11);
+      background: rgba(208, 219, 205, 0.85);
+      border: 1px solid rgba(28, 52, 38, 0.13);
       box-shadow:
-        0 4px 14px rgba(20, 36, 28, 0.055),
-        0 1px 0 rgba(246, 250, 245, 0.58) inset;
+        0 4px 14px rgba(16, 32, 22, 0.07),
+        0 1px 0 rgba(232, 240, 228, 0.48) inset;
     }
     body.dark .stat-tile, body.dark .mod-card, body.dark .pb-section, body.dark .glossary-card {
-      background: rgba(28, 39, 34, 0.82);
-      border-color: rgba(190, 216, 198, 0.09);
+      background: rgba(24, 36, 29, 0.84);
+      border-color: rgba(182, 210, 188, 0.10);
       box-shadow:
-        0 8px 20px rgba(0, 0, 0, 0.28),
-        0 1px 0 rgba(220, 238, 225, 0.05) inset;
+        0 8px 20px rgba(0, 0, 0, 0.32),
+        0 1px 0 rgba(212, 232, 216, 0.05) inset;
+    }
+    .theory-block, .reader-item, .pb-tech-card, .abcde-entry, .source-card, .script-box, .plain-card, .drawer-mod-box, .drawer-settings-group {
+      background: rgba(214, 224, 211, 0.82);
+    }
+    body.dark .theory-block, body.dark .reader-item, body.dark .pb-tech-card, body.dark .abcde-entry, body.dark .source-card, body.dark .script-box, body.dark .plain-card, body.dark .drawer-mod-box, body.dark .drawer-settings-group {
+      background: rgba(26, 38, 31, 0.82);
     }
     .segmented-tabs {
       border-radius: 999px;
       padding: 4px;
-      background: rgba(208, 218, 207, 0.72);
+      background: rgba(182, 196, 179, 0.78);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      border: 1px solid rgba(244, 249, 243, 0.55);
-      box-shadow: 0 2px 8px rgba(20, 36, 28, 0.06) inset;
+      border: 1px solid rgba(228, 237, 225, 0.48);
+      box-shadow: 0 2px 8px rgba(16, 32, 22, 0.08) inset;
     }
     body.dark .segmented-tabs {
-      background: rgba(20, 29, 25, 0.76);
-      border-color: rgba(190, 216, 198, 0.08);
+      background: rgba(15, 24, 19, 0.80);
+      border-color: rgba(182, 210, 188, 0.08);
     }
     .seg-tab, .btab, .hero-cta-primary, .hero-cta-ghost { border-radius: 999px; }
-    .brand-logo { border-radius: 10px; box-shadow: 0 4px 12px rgba(20, 44, 34, 0.26); }
-    .ss-lotus {
-      width: 28px;
-      height: 28px;
+    .brand-logo { border-radius: 10px; box-shadow: 0 4px 12px rgba(16, 38, 28, 0.30); }
+    .ss-owl {
+      width: 38px;
+      height: 38px;
       display: inline-block;
       vertical-align: middle;
       flex-shrink: 0;
-      opacity: 0.92;
+      filter: drop-shadow(0 4px 8px rgba(16, 36, 26, 0.22));
     }
     @media (max-width: 900px) {
       .card { border-radius: 20px; }
       body, body.dark { background-attachment: scroll; }
-      .ss-lotus { width: 24px; height: 24px; }
-    }
-    .theory-block, .reader-item, .pb-tech-card, .abcde-entry, .source-card, .script-box, .plain-card, .drawer-mod-box, .drawer-settings-group {
-      background: rgba(235, 240, 234, 0.78);
-    }
-    body.dark .theory-block, body.dark .reader-item, body.dark .pb-tech-card, body.dark .abcde-entry, body.dark .source-card, body.dark .script-box, body.dark .plain-card, body.dark .drawer-mod-box, body.dark .drawer-settings-group {
-      background: rgba(30, 41, 36, 0.80);
+      .ss-owl { width: 32px; height: 32px; }
     }
   </style>
 </head>
@@ -1679,7 +1687,7 @@
   <header class="app-header" id="appHeader">
     <div class="header-inner">
       <div class="brand-row" id="brandHomeBtn" title="На главную">
-        <img src="./icon-192.png?v=310" alt="SoulSpace" class="brand-logo" />
+        <img src="./icon-192.png?v=320" alt="SoulSpace" class="brand-logo" />
         <div>
           <div class="brand-title">SoulSpace</div>
           <div class="brand-sub">Психология · Психотерапия · Сексология</div>
@@ -1822,12 +1830,12 @@
   <script>
     const STORAGE_KEY = "psy_sexology_course_v1";
     const MOD_COLORS = {
-      m1: "#356853",
-      m2: "#4c7a72",
-      m3: "#6b637f",
-      m4: "#5f7d4e",
-      m5: "#8c5c64",
-      m6: "#456b73"
+      m1: "#276749",
+      m2: "#4e7c59",
+      m3: "#a68033",
+      m4: "#6c8743",
+      m5: "#8d6346",
+      m6: "#386b64"
     };
 
     let MODULES = [
@@ -3975,7 +3983,7 @@
         <section class="card hero-banner">
           <div class="hero-main">
             <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
-              <svg class="ss-lotus" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(32 48)" fill="currentColor" style="color:var(--accent)"><g transform="rotate(-54)"><path d="M0 0 C-7 -8 -7 -20 0 -28 C7 -20 7 -8 0 0 Z" opacity="0.38"/></g><g transform="rotate(54)"><path d="M0 0 C-7 -8 -7 -20 0 -28 C7 -20 7 -8 0 0 Z" opacity="0.38"/></g><g transform="rotate(-27)"><path d="M0 0 C-8 -10 -8 -24 0 -34 C8 -24 8 -10 0 0 Z" opacity="0.62"/></g><g transform="rotate(27)"><path d="M0 0 C-8 -10 -8 -24 0 -34 C8 -24 8 -10 0 0 Z" opacity="0.62"/></g><path d="M0 0 C-9 -11 -9 -27 0 -38 C9 -27 9 -11 0 0 Z" opacity="0.92"/></g><path d="M16 53 Q32 55 48 53" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="color:var(--accent);opacity:0.55"/></svg>
+              <svg class="ss-owl" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 26 L22 12 L30 20 Z" fill="#3a6e54"/><path d="M44 26 L42 12 L34 20 Z" fill="#3a6e54"/><ellipse cx="32" cy="37" rx="16" ry="18" fill="#2b5a44"/><ellipse cx="32" cy="41" rx="10" ry="11" fill="#ebe4d2"/><circle cx="27" cy="29" r="6" fill="#ebe4d2"/><circle cx="37" cy="29" r="6" fill="#ebe4d2"/><circle cx="27" cy="29" r="2.5" fill="#162820"/><circle cx="37" cy="29" r="2.5" fill="#162820"/><circle cx="26.2" cy="28.1" r="0.9" fill="#fffaf0"/><circle cx="36.2" cy="28.1" r="0.9" fill="#fffaf0"/><path d="M29.8 32.5 L34.2 32.5 L32 36.2 Z" fill="#dfa94e"/><rect x="26" y="53" width="5" height="2.4" rx="1.2" fill="#dfa94e"/><rect x="33" y="53" width="5" height="2.4" rx="1.2" fill="#dfa94e"/></svg>
               <div class="hero-eyebrow" style="margin-bottom:0;">
                 <span class="hero-eyebrow-dot" style="background:${curCol};box-shadow:0 0 0 3px ${curCol}2c;"></span>
                 <span>${t("moduleLabel")} ${curIdx + 1} / ${MODULES.length} · ${curStats.readsDone}/${curStats.readsTotal}</span>
@@ -3993,9 +4001,9 @@
               <svg viewBox="0 0 120 120" width="118" height="118">
                 <defs>
                   <linearGradient id="heroRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#5c967a"/>
-                    <stop offset="55%" stop-color="#487c65"/>
-                    <stop offset="100%" stop-color="#88bba0"/>
+                    <stop offset="0%" stop-color="#2c7a55"/>
+                    <stop offset="55%" stop-color="#7fa158"/>
+                    <stop offset="100%" stop-color="#dfa94e"/>
                   </linearGradient>
                 </defs>
                 <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="10"/>
@@ -5299,7 +5307,7 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.1.0)",
+        aboutLogSum: "История изменений (v3.2.0)",
         aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)"
       },
       uk: {
@@ -5383,7 +5391,7 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.1.0)",
+        aboutLogSum: "Історія змін (v3.2.0)",
         aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)"
       },
       en: {
@@ -5467,7 +5475,7 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.1.0)",
+        aboutLogSum: "Changelog (v3.2.0)",
         aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)"
       },
       ko: {
@@ -5551,7 +5559,7 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.1.0)",
+        aboutLogSum: "변경 이력 (v3.2.0)",
         aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)"
       },
       fr: {
@@ -5635,7 +5643,7 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.1.0)",
+        aboutLogSum: "Historique des versions (v3.2.0)",
         aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)"
       }
     };
@@ -5858,7 +5866,7 @@
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.1.0 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.2.0 · 27.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -5884,6 +5892,7 @@
             <summary>${tx("aboutLogSum")}</summary>
             <div class="about-details-body">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.2.0</strong> — более глубокая и тёмная зелёно-золотая палитра (вдохновлена мягким зелёным оттенком с тёплым медово-жёлтым акцентом), заметная тактильная зернистость и новый спокойный маскот-совёнок в иконке и главном блоке.</li>
                 <li><strong>v3.1.0</strong> — приглушённая, тёмная и мягкая для глаз палитра тёплого шалфея (и в светлой, и в тёмной темах), новый лаконичный логотип-лотос вместо облачка, обновлённый репозиторий и ссылка GitHub Pages (<code>kizokuy.github.io/soulspace</code>).</li>
                 <li><strong>v3.0.0</strong> — полный ребрендинг в <strong>SoulSpace</strong>: тёплая уютная палитра (терракота, мёд, шалфей, лён / тёплый эспрессо без холодного синего), мягкая тактильная зернистость, пушистый маскот-облачко в иконке и главном блоке.</li>
                 <li><strong>v2.4.0</strong> — полный перевод всех <strong>23 протоколов «Самопомощи»</strong> (включая 5 страниц «ЧС») и всех интерфейсных подписей (Самопомощь, дыхание, дневник ABCDE, Словарь, Библиотека, О проекте, меню) на украинский, английский, корейский и французский языки.</li>
