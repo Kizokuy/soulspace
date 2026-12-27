@@ -1,8 +1,9 @@
-const CACHE_NAME = "soulspace-pwa-v23";
+const CACHE_NAME = "soulspace-pwa-v24";
 const ASSETS = [
   "./",
   "./index.html",
   "./grain.png?v=332",
+  "./grain_soft.png?v=334",
   "./manifest.webmanifest?v=330",
   "./icon-192.png?v=330",
   "./icon-512.png?v=330",
