@@ -7,11 +7,11 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="ПсихоКурс" />
+  <meta name="apple-mobile-web-app-title" content="ПсихоАтлас" />
   <link rel="manifest" href="./manifest.webmanifest" />
-  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="./icon.svg" />
-  <title>ПсихоКурс — Психология, психотерапия и сексология</title>
+  <link rel="icon" href="./icon.svg?v=230" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icon.svg?v=230" />
+  <title>ПсихоАтлас — Психология, психотерапия и сексология</title>
   <style>
     :root {
       color-scheme: light;
@@ -640,7 +640,7 @@
       background: linear-gradient(135deg, #2563eb, #0f766e);
       color: #ffffff;
       border: 1px solid rgba(255,255,255,0.18);
-      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28);
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.14);
       padding: 10px 18px;
       font-weight: 700;
       border-radius: 12px;
@@ -649,22 +649,79 @@
     .hero-cta-primary:hover {
       background: linear-gradient(135deg, #1d4ed8, #0d9488);
       color: #ffffff;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
       transform: translateY(-1px);
     }
     .hero-cta-ghost {
-      background: var(--surface);
+      background: var(--surface-solid);
       color: var(--text);
-      border: 1px solid var(--border);
-      padding: 9px 13px;
+      border: 1px solid rgba(37, 99, 235, 0.28);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+      padding: 9.5px 14px;
       border-radius: 12px;
-      font-weight: 640;
+      font-weight: 680;
       gap: 6px;
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+    }
+    body.dark .hero-cta-ghost {
+      background: rgba(30, 41, 59, 0.90);
+      border-color: rgba(96, 165, 250, 0.36);
+      color: #e2e8f0;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.24);
     }
     .hero-cta-ghost:hover {
       border-color: var(--accent);
       color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .hero-cta-help {
+      background: var(--ok-soft);
+      color: var(--ok);
+      border: 1px solid rgba(5, 150, 105, 0.38);
+      box-shadow: 0 2px 6px rgba(5, 150, 105, 0.08);
+    }
+    body.dark .hero-cta-help {
+      background: rgba(16, 185, 129, 0.18);
+      color: #6ee7b7;
+      border-color: rgba(52, 211, 153, 0.44);
+    }
+    .hero-cta-help:hover {
+      border-color: var(--ok);
+      color: var(--ok);
+    }
+    .about-details {
+      margin-top: 10px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .about-details summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 11px 14px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .about-details summary::-webkit-details-marker { display: none; }
+    .about-details summary::after {
+      content: "▾";
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      transition: transform 0.18s ease;
+    }
+    .about-details[open] summary::after { transform: rotate(180deg); }
+    .about-details-body {
+      padding: 0 14px 13px;
+      font-size: 0.85rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+      border-top: 1px dashed var(--border);
+      padding-top: 10px;
     }
     .hero-gauge {
       grid-area: gauge;
@@ -1478,18 +1535,13 @@
   <header class="app-header" id="appHeader">
     <div class="header-inner">
       <div class="brand-row" id="brandHomeBtn" title="На главную">
-        <img src="./icon.svg" alt="ПсихоКурс" class="brand-logo" />
+        <img src="./icon.svg?v=230" alt="ПсихоАтлас" class="brand-logo" />
         <div>
-          <div class="brand-title">ПсихоКурс</div>
+          <div class="brand-title">ПсихоАтлас</div>
           <div class="brand-sub">Психология · Психотерапия · Сексология</div>
         </div>
       </div>
       <div class="header-right">
-        <div class="overall-pill" title="Общий прогресс курса">
-          <strong id="overallPct">0%</strong>
-          <div class="mini-bar"><div id="overallBar"></div></div>
-          <span id="overallCount">0/0</span>
-        </div>
         <div class="desktop-actions">
           <select class="lang-select" id="langSelect" aria-label="Language">
             <option value="ru">RU</option>
@@ -1510,7 +1562,7 @@
     <div class="tiny-top-note">Ознакомительный материал (подготовлен с участием ИИ) · Не заменяет консультацию врача или психотерапевта</div>
     <nav class="bottom-tabs" id="bottomTabs" aria-label="Мобильная навигация">
       <button type="button" class="btab" data-view="home"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg><span>Главная</span></button>
-      <button type="button" class="btab" data-view="module"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v18H4.5A2.5 2.5 0 0 1 2 18.5z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v18h7.5a2.5 2.5 0 0 0 2.5-2.5z"/></svg><span>Курс</span></button>
+      <button type="button" class="btab" data-view="module"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v18H4.5A2.5 2.5 0 0 1 2 18.5z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v18h7.5a2.5 2.5 0 0 0 2.5-2.5z"/></svg><span>Модули</span></button>
       <button type="button" class="btab" data-view="glossary"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Словарь</span></button>
       <button type="button" class="btab" data-view="library"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Доп.</span></button>
     </nav>
@@ -1561,7 +1613,7 @@
         <div class="drawer-settings-group">
           <button class="btn btn-primary btn-sm drawer-btn-full" id="installGuideBtnMob" type="button">На телефон / ПК</button>
           <div class="drawer-settings-grid">
-            <button class="btn btn-sm" type="button" data-dgo="about" style="padding:9px 8px;"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>О курсе</button>
+            <button class="btn btn-sm" type="button" data-dgo="about" style="padding:9px 8px;"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>О проекте</button>
             <button class="btn btn-sm" id="exportProgressBtnMob" type="button" style="padding:9px 8px;">Экспорт</button>
           </div>
           <button class="btn btn-sm drawer-btn-danger" id="resetProgressBtnMob" type="button">Сбросить прогресс</button>
@@ -1576,7 +1628,7 @@
   </div>
 
   <footer class="site-disclaimer">
-    <strong>Отказ от ответственности:</strong> материалы подготовлены с участием ИИ на основе открытых академических источников и предназначены исключительно для общего ознакомления и самообразования. Курс <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста. При острых состояниях или суицидальных мыслях немедленно обращайтесь за экстренной помощью.
+    <strong>Отказ от ответственности:</strong> материалы подготовлены с участием ИИ на основе открытых академических источников и предназначены исключительно для общего ознакомления и самообразования. Этот справочник <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста. При острых состояниях или суицидальных мыслях немедленно обращайтесь за экстренной помощью.
   </footer>
 
   <!-- Fullscreen SVG Lightbox -->
@@ -2894,21 +2946,21 @@
 
     const I18N = {
       ru: {
-        brand: "ПсихоКурс",
+        brand: "ПсихоАтлас",
         brandSub: "Психология · Психотерапия · Сексология",
         appLabel: "Приложение",
-        modsLabel: "Модули курса",
+        modsLabel: "Разделы",
         drawerTitle: "Навигация по главам",
         drawerSections: "Разделы",
         drawerMods: "Модули и быстрый переход к главам",
         drawerSettings: "Настройки",
         home: "Главная",
-        course: "Курс",
+        course: "Модули",
         glossary: "Словарь",
         glossaryFull: "Словарь и поиск",
         library: "Доп.",
         libraryFull: "Библиотека и экспорт",
-        about: "О курсе",
+        about: "О проекте",
         aboutFull: "О приложении",
         humorOn: "Шутки: вкл",
         humorOff: "Шутки: выкл",
@@ -2940,7 +2992,7 @@
         progressLabel: "Прогресс",
         goalLabel: "Цель",
         quickJump: "Быстрый переход по главам",
-        libDesc: "Побочные материалы вынесены сюда, чтобы не перегружать сами уроки. На основной прогресс курса этот раздел не влияет.",
+        libDesc: "Дополнительные материалы вынесены сюда, чтобы не перегружать разделы. На общий прогресс они не влияют.",
         libSources: "Источники и книги",
         libSourcesSub: "Внешний список для чтения",
         libNotebook: "NotebookLM-сценарии",
@@ -2948,7 +3000,7 @@
         glossaryTitle: "Словарь и быстрый поиск",
         glossaryPlaceholder: "Например: TIPP, расщепление, неконкордантность, бессонница, SIS1…",
         topNote: "Ознакомительный материал (подготовлен с участием ИИ) · Не заменяет консультацию врача или психотерапевта",
-        disclaimer: "<strong>Отказ от ответственности:</strong> материалы подготовлены с участием ИИ на основе открытых академических источников и предназначены исключительно для общего ознакомления и самообразования. Курс <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
+        disclaimer: "<strong>Отказ от ответственности:</strong> материалы подготовлены с участием ИИ на основе открытых академических источников и предназначены исключительно для общего ознакомления и самообразования. Этот справочник <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
         contentLangNote: "",
         modShort: {
           m1: "Введение и общая психология",
@@ -2960,21 +3012,21 @@
         }
       },
       uk: {
-        brand: "ПсихоКурс",
+        brand: "ПсихоАтлас",
         brandSub: "Психологія · Психотерапія · Сексологія",
         appLabel: "Застосунок",
-        modsLabel: "Модулі курсу",
+        modsLabel: "Розділи",
         drawerTitle: "Навігація по розділах",
         drawerSections: "Розділи",
         drawerMods: "Модулі та швидкий перехід до глав",
         drawerSettings: "Налаштування",
         home: "Головна",
-        course: "Курс",
+        course: "Модулі",
         glossary: "Словник",
         glossaryFull: "Словник і пошук",
         library: "Дод.",
         libraryFull: "Бібліотека та експорт",
-        about: "Про курс",
+        about: "Про проєкт",
         aboutFull: "Про застосунок",
         humorOn: "Жарти: увімк",
         humorOff: "Жарти: вимк",
@@ -3014,7 +3066,7 @@
         glossaryTitle: "Словник і швидкий пошук",
         glossaryPlaceholder: "Наприклад: TIPP, розщеплення, безсоння, SIS1…",
         topNote: "Ознайомчий матеріал (підготовлено за участі ШІ) · Не замінює консультацію лікаря або психотерапевта",
-        disclaimer: "<strong>Відмова від відповідальності:</strong> матеріали підготовлено за участі ШІ на основі відкритих академічних джерел і призначено виключно для самоосвіти. Курс <strong>не є</strong> офіційною навчальною програмою, діагностикою чи психотерапією.",
+        disclaimer: "<strong>Відмова від відповідальності:</strong> матеріали підготовлено за участі ШІ на основі відкритих академічних джерел і призначено виключно для самоосвіти. Цей довідник <strong>не є</strong> офіційною навчальною програмою, діагностикою чи психотерапією.",
         contentLangNote: "",
         modShort: {
           m1: "Вступ і загальна психологія",
@@ -3026,16 +3078,16 @@
         }
       },
       en: {
-        brand: "PsyCourse",
+        brand: "PsyAtlas",
         brandSub: "Psychology · Psychotherapy · Sexology",
         appLabel: "App",
-        modsLabel: "Course Modules",
+        modsLabel: "Sections",
         drawerTitle: "Chapter Navigation",
         drawerSections: "Sections",
         drawerMods: "Modules & quick chapter jump",
         drawerSettings: "Settings",
         home: "Home",
-        course: "Course",
+        course: "Modules",
         glossary: "Glossary",
         glossaryFull: "Glossary & Search",
         library: "More",
@@ -3080,7 +3132,7 @@
         glossaryTitle: "Glossary & quick search",
         glossaryPlaceholder: "Search terms: TIPP, splitting, insomnia, SIS1…",
         topNote: "Educational overview (AI-assisted) · Not a substitute for a licensed clinician or physician",
-        disclaimer: "<strong>Disclaimer:</strong> content is prepared with AI assistance from open academic sources strictly for general self-education. This course is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or replacement for professional care.",
+        disclaimer: "<strong>Disclaimer:</strong> content is prepared with AI assistance from open academic sources strictly for general self-education. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or replacement for professional care.",
         contentLangNote: "",
         modShort: {
           m1: "Intro & General Psychology",
@@ -3092,16 +3144,16 @@
         }
       },
       ko: {
-        brand: "심리코스",
+        brand: "심리아틀라스",
         brandSub: "심리학 · 심리치료 · 성과학",
         appLabel: "앱",
-        modsLabel: "코스 모듈",
+        modsLabel: "섹션",
         drawerTitle: "챕터 빠른 이동",
         drawerSections: "메뉴",
         drawerMods: "모듈 및 챕터 바로가기",
         drawerSettings: "설정",
         home: "홈",
-        course: "코스",
+        course: "모듈",
         glossary: "사전",
         glossaryFull: "용어 사전 및 검색",
         library: "추가",
@@ -3158,16 +3210,16 @@
         }
       },
       fr: {
-        brand: "PsyCours",
+        brand: "PsyAtlas",
         brandSub: "Psychologie · Psychothérapie · Sexologie",
         appLabel: "Application",
-        modsLabel: "Modules du cours",
+        modsLabel: "Sections",
         drawerTitle: "Navigation des chapitres",
         drawerSections: "Sections",
         drawerMods: "Modules et accès rapide",
         drawerSettings: "Paramètres",
         home: "Accueil",
-        course: "Cours",
+        course: "Modules",
         glossary: "Glossaire",
         glossaryFull: "Glossaire et recherche",
         library: "Plus",
@@ -3212,7 +3264,7 @@
         glossaryTitle: "Glossaire et recherche rapide",
         glossaryPlaceholder: "Ex. : TIPP, clivage, insomnie, SIS1…",
         topNote: "Support éducatif (assisté par IA) · Ne remplace pas un médecin ni un psychothérapeute",
-        disclaimer: "<strong>Avertissement :</strong> contenu élaboré avec l'aide de l'IA à partir de sources académiques ouvertes à des fins d'auto-formation générale. Ce cours <strong>n'est pas</strong> un programme officiel, un diagnostic médical ni une psychothérapie.",
+        disclaimer: "<strong>Avertissement :</strong> contenu élaboré avec l'aide de l'IA à partir de sources académiques ouvertes à des fins d'auto-formation générale. Cette application <strong>n'est pas</strong> un programme officiel, un diagnostic médical ni une psychothérapie.",
         contentLangNote: "",
         modShort: {
           m1: "Introduction et psychologie générale",
@@ -3317,9 +3369,12 @@
 
     function updateOverallProgress() {
       const g = getGlobalStats();
-      document.getElementById("overallPct").textContent = g.pct + "%";
-      document.getElementById("overallCount").textContent = g.done + "/" + g.total;
-      document.getElementById("overallBar").style.width = g.pct + "%";
+      const pctEl = document.getElementById("overallPct");
+      const cntEl = document.getElementById("overallCount");
+      const barEl = document.getElementById("overallBar");
+      if (pctEl) pctEl.textContent = g.pct + "%";
+      if (cntEl) cntEl.textContent = g.done + "/" + g.total;
+      if (barEl) barEl.style.width = g.pct + "%";
     }
 
     function go(view, modId, modTab) {
@@ -3777,7 +3832,7 @@
           <div class="hero-main">
             <div class="hero-eyebrow">
               <span class="hero-eyebrow-dot" style="background:${curCol};box-shadow:0 0 0 3px ${curCol}2c;"></span>
-              <span>${t("moduleLabel")} ${curIdx + 1} / ${MODULES.length} · ${curMod.duration}</span>
+              <span>${t("moduleLabel")} ${curIdx + 1} / ${MODULES.length} · ${curStats.readsDone}/${curStats.readsTotal}</span>
             </div>
             <h2>${t("heroTitle")}</h2>
             <p>${t("heroDescPrefix")} <strong>${modTitle(curMod)}</strong>. ${t("heroDescSuffix")}</p>
@@ -3809,7 +3864,7 @@
             <button type="button" class="btn hero-cta-primary" id="continueCourseBtn">
               <span>${t("continueBtn")}</span>
             </button>
-            <button type="button" class="btn hero-cta-ghost" id="openPlaybookBtn">
+            <button type="button" class="btn hero-cta-ghost hero-cta-help" id="openPlaybookBtn">
               <svg class="ui-ico" style="width:15px;height:15px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
               <span>${playbookLabel()}</span>
             </button>
@@ -3835,7 +3890,7 @@
               return `
                 <button type="button" class="mod-card" style="--mod-accent:${col}" data-open-mod="${m.id}">
                   <div class="mod-card-top">
-                    <span>${t("moduleLabel").toUpperCase()} ${idx + 1} · ${m.duration}</span>
+                    <span>${t("moduleLabel").toUpperCase()} ${idx + 1} · ${s.readsDone}/${s.readsTotal}</span>
                     <span>${s.pct}%</span>
                   </div>
                   <h3>${modTitle(m)}</h3>
@@ -3900,7 +3955,7 @@
       container.innerHTML = `
         <section class="card fade-in">
           <h2 style="margin:0 0 6px;font-size:1.35rem;">${t("libraryFull")}</h2>
-          <p style="margin:0 0 14px;font-size:0.88rem;color:var(--text-muted);">Побочные материалы вынесены сюда, чтобы не перегружать сами уроки. На основной прогресс курса этот раздел не влияет.</p>
+          <p style="margin:0 0 14px;font-size:0.88rem;color:var(--text-muted);">Дополнительные материалы вынесены сюда, чтобы не перегружать разделы. На общий прогресс они не влияют.</p>
           <div class="segmented-tabs" style="grid-template-columns:1fr 1fr;">
             <button type="button" class="seg-tab ${tab === "sources" ? "active" : ""}" data-lib="sources">
               <span>${t("libSources")}</span><span class="sub">${t("libSourcesSub")}</span>
@@ -4016,7 +4071,7 @@
         <section class="card mod-hero-card fade-in" style="--mod-accent:${col}">
           <div class="badge-row">
             <span class="badge" style="background:${col}22;color:${col}">${t("moduleLabel")} ${idx + 1} ${t("of6")}</span>
-            <span class="badge badge-warn">${m.duration}</span>
+            <span class="badge">${t("tabRead")}: ${s.readsDone}/${s.readsTotal}</span>
             <span class="badge badge-ok">${t("progressLabel")}: ${s.pct}%</span>
           </div>
           <h2>${m.title}</h2>
@@ -5229,35 +5284,52 @@
     function renderAbout(container) {
       container.innerHTML = `
         <section class="card fade-in">
-          <h2 style="margin:0 0 8px;font-size:1.38rem;">О приложении «ПсихоКурс»</h2>
-          <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">Интерактивное PWA-приложение для самостоятельного структурированного изучения основ психологии, доказательной психотерапии и сексологии. Работает полностью офлайн на iPhone, Android, Mac и Windows.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+            <h2 style="margin:0;font-size:1.38rem;">О приложении «ПсихоАтлас»</h2>
+            <span class="badge badge-ok">v2.3.0 · 27.12.2026</span>
+          </div>
+          <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">Интерактивный офлайн-справочник и набор практик самопомощи по психологии, доказательной психотерапии и сексологии. Работает на iPhone, Android, Mac и Windows.</p>
           <div class="theory-grid">
             <div class="theory-block">
               <h4>Как устроен прогресс</h4>
-              <p>Основной прогресс считается только по встроенным материалам внутри сайта: прочитанным главам хрестоматии (25 текстов), ответам в тестах (19 вопросов) и выполненным практическим разборам/кейсам (6 модулей). Внешние книги вынесены в раздел «Библиотека» и не влияют на шкалу.</p>
+              <p>Прогресс считается только по встроенным материалам внутри приложения: прочитанным главам хрестоматии (25 текстов), ответам в тестах (19 вопросов) и выполненным практическим разборам/кейсам (6 модулей). Внешние книги вынесены в раздел «Библиотека» и не влияют на шкалу.</p>
             </div>
             <div class="theory-block">
               <h4>Приватность и хранение данных</h4>
-              <p>У сайта нет сервера, базы данных и регистрации. Весь ваш прогресс, заметки и настройки сохраняются исключительно локально в браузере (<code>localStorage</code>). Чтобы перенести прогресс между устройствами, используйте кнопку «Экспорт».</p>
+              <p>У сайта нет сервера, базы данных и регистрации. Все заметки, дневник ABCDE и настройки сохраняются исключительно локально в браузере (<code>localStorage</code>). Для переноса между устройствами используйте кнопку «Экспорт».</p>
             </div>
             <div class="theory-block">
               <h4>Опорные открытые источники</h4>
-              <p>Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), NCBI Bookshelf / StatPearls, обзоры PubMed/PMC и репозиторий МЕГУ.</p>
+              <p>Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.</p>
             </div>
             <div class="theory-block">
               <h4>Отказ от ответственности</h4>
-              <p>Курс подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации профильного врача/психотерапевта. Версия приложения: <strong>v2.2.0</strong> · Последнее обновление: <strong>27.12.2026</strong>.</p>
-            </div>
-            <div class="theory-block">
-              <h4>Схема версионирования (MAJOR.MINOR.PATCH)</h4>
-              <ul>
-                <li><strong>MAJOR (v2.x.x):</strong> крупная перестройка архитектуры, новые языковые пакеты и переход на GitHub Pages.</li>
-                <li><strong>MINOR (v2.1.x):</strong> новые разделы и серьёзное расширение контента (например, отдельные страницы «Самопомощи»).</li>
-                <li><strong>PATCH (v2.1.1):</strong> мелкие правки меню, отступов, формулировок и исправления.</li>
-              </ul>
-              <p style="margin-top:8px;font-size:0.84rem;color:var(--text-muted);"><strong>История последних изменений:</strong><br/>• <strong>v2.2.0</strong> — добавлен раздел <strong>ЧС / Опасность</strong> в «Самопомощи» (5 подробных страниц по ВОЗ PFA 2011 и 5 опорам Hobfoll 2007: обстрел и укрытие, острый шок/ступор, поддержка детей, долгая жизнь под угрозой/переезд, восстановление и профилактика ПТСР — итого <strong>23 протокола</strong>); обновлённая современная иконка приложения и переработанный Bento-блок «Продолжить обучение / Общий прогресс».<br/>• <strong>v2.1.0</strong> — 18 отдельных подробных страниц «Самопомощи» (12 обычных + 6 сексуальных) с явным дисклеймером о специалистах (спокойный тон, доказательные техники Balban 2023 / Brooks 2014 / DBT / ACT / CBT-I / Gottman / NVC / Basson / Sensate Focus) + режим «Циклический вздох» в дыхательном тренажёре.<br/>• <strong>v2.0.0</strong> — разделение меню на «Главы» и «Настройки», полный перевод 6 модулей на 5 языков (RU/UK/EN/KO/FR), переезд на GitHub Pages, network-first Service Worker.
+              <p>Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.</p>
             </div>
           </div>
+
+          <details class="about-details">
+            <summary>История изменений (v2.3.0)</summary>
+            <div class="about-details-body">
+              <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v2.3.0</strong> — ребрендинг в <strong>«ПсихоАтлас»</strong> (убрано слово «курс» из интерфейса на всех 5 языках), обновлённая чёткая иконка приложения с принудительным обновлением кэша, убраны часы из карточек модулей и дублирующая полоса прогресса из шапки, сбалансированы кнопки главного блока («Самопомощь» и «Словарь» стали заметнее, тень у «Продолжить» мягче), история изменений и схема версий свёрнуты в раскрывающиеся блоки.</li>
+                <li><strong>v2.2.0</strong> — добавлен раздел <strong>ЧС / Опасность</strong> в «Самопомощи» (5 подробных страниц по ВОЗ PFA 2011 и 5 опорам Hobfoll 2007 — итого <strong>23 протокола</strong>), переработан главный Bento-блок прогресса.</li>
+                <li><strong>v2.1.0</strong> — 18 отдельных страниц «Самопомощи» (12 обычных + 6 сексуальных) + режим «Циклический вздох» в дыхательном тренажёре.</li>
+                <li><strong>v2.0.0</strong> — разделение меню на «Главы» и «Настройки», перевод 6 модулей на 5 языков (RU/UK/EN/KO/FR), переезд на GitHub Pages, network-first Service Worker.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="about-details">
+            <summary>Схема версионирования (MAJOR.MINOR.PATCH)</summary>
+            <div class="about-details-body">
+              <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px;">
+                <li><strong>MAJOR (v2.x.x):</strong> крупная перестройка архитектуры, новые языковые пакеты и смена платформы.</li>
+                <li><strong>MINOR (v2.3.x):</strong> новые разделы, заметные обновления дизайна или серьёзное расширение контента.</li>
+                <li><strong>PATCH (v2.3.1):</strong> мелкие правки меню, отступов, формулировок и исправления.</li>
+              </ul>
+            </div>
+          </details>
         </section>
       `;
     }
@@ -5396,7 +5468,7 @@
       const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json;charset=utf-8" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
-      a.href = url; a.download = "course_progress_backup.json"; a.click();
+      a.href = url; a.download = "psyatlas_progress_backup.json"; a.click();
       URL.revokeObjectURL(url);
       showToast("Копия прогресса сохранена");
     };
