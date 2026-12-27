@@ -1,0 +1,876 @@
+[
+  {
+    "id": "stage",
+    "cat": "life",
+    "tag": "Public Speaking",
+    "mod": "m1",
+    "readMin": "4 min",
+    "title": "Stage Fright and Fear of Public Speaking",
+    "summary": "How to stop fighting nervousness, channel adrenaline into energy, and step up to speak calmly.",
+    "soothe": "Pause for a second and take a longer exhale than usual. A racing heart, warm palms, or a trembling voice are <strong>not signs of failure or weakness</strong>. Your body is simply mobilizing extra oxygen and focus because this matters to you. You can handle this, even with a little nervousness.",
+    "why": "When the brain flags a stage as a 'threat of evaluation,' it activates the sympathetic nervous system (fight-or-flight). Paradoxically, trying to force yourself to 'calm down right now' often increases anxiety — because shifting abruptly from high arousal to complete calm is physiologically difficult.",
+    "steps": [
+      "<strong>Do 3 rounds of the cyclic sigh</strong> (Stanford, Balban et al., 2023): a deep inhale through the nose → a short second top-up inhale through the nose → a very slow, long exhale through the mouth. This quickly eases physical trembling.",
+      "<strong>Relabel the feeling (Brooks, 2014):</strong> instead of 'I'm scared, I need to calm down,' say out loud or silently: <em>\"I'm excited and energized — this is fuel to help me speak well.\"</em>",
+      "<strong>Ground through your feet:</strong> feel your soles firmly against the floor, let your shoulders drop slightly, and unclench your jaw (a tense jaw immediately signals danger to the brain).",
+      "<strong>Shift focus outward:</strong> for the first 20 seconds, pick 2–3 calm, friendly faces and speak as if you were explaining an idea to a good friend across the table.",
+      "<strong>Allow yourself a micropause:</strong> if you lose your train of thought, calmly take a sip of water and pause for 2 seconds of silence. To an audience, a pause reads as confidence, not a mistake."
+    ],
+    "techniques": [
+      {
+        "name": "Reappraising Anxiety as Excitement",
+        "desc": "Research shows that shifting from 'anxiety' (high arousal, negative) to 'excitement' (high arousal, positive) works better than trying to 'calm down' and improves speaking performance.",
+        "src": "Alison Wood Brooks (2014), Journal of Experimental Psychology: General"
+      },
+      {
+        "name": "Cyclic Sighing (Physiological Sigh)",
+        "desc": "A double inhale through the nose reinflates collapsed lung alveoli, and the long exhale gently slows heart rate via the vagus nerve.",
+        "src": "Balban et al. (2023), Cell Reports Medicine (Stanford)"
+      },
+      {
+        "name": "Graded Exposure (Courage Ladder)",
+        "desc": "Stage fright fades only through repeated, gentle experience: recording a speech for yourself → sending a voice note to a friend → asking a question in a small group → giving a short talk → delivering a full presentation.",
+        "src": "CBT for social anxiety (OpenStax Psychology 2e, Ch. 6 / StatPearls)"
+      }
+    ],
+    "script": "\"My body is just giving me fuel. I don't need to be a flawless robot with no pulse — I just need to be a real person sharing a useful thought.\"",
+    "trap": "Don't memorize your script word for word (one forgotten word collapses the whole structure) and don't monitor yourself every 10 seconds ('is my hand shaking right now?'). Speak from 3–5 anchor bullet points.",
+    "flag": "If fear of judgment and avoidance have been blocking your studies, work, or social life for months, the most effective option is a structured CBT course for social anxiety with a licensed therapist."
+  },
+  {
+    "id": "panic",
+    "cat": "life",
+    "tag": "Anxiety / Panic",
+    "mod": "m4",
+    "readMin": "5 min",
+    "title": "Acute Panic or Overwhelming Emotions (8–10/10)",
+    "summary": "A gentle emergency algorithm to steady your breathing, slow your pulse, and ride out the wave safely.",
+    "soothe": "If you are reading this in intense fear right now: <strong>you are not losing your mind and you are not dying from a panic attack</strong>. An adrenaline surge is always time-limited — its peak usually lasts 5–10 minutes and inevitably subsides once we stop feeding it with frightening thoughts. Let's move through it one step at a time.",
+    "why": "During panic, the amygdala triggers a false alarm: adrenaline speeds up your heartbeat and breathing. Hyperventilation slightly lowers CO₂, causing dizziness or tingling in the fingers — you get scared of the sensations themselves, and the loop intensifies.",
+    "steps": [
+      "<strong>Cold water on your face (DBT TIPP):</strong> splash very cool water on your face or press a cold compress to your cheekbones and eyes for 20–30 seconds (use caution if you have heart conditions). This activates the dive reflex and begins to slow your pulse.",
+      "<strong>Make your exhale longer than your inhale:</strong> start the breathing timer in the Self-Help section (inhale 4 sec → exhale 6 sec) for 2–3 minutes. A prolonged exhale is what turns off panic.",
+      "<strong>5–4–3–2–1 grounding:</strong> silently name 5 things you see around you, 4 physical sensations (your weight on the chair, the fabric on your skin), 3 sounds, 2 smells, and 1 taste.",
+      "<strong>Pause with STOP:</strong> freeze for a moment — don't make major decisions, send sharp messages, or search symptoms online until the wave drops below 5/10.",
+      "<strong>Gentle check-in after it passes:</strong> \"What actually happened over those 10 minutes? My body rode out a surge of adrenaline — and I am safe.\""
+    ],
+    "techniques": [
+      {
+        "name": "TIPP Skill from Dialectical Behavior Therapy",
+        "desc": "Temperature (cold), Intense exercise (3–5 min of brisk walking), Paced breathing (long exhale), and Paired muscle relaxation (tense on the inhale → release on the exhale).",
+        "src": "Marsha Linehan — DBT Skills Training"
+      },
+      {
+        "name": "Cyclic Sighing (5 Minutes)",
+        "desc": "A double nasal inhale plus a slow mouth exhale lowers physiological arousal and lifts mood faster than passive rest.",
+        "src": "Balban et al. (2023), Cell Reports Medicine"
+      },
+      {
+        "name": "Decatastrophizing Physical Sensations",
+        "desc": "A racing pulse and air hunger during panic are sympathetic nervous system activation, not a heart stopping. Dropping the struggle with the sensation is the fastest way to let it pass.",
+        "src": "CBT for panic disorder (Clark / StatPearls NBK470241)"
+      }
+    ],
+    "script": "\"This is just an adrenaline surge. The feeling is unpleasant, but it is safe. My only job for the next 5 minutes is to exhale slowly and let the wave pass.\"",
+    "trap": "Don't flee ordinary places (the subway, a grocery store) every time — escape reinforces fear through negative reinforcement. And don't breathe too deeply or rapidly, as that worsens dizziness.",
+    "flag": "If you experience sudden severe crushing chest pain, fainting, facial drooping or slurred speech, or shortness of breath that doesn't resolve — seek emergency medical care immediately to rule out a physical cause."
+  },
+  {
+    "id": "mood",
+    "cat": "life",
+    "tag": "Mood",
+    "mod": "m4",
+    "readMin": "5 min",
+    "title": "Low Mood, Depressive Slump, and Zero Energy",
+    "summary": "How to gently climb out of heavy apathy through tiny steps, basic body care, and checking bleak thoughts.",
+    "soothe": "If getting out of bed or washing your face feels exhausting right now — please drop the accusation of 'laziness.' When your nervous system's battery is drained, the world literally loses its color and your brain predicts a hopeless future. <strong>That is a brain state, not the truth about your life and not your character.</strong> No heroics are needed today — just one gentle micro-step.",
+    "why": "A depressive slump creates a vicious cycle: low energy → canceling plans, tasks, and small joys → loss of positive reinforcement → an even deeper drop. Waiting for 'inspiration' at this point doesn't work — energy returns <em>after</em> gentle action.",
+    "steps": [
+      "<strong>Daily physical minimum:</strong> a glass of water, any simple food, 10–15 minutes of daylight by a window or outdoors, and a roughly consistent wake-up time.",
+      "<strong>Pick 1 five-minute task (behavioral activation):</strong> not 'clean the whole apartment,' but 'wash two mugs'; not 'run 5 km,' but 'walk to the corner and come back.'",
+      "<strong>Give yourself permission to do it at '30%':</strong> doing something imperfectly today beats doing it perfectly never.",
+      "<strong>One real human contact:</strong> send a brief message to someone close (you don't have to vent — you can simply ask how they're doing).",
+      "<strong>Write your heaviest thought in an ABCDE log:</strong> separate the fact from the depressive filter ('I'm exhausted right now' ≠ 'I'm a permanent failure')."
+    ],
+    "techniques": [
+      {
+        "name": "Behavioral Activation",
+        "desc": "One of the most evidence-based approaches for depression: gradually reintroducing small actions that bring connection or a sense of completion to restart the reward system.",
+        "src": "Jacobson / Martell et al.; StatPearls NBK470241"
+      },
+      {
+        "name": "Cognitive Defusion (ACT)",
+        "desc": "Add 'I notice I'm having the thought that…' before a dark thought. It immediately creates distance between you and the depressive narrative.",
+        "src": "Steven Hayes — Acceptance and Commitment Therapy"
+      },
+      {
+        "name": "Self-Compassion (Neff's 3 Steps)",
+        "desc": "(1) Acknowledge: 'this really hurts right now'; (2) Common humanity: 'millions of people feel this too'; (3) Kindness: say to yourself what you would say to a dear friend.",
+        "src": "Kristin Neff — Self-Compassion"
+      }
+    ],
+    "script": "\"This is hard right now not because I'm weak, but because my reserves are empty. I don't have to solve my whole life today — I'll just take one small five-minute step.\"",
+    "trap": "Don't sit on the couch waiting for motivation, and don't put yourself on trial late at night (an exhausted brain always magnifies problems).",
+    "flag": "If low mood, loss of pleasure, or sleep/appetite disruptions last <strong>≥ 2 weeks</strong>, or if thoughts of hopelessness or self-harm appear — please consult a psychiatrist or doctor (combined therapy and medication often bring significant relief) or reach out to a crisis helpline. Checking TSH, CBC, ferritin, vitamin B12, and vitamin D can also be helpful."
+  },
+  {
+    "id": "sleep",
+    "cat": "life",
+    "tag": "Sleep",
+    "mod": "m1",
+    "readMin": "4 min",
+    "title": "Insomnia and Racing Thoughts at 2:30 AM",
+    "summary": "The evidence-based CBT-I protocol: how to stop wrestling with your pillow and restore predictable sleep.",
+    "soothe": "If you are reading this in the middle of the night — <strong>turn away from the clock and dim your screen right now</strong>. Your body handles one rough night of sleep completely fine. The angrier you get at yourself for not sleeping, the more cortisol your body releases. Simply let your body rest quietly in the dark.",
+    "why": "Sleep is governed by two systems (Borbély's model): <em>adenosine</em> built up during the day (sleep pressure) and your <em>circadian clock</em> (morning light, evening darkness). When you toss and turn anxiously for hours, the brain starts linking the bed itself with frustration and wakefulness.",
+    "steps": [
+      "<strong>The 20-minute rule (stimulus control):</strong> if you haven't fallen asleep after roughly 20 minutes and feel frustrated, get up, move to another room with dim warm light, read a calm paper book, and return to bed only when genuinely drowsy.",
+      "<strong>Turn the clock away:</strong> calculating 'I only have 3 hours and 42 minutes left to sleep' is guaranteed to trigger an adrenaline surge.",
+      "<strong>Consistent wake-up time:</strong> even after a hard night, wake up at the same time (±30 min) and get 10–20 minutes of daylight within your first hour.",
+      "<strong>Keep evenings clean:</strong> cut off caffeine 8–10 hours before bedtime (it blocks adenosine); don't use alcohol as a sleep aid (it fragments the second half of the night and suppresses REM sleep).",
+      "<strong>Earlier 'worry dump':</strong> jot down unresolved tasks on paper 2–3 hours before bed so you don't try to solve them under the covers."
+    ],
+    "techniques": [
+      {
+        "name": "CBT-I (Gold Standard for Insomnia)",
+        "desc": "Cognitive behavioral therapy for insomnia outperforms sleeping pills long-term by retraining the brain to associate the bed strictly with sleep.",
+        "src": "OpenStax Psychology 2e (Ch. 4); AASM clinical guidelines / StatPearls"
+      },
+      {
+        "name": "Constructive Worry Time",
+        "desc": "Set aside 15 minutes during the day (never right before bed!) to write out worries and one next step. At night, remind yourself: 'I'll revisit this tomorrow at 5:00 PM.'",
+        "src": "CBT for generalized anxiety and insomnia"
+      },
+      {
+        "name": "Two-Process Model of Sleep (Borbély)",
+        "desc": "Consistent morning light anchors melatonin, while skipping long daytime naps preserves the adenosine sleep pressure you need at night.",
+        "src": "Borbély — Two-Process Model of Sleep Regulation"
+      }
+    ],
+    "script": "\"Sleep isn't a task I can force with effort. Even quiet rest in the dark restores my body; if I'm not asleep right now, I'll calmly reset in another spot for 15 minutes.\"",
+    "trap": "Don't 'catch up' until noon after a bad night and don't lounge in bed with a laptop during the day — it erodes sleep pressure for the following night.",
+    "flag": "If you have loud snoring with breathing pauses (possible sleep apnea), restless or jerking legs, or insomnia lasting longer than 3 months — consult a physician or sleep specialist."
+  },
+  {
+    "id": "procrastination",
+    "cat": "life",
+    "tag": "Burnout",
+    "mod": "m1",
+    "readMin": "4 min",
+    "title": "Procrastination, Freeze, and Emotional Burnout",
+    "summary": "How to unstick a stalled task without self-criticism and tell genuine exhaustion apart from avoidance.",
+    "soothe": "Take a breath. You are not a 'broken, lazy person.' When you've put off an important task for five straight hours, you are most likely trying to <strong>protect yourself from an uncomfortable feeling</strong> — fear of doing poorly, boredom, or overwhelming uncertainty. Once we shrink the first step, the freeze begins to thaw.",
+    "why": "Procrastination is a short-term emotion-regulation loop (negative reinforcement): you check your phone → feel slightly better → the brain stores avoidance as a reward. Burnout (ICD-11), by contrast, is systemic exhaustion from chronic overload without genuine recovery.",
+    "steps": [
+      "<strong>10-second diagnostic:</strong> 'Am I physically depleted (need sleep/rest), or does this task scare me (need a micro-step)?'",
+      "<strong>Name the emotion behind avoidance:</strong> 'I'm afraid of messing up / I don't know where to start / I'm unbearably bored' — simply naming it lowers tension.",
+      "<strong>5-minute entry threshold:</strong> pick a laughably tiny first step ('open the document and type a title plus 3 bullet points'). After 5 minutes, you have full permission to stop.",
+      "<strong>If–then formula (Gollwitzer):</strong> 'If I finish my morning coffee, then I will close messaging apps for 20 minutes and start bullet point one.'",
+      "<strong>Real recovery for burnout:</strong> put your phone away for an hour, take a walk, sleep, or connect with someone in person — scrolling a feed does <em>not</em> restore the brain."
+    ],
+    "techniques": [
+      {
+        "name": "Implementation Intentions",
+        "desc": "Linking an action in advance to a specific time/place cue substantially increases follow-through without draining willpower.",
+        "src": "Peter Gollwitzer (1999) — American Psychologist"
+      },
+      {
+        "name": "Emotion Regulation Instead of Self-Blame",
+        "desc": "Research shows that forgiving yourself for delaying reduces future procrastination more effectively than harsh shame and scolding.",
+        "src": "Sirois & Pychyl (2013) — Procrastination & Emotion Regulation"
+      },
+      {
+        "name": "Psychological Detachment (Sonnentag)",
+        "desc": "Mentally disconnecting from work thoughts and chats in the evening is a key evidence-based driver of recovery from burnout.",
+        "src": "Sabine Sonnentag — Recovery from Work Stress"
+      }
+    ],
+    "script": "\"I don't need to finish the entire project today. I just need to work calmly on the very first piece for 5 minutes — and then see how it goes.\"",
+    "trap": "Don't confuse self-criticism with discipline, and don't punish yourself with sleepless nights for delaying — that only primes the next cycle of avoidance.",
+    "flag": "If total exhaustion, apathy, and cynicism persist even after 2 weeks of adequate sleep and rest — check baseline labs (TSH, CBC, ferritin, vitamin B12, vitamin D3) and discuss your symptoms with a doctor or therapist."
+  },
+  {
+    "id": "conflict",
+    "cat": "life",
+    "tag": "Relationships",
+    "mod": "m2",
+    "readMin": "5 min",
+    "title": "Arguments, Hurt Feelings, or Tension with a Partner",
+    "summary": "How to halt escalation when tempers flare and voice what matters without attacking or shutting down.",
+    "soothe": "In an argument, both people are usually defending not their 'rightness,' but their <strong>need to feel heard and safe</strong>. If your pulse is skyrocketing right now, this isn't the moment to prove who's to blame. It's okay to pause and come back to the conversation with a cooler head.",
+    "why": "Once heart rate climbs above ~100 bpm (physiological flooding), the prefrontal cortex loses flexibility: we hear threat instead of our partner's words and slide into Gottman's Four Horsemen — criticism, contempt, defensiveness, or stonewalling.",
+    "steps": [
+      "<strong>Agreed timeout (20–30 minutes):</strong> if you're boiling over, promise to return at a specific time ('I need 25 minutes to cool down — let's talk at 8:30'). Don't walk out slamming the door in silence.",
+      "<strong>During the break, don't rehearse accusations:</strong> splash cool water, walk around, breathe 4–6 — otherwise you'll return even angrier.",
+      "<strong>Gentle start-up + NVC formula:</strong> (1) a fact without 'you always/never,' (2) your feeling, (3) your need, (4) one small, concrete request.",
+      "<strong>Check your attribution:</strong> before concluding 'they don't care,' name at least 3 situational reasons (fatigue, overload, poor sleep, miscommunication).",
+      "<strong>Healthy boundary:</strong> instead of 'you're not allowed to yell,' say 'if the conversation turns into yelling, I'll pause it and come back when we can talk calmly.'"
+    ],
+    "techniques": [
+      {
+        "name": "Antidotes to the Four Horsemen (J. Gottman)",
+        "desc": "Criticism → gentle start-up; contempt → a culture of appreciation and respect; defensiveness → accepting even 5% of responsibility; stonewalling → 20+ min of physiological self-soothing.",
+        "src": "John Gottman — Longitudinal Couples Research"
+      },
+      {
+        "name": "Nonviolent Communication (NVC)",
+        "desc": "The four-part structure 'observation → feeling → need → request' lowers defensiveness and shifts a fight toward problem-solving.",
+        "src": "Marshall Rosenberg — Nonviolent Communication"
+      },
+      {
+        "name": "Reflective Listening",
+        "desc": "Before replying, summarize your partner's core point: 'Am I hearing you right that what hurt was…?' This defuses half of conflicts in under 2 minutes.",
+        "src": "Couples therapy / BCcampus Social Psychology"
+      }
+    ],
+    "script": "\"Our relationship matters to me, and I don't want to speak out of anger. When we didn't agree on a time, I felt upset and anxious because predictability is important to me. Could we give each other an hour's heads-up next time?\"",
+    "trap": "Avoid 'always / never,' don't drag three years of past grievances into a single argument, and don't try to 'settle everything once and for all' at 1:00 AM.",
+    "flag": "If there is physical violence, intimidation, stalking, or coercion in the relationship, this is <strong>not</strong> a communication-skills issue; your physical safety and support from trusted people or professionals come first."
+  },
+  {
+    "id": "shame",
+    "cat": "life",
+    "tag": "Trauma / Shame",
+    "mod": "m5",
+    "readMin": "5 min",
+    "title": "Flashbacks, Freeze Response, or Toxic Shame",
+    "summary": "Gently returning to the here and now, thawing out of shutdown, and easing destructive shame.",
+    "soothe": "If you suddenly 'checked out,' went numb, or got flooded with 'I'm completely broken' — pause and place a palm over your chest or grip something cool in your hand. <strong>This reaction does not mean you're crazy or defective.</strong> Your nervous system learned to protect you this way once. Right now, you can gently remind it that the danger is in the past.",
+    "why": "After severe stress or trauma, the 'window of tolerance' (Dan Siegel) narrows: you get pushed either into <em>hyperarousal</em> (panic, rage) or <em>hypoarousal</em> (fog, numbness, unreality). And unlike healthy guilt, toxic shame attacks who you are rather than what you did.",
+    "steps": [
+      "<strong>Orienting:</strong> slowly turn your head and scan the corners of the room, the door, and the window — name 3 real objects and today's date and year.",
+      "<strong>Physical grounding (for numbness/freeze):</strong> press your feet firmly into the floor, stretch, splash cool water on your wrists, and clench then release your fists.",
+      "<strong>Dual awareness:</strong> say: <em>\"Part of me remembers that old situation, while another part sees this room, my age today, and the fact that I am safe.\"</em>",
+      "<strong>Separate guilt from shame:</strong> 'I made a mistake in my action' (guilt — repairable) ≠ 'I am a bad/defective person' (toxic shame — paralyzing).",
+      "<strong>Self-compassion break:</strong> place a warm hand on your chest or shoulder and offer yourself a couple of sentences with the same kindness you'd give a child or loved one."
+    ],
+    "techniques": [
+      {
+        "name": "Window of Tolerance (Dan Siegel)",
+        "desc": "In panic, we gently 'cool down' arousal (long exhale, quiet); in numbness/shutdown, we gently 'wake up' the body (movement, cool water, textures, firm footing).",
+        "src": "Dan Siegel — Window of Tolerance"
+      },
+      {
+        "name": "Dual Awareness and Grounding",
+        "desc": "Helps separate a past traumatic memory from the present moment, reducing the intensity of flashbacks.",
+        "src": "Trauma-informed stabilization (EMDR / TF-CBT preparation)"
+      },
+      {
+        "name": "Self-Compassion (Kristin Neff)",
+        "desc": "Research shows warm self-support lowers cortisol and shame while actually <em>increasing</em> readiness to repair mistakes.",
+        "src": "Kristin Neff — Self-Compassion Research"
+      }
+    ],
+    "script": "\"Right now, I am safe. I feel hurt and ashamed, but this emotion doesn't make me a bad person. I can breathe and take the next small step forward.\"",
+    "trap": "Don't force yourself to retell the trauma in vivid detail during a flashback — stabilization in the present always comes first.",
+    "flag": "If frequent flashbacks, nightmares, or dissociation interfere with daily life (signs of PTSD/CPTSD), the best investment is working with a trauma-informed therapist (EMDR, TF-CBT, or CPT)."
+  },
+  {
+    "id": "shyness",
+    "cat": "sex",
+    "tag": "Self-Consciousness",
+    "mod": "m5",
+    "readMin": "4 min",
+    "title": "Self-Consciousness, Stiffness, and Awkwardness During Sex",
+    "summary": "How to quiet body scrutiny, turn off the inner 'movie critic,' and feel at ease in intimacy.",
+    "soothe": "If you feel shy about your body, sounds, pauses, or awkward moments during sex — you are in the vast majority. Real intimacy rarely looks like glossy film scenes with perfect lighting and a director. <strong>Real people laugh, hesitate, adjust pillows, and get nervous — and that's exactly where genuine warmth grows.</strong>",
+    "why": "Self-consciousness switches on the sexual inhibition system (<strong>SIS1</strong>) and <em>spectatoring</em>: your attention leaves your skin and warmth and moves into your head — 'how does my stomach look right now?', 'am I moving the right way?' The harder you self-monitor, the less room there is for parasympathetic arousal.",
+    "steps": [
+      "<strong>Make the setting physically comfortable:</strong> warm dim lighting (a lamp or candle instead of an overhead light), a pleasant room temperature, an unhurried pace of undressing — nobody has to 'switch on in 10 seconds.'",
+      "<strong>Say one simple sentence up front:</strong> <em>\"I'm a little nervous, let's take it slow.\"</em> Spoken embarrassment loses nearly half its power right away.",
+      "<strong>Move attention from the mirror into your palms:</strong> whenever awkwardness creeps in, focus on one concrete sensation — warm skin, soft fabric, your partner's steady breathing.",
+      "<strong>Practice FRIES consent:</strong> knowing you can slow down, laugh, or call a 'pause' at any moment sharply lowers protective tension.",
+      "<strong>Small step — mini Sensate Focus:</strong> 10 minutes of cuddling and calm, non-genital touch (clothed or unclothed) with zero goal of 'having to progress to sex.'"
+    ],
+    "techniques": [
+      {
+        "name": "Reducing Spectatoring (Masters & Johnson)",
+        "desc": "Gently pulling attention out of the imaginary external 'camera' and back into your own tactile sensations (temperature, pressure, texture) interrupts self-criticism.",
+        "src": "Weiner & Avery-Clark (2014, 2017) — Sensate Focus"
+      },
+      {
+        "name": "Normalization and PLISSIT (P + LI)",
+        "desc": "Recognizing that shyness, body noises, diverse body shapes, and pauses are completely normal immediately lowers baseline SIS1.",
+        "src": "Jack Annon — PLISSIT Model"
+      },
+      {
+        "name": "FRIES Consent Framework",
+        "desc": "Freely given, Reversible, Informed, Enthusiastic, and Specific consent sends a neurobiological safety signal to the autonomic nervous system (ANS).",
+        "src": "Goerling & Wolfe — Introduction to Human Sexuality (LibreTexts)"
+      }
+    ],
+    "script": "\"I love being close to you — I'm just feeling a bit shy and tense right now. It would really help if we took our time and just enjoyed being together, with no expectations.\"",
+    "trap": "Don't push through discomfort in silence 'just to avoid ruining the mood,' and don't compare real life with pornography filmed with dozens of takes and editing.",
+    "flag": "If body shame or fear of intimacy feels unbearable and stems from painful or traumatic past experiences, it is safest to work through it with a trauma-informed sex therapist."
+  },
+  {
+    "id": "ed",
+    "cat": "sex",
+    "tag": "Erection / SIS1",
+    "mod": "m6",
+    "readMin": "5 min",
+    "title": "Sexual Performance Slip, ED, or Performance Anxiety",
+    "summary": "How to quickly check for medical factors and break the fear-of-failure cycle step by step with Sensate Focus.",
+    "soothe": "An occasional or temporary erection difficulty is <strong>one of the most common experiences in the world</strong> (it happens to nearly every man from fatigue, stress, alcohol, or nerves). Your body isn't 'permanently broken' — most often, it is simply reacting to too much pressure. Take a breath; let's look at this calmly and without shame.",
+    "why": "After one random slip, a psychogenic loop often kicks in: worrying 'what if it happens again?' activates <strong>SIS1</strong> and the sympathetic nervous system → blood vessels don't receive the parasympathetic signal to relax → the slip repeats → fear grows. At the same time, organic factors (vascular health, diabetes, SSRIs) should always be checked honestly.",
+    "steps": [
+      "<strong>30-second screen (organic vs. psychogenic):</strong> do you still get morning or nocturnal erections? Does it work when you're alone? Was the onset sudden (stress, new relationship) or gradual? Do you have diabetes, high blood pressure, or take SSRIs or beta-blockers?",
+      "<strong>If clues look psychogenic — drop the 'exam' pressure:</strong> agree with your partner at a neutral time (not in bed!) to take penetration and orgasm off the table for 2–3 weeks.",
+      "<strong>Start Sensate Focus 1:</strong> 15–20 min of non-demand, non-genital touch where the giver's job is to feel <em>only their own hands</em> (warmth, smoothness, pressure). When thoughts drift to fear, gently bring them back to touch.",
+      "<strong>Move to Sensate Focus 2:</strong> only once performance anxiety has quieted, gradually add chest and genital touch in the same unhurried way, then introduce gentle feedback.",
+      "<strong>Return to full intimacy:</strong> relaxed contact with no rush and the freedom to stop at any moment."
+    ],
+    "techniques": [
+      {
+        "name": "Sensate Focus 1 → 2 (Weiner & Avery-Clark)",
+        "desc": "SF1 neutralizes performance anxiety and spectatoring through mindful self-focus on sensation; SF2 safely restores mutual exchange and intimacy.",
+        "src": "Weiner & Avery-Clark (2014, 2017; Current Sexual Health Reports 2019)"
+      },
+      {
+        "name": "Dual Control Model (SES / SIS)",
+        "desc": "Sexual response is usually blocked by a pressed 'brake' (SIS1 — fear of failure/evaluation), not a weak 'accelerator.' Lift the brake, and the body responds on its own.",
+        "src": "Bancroft & Janssen (2000, 2009); Janssen & Bancroft (2023)"
+      },
+      {
+        "name": "Basic Medical Screening (StatPearls)",
+        "desc": "Gradual, generalized ED warrants checking vascular health, blood pressure, glucose/HbA1c, lipids, TSH, morning fasting testosterone (when indicated), and medications.",
+        "src": "NCBI Bookshelf / StatPearls: Erectile Dysfunction"
+      }
+    ],
+    "script": "\"I really love being close to you, but lately I've been worrying too much about performing — and it makes my body shut down. Can we take 'getting to the finish line' off the table for a couple of weeks and just enjoy relaxed touch?\"",
+    "trap": "Don't force yourself to 'prove right now that everything works,' and never stop prescribed antidepressants or heart medications on your own for erection concerns.",
+    "flag": "If erectile difficulties develop gradually, happen even during masturbation, morning erections vanish, or you have diabetes, hypertension, or smoke — start with a <strong>urologist/andrologist or cardiologist</strong> (ED can be an early marker of vascular risk)."
+  },
+  {
+    "id": "desire",
+    "cat": "sex",
+    "tag": "Desire",
+    "mod": "m5",
+    "readMin": "4 min",
+    "title": "Low Desire or Mismatched Libido in a Couple",
+    "summary": "How to stop calling yourself 'broken,' understand responsive desire, and rebuild warmth without obligation.",
+    "soothe": "In almost every long-term relationship, the spontaneous desire of the early months eventually softens — or partners end up with different desire levels. <strong>That doesn't mean love is gone or that something is wrong with you.</strong> Your system simply needs a little more context, rest, and safety.",
+    "why": "Rosemary Basson showed that desire often works not spontaneously ('out of the blue'), but <em>responsively</em>: first come safety, tenderness, and pleasant stimulation — and only then does wanting catch up. Meanwhile, chronic sleep loss, chores, resentment, and medications keep the brake pedal (SIS) pressed down.",
+    "steps": [
+      "<strong>Drop blame and 'duty':</strong> desire never wakes up from guilt-tripping ('it's been forever' or 'we're supposed to'). Talk not about frequency, but about the <em>conditions</em> that help each of you feel good.",
+      "<strong>Audit the brakes (SIS):</strong> sleep, stress, division of household labor, unresolved resentment, fear of pain or performance issues, and new medications (especially SSRIs/SNRIs and certain hormonal contraceptives).",
+      "<strong>Build pressure-free bridges:</strong> hugs, shoulder rubs, and screen-free evenings together where sex is not implied 'by default.'",
+      "<strong>Plan favorable context:</strong> with responsive desire, it's completely normal to schedule a calm evening and plenty of unhurried foreplay.",
+      "<strong>Explore flexible closeness:</strong> when one partner has lots of energy and the other only wants tenderness and warmth, agree on a format that feels good for both."
+    ],
+    "techniques": [
+      {
+        "name": "Rosemary Basson's Circular Model",
+        "desc": "Validates responsive desire: intimacy can begin from a wish for closeness and affection, with erotic desire joining in along the way.",
+        "src": "Basson (2000); LibreTexts Introduction to Human Sexuality"
+      },
+      {
+        "name": "SES / SIS Context Audit",
+        "desc": "Instead of hunting for a 'magic gas-pedal pill,' start by easing the brakes: sleep, emotional safety, repaired resentment, and enough time.",
+        "src": "Bancroft & Janssen; Nagoski (Come As You Are)"
+      },
+      {
+        "name": "Biopsychosocial Screening",
+        "desc": "When desire drops sharply, rule out hypothyroidism, hyperprolactinemia, iron deficiency, menopausal transition, and medication side effects.",
+        "src": "ICD-11 (Chapter 17) / NCBI Bookshelf"
+      }
+    ],
+    "script": "\"Our closeness matters to me. I've noticed my desire doesn't show up out of nowhere — it wakes up when I'm rested and we're not rushing. What helps you shift from daily tasks into connection?\"",
+    "trap": "Don't have sex out of guilt ('fine, I'll just get through it') — over time that builds bodily aversion and deepens avoidance.",
+    "flag": "If desire dropped suddenly alongside fatigue, weight gain, cycle changes, low mood, or new medications — check a hormonal/metabolic panel (TSH, prolactin, ferritin, and estrogens/androgens as guided by a clinician)."
+  },
+  {
+    "id": "pain_pe",
+    "cat": "sex",
+    "tag": "Pain / PE",
+    "mod": "m6",
+    "readMin": "5 min",
+    "title": "Pain During Sex (HA20/GPPPD) or Premature Ejaculation",
+    "summary": "A step-by-step multidisciplinary guide: safely breaking the pain/spasm cycle and building ejaculatory control.",
+    "soothe": "Both of these challenges carry far too much unnecessary shame, even though both respond remarkably well to modern evidence-based care. <strong>You should never endure pain or blame yourself</strong> — both patterns involve nervous-system and muscle reflexes that can be calmly and gradually retrained.",
+    "why": "In <em>sexual pain / penetration disorder (ICD-11: HA20; DSM-5: GPPPD)</em>, a loop develops: anticipation of pain → protective pelvic-floor spasm and dryness → pain → stronger fear. In <em>PE</em>, heightened sympathetic acceleration, serotonergic regulation, or accompanying anxiety/prostatitis often play a role.",
+    "steps": [
+      "<strong>For pain / spasm — Rule #1: stop pain.</strong> Never push through penetration 'gritting your teeth' — the brain instantly reinforces the spasm reflex.",
+      "<strong>Rule out physical causes with a gynecologist/urologist:</strong> infections, inflammation, vulvar skin conditions, endometriosis, tissue atrophy, or prostatitis.",
+      "<strong>Pelvic-floor work and graded desensitization (HA20/GPPPD):</strong> gentle muscle relaxation (belly breathing, 'reverse Kegels') plus, when ready, gradual exercises kept 100% under the patient's own control and completely pain-free.",
+      "<strong>For PE — stop-start technique (Semans/Kaplan):</strong> during stimulation, track arousal from 1–10; at 7–8 (before the point of no return), pause until it subsides. Repeat 3–4 times (solo first, then with a partner).",
+      "<strong>Squeeze method (Masters & Johnson):</strong> as you near the peak, gently squeeze the tip of the penis for 10–20 seconds to reflexively calm the urge."
+    ],
+    "techniques": [
+      {
+        "name": "Graded Desensitization + Pelvic-Floor Physical Therapy",
+        "desc": "The gold standard for HA20/GPPPD: teaches muscles to release protective guarding and trains the brain to expect safety instead of pain.",
+        "src": "ICD-11 HA20 / NCBI Bookshelf: GPPPD; Binik & Hall"
+      },
+      {
+        "name": "Stop-Start and Squeeze Techniques",
+        "desc": "Build conscious awareness of the 'point of no return' and slow sympathetic acceleration without dulling pleasure.",
+        "src": "Kaplan (The New Sex Therapy); Masters & Johnson; StatPearls: PE"
+      },
+      {
+        "name": "Medical Options (With a Clinician Only)",
+        "desc": "For lifelong PE, a urologist may discuss topical anesthetics or medications; for pain, local moisturizers, estrogens, or treating the underlying cause.",
+        "src": "Clinical guidelines for sexual health"
+      }
+    ],
+    "script": "\"I want to be close with you, and it's important to me that there's no pain or rushing. Let's switch right now to touch that definitely feels good and move at a pace that works for both of us.\"",
+    "trap": "With pain, never try to 'relax with a glass of wine and power through'; with PE, avoid distracting yourself with unpleasant thoughts (that disconnects you from your body and undermines erection quality).",
+    "flag": "Any persistent pain, burning, sores, discharge, or bleeding during sex calls for an <strong>in-person exam with a gynecologist or urologist</strong>. For acquired PE (if it used to take longer), rule out prostatitis, hyperthyroidism, and underlying ED."
+  },
+  {
+    "id": "rumination",
+    "cat": "life",
+    "tag": "Thoughts / OCD",
+    "mod": "m4",
+    "readMin": "5 min",
+    "title": "Intrusive Thoughts and Rumination (\"Can't Turn My Brain Off\")",
+    "summary": "How to stop feeding the worry loop and distinguish productive thinking from compulsive certainty-seeking.",
+    "soothe": "Having a scary, bizarre, or repetitive thought <strong>does not make it true, a plan of action, or a reflection of your character</strong>. Healthy people get thousands of random thoughts every day — trouble starts only when we panic at one of them and try to banish it or 'think it all the way through.'",
+    "why": "The brain dislikes uncertainty. In rumination and OCD loops, we hunt for 100% certainty (re-checking, Googling symptoms, seeking reassurance from loved ones). That brings 5 minutes of relief (negative reinforcement), and then anxiety rebounds even stronger.",
+    "steps": [
+      "<strong>Run the 'solution or loop?' test:</strong> if you've been chewing on the same scenario for more than 15 minutes with no new practical step, it's rumination.",
+      "<strong>Label the process, not the content (ACT):</strong> <em>\"I notice my brain is spinning the worry loop again.\"</em>",
+      "<strong>Postponement rule (metacognitive therapy):</strong> instead of debating the thought, say 'I'll think about this today at 6:00 PM sharp for 10 minutes' — and bring your hands back to what you're doing.",
+      "<strong>Drop the hunt for 100% certainty (ERP):</strong> don't Google the symptom a tenth time, re-read old texts, or ask your partner to swear 'everything is definitely fine.' Sit with 10 minutes of mild discomfort — it fades on its own.",
+      "<strong>Anchor attention in the body:</strong> a simple sensory task (making tea, walking, naming 5 sounds outside) breaks verbal rumination faster than trying to 'think about something else.'"
+    ],
+    "techniques": [
+      {
+        "name": "Cognitive Defusion (ACT)",
+        "desc": "Stepping back from a thought ('I'm having the thought X' instead of 'X is an absolute fact') sharply reduces its emotional grip.",
+        "src": "Steven Hayes — Acceptance and Commitment Therapy"
+      },
+      {
+        "name": "Response Prevention (ERP)",
+        "desc": "Letting go of re-checking and reassurance-seeking teaches the brain to tolerate everyday uncertainty without catastrophe.",
+        "src": "StatPearls NBK470241; clinical OCD protocols"
+      },
+      {
+        "name": "Worry Postponement",
+        "desc": "Containing anxious thoughts to a scheduled daytime window (15 min) lowers background rumination both during the day and at night.",
+        "src": "Adrian Wells — Metacognitive Therapy"
+      }
+    ],
+    "script": "\"I don't need 100% certainty right now. A thought is just background radio noise; I can let it play quietly and keep going with my day.\"",
+    "trap": "Don't try to 'prove to yourself it's definitely not true' for the hundredth time — every internal debate signals to the amygdala that the thought really is dangerous.",
+    "flag": "If intrusive thoughts or rituals (washing, checking, counting, reassurance-seeking) consume more than an hour a day and exhaust you — consult a psychiatrist or a CBT therapist trained in ERP."
+  },
+  {
+    "id": "anger",
+    "cat": "life",
+    "tag": "Anger / Outbursts",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Anger, Irritability, and Emotional Outbursts",
+    "summary": "How to avoid exploding in the moment, hear the vulnerable need beneath anger, and keep self-respect intact.",
+    "soothe": "Anger itself is <strong>not a 'bad' emotion</strong>. It's a protective signal that a boundary was crossed, you are deeply exhausted, or you feel hurt or scared. The goal isn't to ban anger forever — it's to choose to <em>act</em> from strength instead of from an explosion.",
+    "why": "Anger often acts as a 'secondary emotion' — armor worn over more vulnerable feelings (hurt, helplessness, shame, overload, sleep deprivation). At the peak of adrenaline, we say sharp things we later regret.",
+    "steps": [
+      "<strong>Physical pause (at least 10 seconds):</strong> don't send the message, don't raise your voice — step back or move into another room.",
+      "<strong>Discharge it physically:</strong> a brisk 5-minute walk, a few squats, or splashing cold water on your face (DBT TIPP) to burn off adrenaline.",
+      "<strong>Urge surfing:</strong> observe the peak of anger (clenched fists, hot face) like a wave — it crests for 1–2 minutes and begins to fall if you don't fuel it.",
+      "<strong>Look underneath the anger:</strong> 'What actually hurts beneath this? Am I hungry, sleep-deprived, feeling treated unfairly, or afraid of losing control?'",
+      "<strong>If an outburst already happened — repair:</strong> offer a brief, direct apology without 'but you…' and agree on how to handle next time."
+    ],
+    "techniques": [
+      {
+        "name": "Urge Surfing",
+        "desc": "Mindfully noticing the peak urge to 'explode' without acting on it reduces automatic outbursts.",
+        "src": "Marlatt / DBT Distress Tolerance"
+      },
+      {
+        "name": "Opposite Action (DBT)",
+        "desc": "When anger doesn't fit the scale of the situation, a softer tone, relaxed shoulders, and stepping aside cool internal heat faster than yelling to 'vent.'",
+        "src": "Marsha Linehan — DBT Skills Training"
+      },
+      {
+        "name": "Secondary-Emotion Check",
+        "desc": "Helps translate an attack ('you drive me crazy!') into an honest request ('I feel hurt and worn out, and I need 20 minutes of quiet').",
+        "src": "Emotion-focused and CBT models"
+      }
+    ],
+    "script": "\"I'm really angry right now and I don't want to say things I'll regret. I need 20 minutes to cool down, and then I'll calmly explain what upset me.\"",
+    "trap": "The 'venting' myth: punching pillows, screaming, and heated arguments don't 'release' anger — research shows they rehearse and strengthen aggressive reactivity.",
+    "flag": "If outbursts feel uncontrollable or involve threats, breaking objects, violence, or prolonged dark irritability — consult a psychiatrist and therapist (and check sleep and thyroid health too)."
+  },
+  {
+    "id": "grief",
+    "cat": "life",
+    "tag": "Loss / Loneliness",
+    "mod": "m4",
+    "readMin": "5 min",
+    "title": "Loneliness, Breakups, and Navigating Grief",
+    "summary": "Gentle support through a painful breakup or loss — without toxic positivity or 'just let it go' pressure.",
+    "soothe": "If you feel crushed or hollow right now — <strong>don't try to rush it with 'better thoughts.'</strong> The pain of grief or heartbreak is proportional to how deeply the bond mattered to you. Nothing is wrong with you. You are allowed to grieve slowly, in waves, at your own pace.",
+    "why": "Modern grief research (Stroebe & Schut) shows that healthy adaptation is a natural <em>pendulum</em> between two poles: time for sorrow and remembering, and time for restoring everyday life (routines, connection, new anchors). Both sides matter.",
+    "steps": [
+      "<strong>Accept the waves:</strong> a good day doesn't mean you've 'forgotten,' and a sudden wave of tears a month later isn't a setback.",
+      "<strong>Lean on daily rhythm:</strong> during acute grief, cortisol disrupts sleep and appetite — keep simple anchors (a warm breakfast, a shower, a walk in daylight).",
+      "<strong>Digital hygiene (after a breakup):</strong> temporarily pause checking your ex's social media — each check reopens the scab and prolongs the dopamine withdrawal.",
+      "<strong>Micro-bridges out of loneliness:</strong> instead of 'find the love of my life,' choose one simple place with people (a café, gym, hobby group, or calling an old friend).",
+      "<strong>Meaning-centered anchor (MCP):</strong> ask yourself gently: 'What part of me, my values, and my respect for what we shared stays with me moving forward?'"
+    ],
+    "techniques": [
+      {
+        "name": "Dual Process Model of Coping with Bereavement",
+        "desc": "Deliberately oscillating between grief work and taking breaks in everyday life prevents both emotional suppression and total immersion in pain.",
+        "src": "Stroebe & Schut (1999) — Death Studies"
+      },
+      {
+        "name": "Meaning-Centered Coping (MCP)",
+        "desc": "Connecting with personal values and meaning helps carry irreplaceable losses without minimizing the pain.",
+        "src": "NCBI Bookshelf / StatPearls: Meaning-Centered Psychotherapy"
+      },
+      {
+        "name": "Social Micro-Contacts",
+        "desc": "Even brief, friendly everyday interactions lower the physiological stress of isolation and restore a sense of belonging.",
+        "src": "Social health psychology (BCcampus)"
+      }
+    ],
+    "script": "\"This hurts deeply right now, and that pain is the price of truly caring. I have the right to grieve in waves while still taking gentle care of myself today.\"",
+    "trap": "Don't numb grief with alcohol, jump into a rebound relationship the same week 'to erase the pain,' or buy into 'time heals everything — just forget about it.'",
+    "flag": "If 6–12 months later the pain remains just as sharp and paralyzes daily life (signs of prolonged grief disorder in ICD-11), or if thoughts of not wanting to live appear — please reach out to a therapist or psychiatrist."
+  },
+  {
+    "id": "impostor",
+    "cat": "life",
+    "tag": "Self-Worth",
+    "mod": "m2",
+    "readMin": "4 min",
+    "title": "Fear of Judgment and Impostor Syndrome",
+    "summary": "How to step out from under an imaginary spotlight, ground yourself in real evidence, and stop discounting your wins.",
+    "soothe": "Almost every capable, thoughtful person has felt at least once that 'everyone else knows more, and they're about to find me out.' The deeper you go in a field, the more clearly you see what you haven't learned yet — <strong>that's not incompetence, it's clear vision</strong>.",
+    "why": "The <em>spotlight effect</em> (Gilovich) is at work: we assume everyone closely tracks our tiny stumbles, when in truth people spend 90% of their energy on their own worries. On top of that, a cognitive filter credits failures to 'me' and successes to 'luck.'",
+    "steps": [
+      "<strong>Build an Evidence Log:</strong> write down 5 real tasks you completed and 3 specific results or thank-you notes (plain facts, not opinions).",
+      "<strong>Swap 'I'm a fraud' for 'I'm learning':</strong> nobody is expected to know 100% on day one — growth comes from asking questions, not omniscience.",
+      "<strong>Behavioral experiment:</strong> ask one honest clarifying question in a meeting ('just checking I understood…') and test whether anyone actually thinks you're foolish.",
+      "<strong>Lower perfectionism to 'good enough':</strong> the 80/20 rule protects your nervous system and delivers more real output.",
+      "<strong>See others realistically:</strong> most people feel unsure about half their decisions too — they just don't announce it on a microphone."
+    ],
+    "techniques": [
+      {
+        "name": "The Spotlight Effect",
+        "desc": "Experiments show we overestimate how closely others notice our minor slip-ups by at least a factor of two.",
+        "src": "Thomas Gilovich et al. (2000) — J. Pers. Soc. Psychol."
+      },
+      {
+        "name": "Objective Evidence Log (CBT)",
+        "desc": "Regularly recording concrete facts of competence retrains the inner filter that discounts achievements.",
+        "src": "Judith Beck — Cognitive Behavior Therapy"
+      },
+      {
+        "name": "Success/Failure Attribution Check",
+        "desc": "Spot the asymmetry: stop handing every win to 'luck' and every mistake to 'lack of ability.'",
+        "src": "Social cognition (BCcampus)"
+      }
+    ],
+    "script": "\"I don't have to know everything in the world. I've genuinely handled past challenges, and I know how to ask and learn — that's enough to belong here.\"",
+    "trap": "Don't compensate for self-doubt by working until 2:00 AM (trying to 'prove you deserve to be here' is a straight road to burnout).",
+    "flag": "If fear of evaluation and shame drive you into total isolation or walking away from work and relationships, CBT for social anxiety is recommended."
+  },
+  {
+    "id": "decisions",
+    "cat": "life",
+    "tag": "Decisions",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Making Hard Decisions and Choice Paralysis",
+    "summary": "How to stop running endless simulations, lower fear of making a mistake, and anchor choices in your values.",
+    "soothe": "When a decision feels agonizing, it usually means <strong>both options carry both gains and trade-offs</strong>. Hunting for a zero-risk, perfect answer leads only to exhausting paralysis. You don't need a flawless choice — you need one that is <em>good enough and alive</em>.",
+    "why": "Barry Schwartz described 'maximizers' (who hunt for the absolute best option and agonize afterward) versus 'satisficers' (who pick the first option meeting their core criteria). Cognitive dissonance amplifies the fear of 'what if I regret this later?'",
+    "steps": [
+      "<strong>Separate reversible from irreversible choices:</strong> 80% of decisions can be adjusted in 3–6 months — don't spend weeks agonizing over them.",
+      "<strong>Time-box your analysis:</strong> pick at most 3 core criteria and set a firm deadline (for example, 'I'll decide by Friday at 6:00 PM').",
+      "<strong>The 10–10–10 rule (Suzy Welch):</strong> how will I feel about this choice in 10 minutes, 10 months, and 10 years?",
+      "<strong>Values test (ACT):</strong> 'Which option moves me closer to the person I want to be (honesty, freedom, care, growth), and which is driven purely by fear?'",
+      "<strong>Close the alternatives once you choose:</strong> mentally replaying the path not taken fuels post-decision regret."
+    ],
+    "techniques": [
+      {
+        "name": "Satisficing Instead of Maximizing",
+        "desc": "Choosing an option that clears your quality bar raises life satisfaction and lowers regret.",
+        "src": "Barry Schwartz — The Paradox of Choice"
+      },
+      {
+        "name": "Values Compass (ACT)",
+        "desc": "When the future is uncertain, steering by personal values is steadier than trying to predict every risk.",
+        "src": "Steven Hayes — ACT"
+      },
+      {
+        "name": "Experimental Framing",
+        "desc": "Treat the choice as a reversible hypothesis: 'I'll test this path for 3 months and review the evidence.'",
+        "src": "CBT and scientific thinking (Module 1)"
+      }
+    ],
+    "script": "\"There's no cost-free perfect option. I'm choosing the best path available by my values today — and I trust myself to handle whatever tomorrow brings.\"",
+    "trap": "Don't poll 15 more friends hoping to outsource responsibility — that multiplies doubt and drowns out your own priorities.",
+    "flag": "If fear of getting things wrong paralyzes even tiny daily choices (what to eat, which text to send) alongside anxiety or apathy, talk it through with a therapist."
+  },
+  {
+    "id": "orgasm",
+    "cat": "sex",
+    "tag": "Orgasm",
+    "mod": "m6",
+    "readMin": "5 min",
+    "title": "Difficulty Reaching Orgasm (Delayed Orgasm or Anorgasmia)",
+    "summary": "Without pressure or shame: why chasing the 'finish line' pushes it further away and how to welcome free response back.",
+    "soothe": "Orgasm isn't an exam or proof of 'love' or 'adequacy.' <strong>The harder you pressure it ('come on, hurry up!'), the further away it slips.</strong> Your body knows how to respond — it simply needs fitting stimulation, time, and less monitoring.",
+    "why": "For most women (over 70–80%), orgasm requires direct or indirect <strong>clitoral stimulation</strong>, not vaginal penetration alone. In all genders, orgasm is inhibited by high SIS1 (worrying about 'taking too long'), fatigue, stress, and especially medications — above all <strong>SSRIs/SNRIs</strong> (via 5-HT₂A/2C serotonin signaling).",
+    "steps": [
+      "<strong>Medication and health audit:</strong> did this difficulty begin after starting an antidepressant (SSRI), hormonal medication, shifts in estrogen/androgens, or severe sleep debt?",
+      "<strong>Remove 'mandatory orgasm' from partnered sex:</strong> agree that intimacy counts as full and satisfying with or without it — this lifts a huge layer of SIS1.",
+      "<strong>Timer-free solo exploration:</strong> map your own sensations (rhythm, pressure, temperature, toys/vibration if comfortable) — with zero goal of 'getting there in 5 minutes.'",
+      "<strong>Add indirect and clitoral stimulation:</strong> bringing hands, different angles, or a vibrator into partnered sex is completely normal (it's anatomy, not 'failure').",
+      "<strong>Breathing and pelvic-floor release:</strong> holding your breath and trying to 'push' orgasm out often jams the reflex — try gentle rhythmic exhales and soft tension-and-release cycles."
+    ],
+    "techniques": [
+      {
+        "name": "Dropping Goal Pressure (Sensate Focus)",
+        "desc": "Shifting focus away from orgasm as a 'performance metric' toward pleasure in the process restores parasympathetic flow and lowers SIS1.",
+        "src": "Weiner & Avery-Clark; Binik & Hall"
+      },
+      {
+        "name": "Anatomical Psychoeducation",
+        "desc": "Understanding the full internal clitoral complex dispels the myth of 'one right kind' of orgasm and eases shame.",
+        "src": "LibreTexts Introduction to Human Sexuality (Goerling & Wolfe)"
+      },
+      {
+        "name": "Managing Medication Effects with a Doctor",
+        "desc": "When SSRIs delay orgasm, a psychiatrist can safely discuss switching agents, adjusting dosage, or adding targeted adjunct therapy.",
+        "src": "NCBI Bookshelf / StatPearls"
+      }
+    ],
+    "script": "\"This feels so good with you. I just need a bit more time and a specific kind of touch — and it's much easier to let go when we aren't chasing orgasm as a required finale.\"",
+    "trap": "Don't fake orgasm 'to avoid hurting feelings' — that reinforces unhelpful stimulation and slowly teaches a couple to drift away from honest pleasure. And never stop SSRIs on your own.",
+    "flag": "If orgasm vanished suddenly (secondary anorgasmia) after surgery, injury, childbirth, alongside numbness, or with hormonal changes — see a gynecologist, urologist, neurologist, or endocrinologist."
+  },
+  {
+    "id": "compulsive_porn",
+    "cat": "sex",
+    "tag": "Habits / Shame",
+    "mod": "m1",
+    "readMin": "5 min",
+    "title": "Compulsive Porn Use, Loss of Control, and Shame",
+    "summary": "A science-based approach without moralizing: breaking the 'stress → slip → shame' loop and restoring real sensitivity.",
+    "soothe": "If you catch yourself opening porn again and again despite wanting to stop, and then drowning in shame — <strong>put down the whip</strong>. Shame doesn't heal a habit: it often triggers the very next slip ('I'm weak anyway, what's the point?'). This is a straightforward neurobiological loop of fast dopamine and avoiding boredom or stress.",
+    "why": "A powerful operant conditioning loop takes hold: trigger (loneliness, anxiety, boredom, evening fatigue) → instant vivid stimulation (fast dopamine surge and tension relief) → crash and harsh shame → higher stress → another round. The habit gets reinforced as a way to 'turn feelings off.'",
+    "steps": [
+      "<strong>Drop the 'sinful/broken' label and turn curious:</strong> keep a brief log: <em>what time, where, and after which emotion</em> does the urge hit?",
+      "<strong>Spot the real underlying need:</strong> boredom, loneliness, chronic sleep debt, or work stress usually hides beneath the urge — name it out loud.",
+      "<strong>Add friction to your environment:</strong> keep your phone out of the bedroom overnight (buy a plain alarm clock) and use blockers during peak hours — this works better than raw willpower.",
+      "<strong>Urge Surfing (10–15 minutes):</strong> notice the urge in your body, breathe 4–6, and occupy your hands/body with something else (a walk, shower, workout, calling a friend) — cravings crest and fade within 15–20 minutes.",
+      "<strong>After a slip — review instead of self-punishing:</strong> 'What led up to it, and what one tweak to my environment will I add tomorrow?'"
+    ],
+    "techniques": [
+      {
+        "name": "Behavioral Chain Analysis (CBT / DBT)",
+        "desc": "Mapping 'vulnerability → trigger → thought → action → cost' pinpoints the earliest spot where breaking the habit is dramatically easier.",
+        "src": "CBT / DBT Behavioral Chain Analysis"
+      },
+      {
+        "name": "Urge Surfing (Marlatt)",
+        "desc": "Mindfully riding out the peak of a craving without automatically obeying it weakens the conditioned loop.",
+        "src": "Marlatt & Gordon — Relapse Prevention"
+      },
+      {
+        "name": "Releasing Toxic Shame (Self-Compassion)",
+        "desc": "Research shows lowering shame reduces relapse risk and restores motivation for real-world relationships.",
+        "src": "Kristin Neff; reviews on compulsive sexual behavior (ICD-11)"
+      }
+    ],
+    "script": "\"Right now I'm simply bored, anxious, or lonely, and my brain wants the fastest painkiller. I can ride out this 15-minute wave and choose something that leaves me feeling better, not worse.\"",
+    "trap": "Avoid rigid perfectionist streak-counting ('I slipped on day 12 — everything is ruined, might as well binge' — the abstinence violation effect). What counts is overall reduction and regained choice, not perfection on attempt one.",
+    "flag": "If compulsive sexual behavior seriously damages your work, relationships, or finances, or feels impossible to stop for months — it is recognized clinically in ICD-11; reach out to a therapist (CBT/ACT) or psychiatrist."
+  },
+  {
+    "id": "crisis_shelter",
+    "cat": "crisis",
+    "tag": "Immediate Danger",
+    "mod": "m2",
+    "readMin": "4 min",
+    "title": "Shelling, Air-Raid Alerts, or Immediate Threat to Life",
+    "summary": "Physical safety and shelter come first — followed by brief steps to steady panic and keep yourself moving.",
+    "soothe": "If you are in danger right now: <strong>your first priority is your body and shelter, not breathing exercises</strong>. Move to a safe location following official civil defense and emergency-service instructions. Fear, trembling, and a pounding heart in a moment like this are not weakness or 'falling apart' — they are your body's normal survival system.",
+    "why": "During real threat to life (sirens, blasts, evacuation), the amygdala instantly takes over from the prefrontal cortex: blood surges to your muscles, attention narrows into a tunnel, and trembling or temporary freeze can set in. Short, concrete physical actions restore clarity faster than lengthy thinking.",
+    "steps": [
+      "<strong>Step 0 — physical safety (before anything else):</strong> step away from windows, glass facades, and exterior walls. Head to a designated shelter or apply the 'two-wall rule' (at least two solid load-bearing walls between you and the outside, ideally windowless). Follow official alerts and emergency responders.",
+      "<strong>If trembling or panic rises — long exhale in shelter:</strong> once you are in a safe spot, take 3–5 cyclic sighs (Balban et al., 2023): inhale through your nose → short second top-up inhale → very slow exhale through your mouth. Don't aim for total calm — aim to bring intensity from 10/10 down to a workable 6/10.",
+      "<strong>Anchor in the body:</strong> plant your feet flat on the floor, rest your back against a solid wall, hold a sturdy object (water bottle, keys, bag strap), and notice its temperature and weight.",
+      "<strong>One micro-step at a time:</strong> don't replay scenarios for the whole week. Name only the <em>next single action</em>: 'grab water and documents' → 'get to the hallway' → 'sit quietly for 5 minutes' → 'send a short text: I'm in the shelter.'",
+      "<strong>Conserve energy and battery:</strong> dim your screen and close news feeds during the alert — endlessly scrolling blast footage keeps cortisol spiked and drains your battery. Keep only official alerts on."
+    ],
+    "techniques": [
+      {
+        "name": "LOOK Principle of Psychological First Aid (WHO PFA, 2011)",
+        "desc": "Before offering any psychological support, check three things: physical safety around you, urgent basic needs (water, warmth, care for the injured), and people showing severe distress.",
+        "src": "WHO (2011), Psychological First Aid: Guide for Field Workers"
+      },
+      {
+        "name": "Cyclic Sighing (Physiological Sigh)",
+        "desc": "A double nasal inhale plus a slow mouth exhale mechanically slows heart rate via the vagus nerve, even in loud, high-stress surroundings.",
+        "src": "Balban et al. (2023), Cell Reports Medicine (Stanford)"
+      },
+      {
+        "name": "Brief Self-Instruction (Action Over Freeze)",
+        "desc": "Short present-tense cues ('stand up, grab the backpack, walk to the hallway') help the prefrontal cortex come back online and reduce helplessness.",
+        "src": "Hobfoll et al. (2007), Five Essential Elements of Mass Trauma Intervention"
+      }
+    ],
+    "script": "\"I'm scared right now — and that's completely normal. My only job this minute is to stay in a safe spot, exhale slowly, and take one simple action at a time.\"",
+    "trap": "Never linger outdoors or by a window 'to snap a photo' or 'finish reading a post,' and don't demand total composure from yourself — during active danger, staying focused enough to protect yourself and loved ones is plenty.",
+    "flag": "If you or someone nearby is injured or exposed to a blast wave (nausea, ringing in the ears, disorientation, severe headache, vomiting) — contact emergency services (e.g., 112, 911, 999, 103, or your local emergency number) immediately once it is safe to do so."
+  },
+  {
+    "id": "crisis_shock",
+    "cat": "crisis",
+    "tag": "First Aid (PFA)",
+    "mod": "m2",
+    "readMin": "5 min",
+    "title": "Acute Shock, Freeze, or Emotional Flood (In Yourself or a Loved One)",
+    "summary": "Step-by-step Psychological First Aid (WHO PFA: Look — Listen — Link) and Hobfoll's 5 essential elements.",
+    "soothe": "Intense screaming, crying, trembling, or complete shutdown (freeze) are <strong>acute automatic reactions of an overloaded nervous system</strong>, not madness or 'bad behavior.' A calm human presence and one simple, clear task often restore footing within minutes.",
+    "why": "Under extreme stress, the body drops into one of three modes: mobilization (aggression, fleeing, chaotic panic), emotional discharge (uncontrolled crying/shouting), or protective shutdown (stupor/numbness). In those minutes, long logical explanations barely register — voice, warmth, short phrases, and simple movement work.",
+    "steps": [
+      "<strong>Look (safety):</strong> confirm you are both in a safe location; check for physical injuries, bleeding, or any need for urgent medical care.",
+      "<strong>Listen (calm connection):</strong> come down to eye level, say your name, and speak in a slow, steady, quiet voice: <em>\"I'm right here. We're in the shelter / a safe place now. Can you hear me?\"</em> Don't press with questions.",
+      "<strong>Thaw a freeze with one simple task:</strong> give one concrete physical instruction (no choice of ten options): <em>\"Hold this water bottle,\"</em> <em>\"Sit on this chair,\"</em> <em>\"Look at me and squeeze my hands.\"</em> Small movement reconnects the body.",
+      "<strong>During intense distress/panic — reduce bystanders and breathe together:</strong> if possible, step to a quieter corner, offer small sips of water, and gently pace breathing together: <em>\"Exhale with me… nice and slow.\"</em>",
+      "<strong>Link (support and next step):</strong> help meet a basic need (blanket, water, charger, calling family) and share clear, honest info on what happens next."
+    ],
+    "techniques": [
+      {
+        "name": "WHO PFA: Look — Listen — Link",
+        "desc": "The international standard for immediate humanitarian support without forced 'therapeutic' interrogation or re-traumatization.",
+        "src": "WHO (2011), Psychological First Aid: Guide for Field Workers"
+      },
+      {
+        "name": "5 Evidence-Based Mass Trauma Elements (Hobfoll et al., 2007)",
+        "desc": "All crisis actions should strengthen: (1) a sense of safety, (2) calming, (3) sense of self- and community efficacy, (4) connectedness, and (5) realistic hope.",
+        "src": "Hobfoll et al. (2007), Psychiatry (Five Essential Elements)"
+      },
+      {
+        "name": "What NOT to Say During Acute Shock",
+        "desc": "Avoid phrases like 'calm down,' 'don't be scared,' 'pull yourself together,' 'others have it worse,' 'you imagined it,' or demanding 'tell me every detail right now.'",
+        "src": "WHO PFA / IASC Guidelines on MHPSS in Emergency Settings"
+      }
+    ],
+    "script": "\"I'm right here with you. You are safe in this moment. You don't need to explain anything or hold it together — just sit down, take a sip of water, and exhale slowly with me.\"",
+    "trap": "Never shake someone by the shoulders, slap their cheeks, or yell at a person in shock — physical aggression intensifies terror and dissociation. Also avoid making promises you can't guarantee ('everything will definitely be over tomorrow').",
+    "flag": "If someone loses consciousness, stays disoriented to time and place, shows uncontrollable aggression, threatens themselves or others, or remains unable to move or speak for hours — get medical help and emergency services (your local emergency number, e.g., 112 / 911 / 999) immediately."
+  },
+  {
+    "id": "crisis_children",
+    "cat": "crisis",
+    "tag": "Child Support",
+    "mod": "m2",
+    "readMin": "5 min",
+    "title": "Supporting Children in a Shelter or During Severe Danger",
+    "summary": "A steady adult body as the main anchor, short age-appropriate honesty, and playful breathing.",
+    "soothe": "You do not need to be a flawless, fearless superhero. Children don't need you to feel zero fear — they need to see <strong>a steady adult beside them who knows the next step</strong>. Take a quick exhale for yourself first, then turn to your child.",
+    "why": "A child's nervous system (especially preschoolers and younger kids) relies on <em>co-regulation</em>: they read safety from your pace of speech, facial expression, posture, and heartbeat. Chaos, hiding the truth, or panicked adult arguments nearby frighten a child even more than the siren itself.",
+    "steps": [
+      "<strong>20 seconds for yourself:</strong> before speaking, drop your shoulders, unclench your jaw, and take 2 long exhales. Your steady body is your child's primary calming tool.",
+      "<strong>Short, age-appropriate truth:</strong> be honest without scary details or political arguments: <em>\"There's an alert right now, so we're going to our safe spot just like we practiced. Adults are doing everything they can to keep us safe.\"</em>",
+      "<strong>Physical closeness and predictability:</strong> hug, sit close, or hold hands (if your child wants it). Repeat a familiar sequence: 'we sit here → drink water → read a story or play → wait for the all-clear.'",
+      "<strong>Playful breathing and busy hands:</strong> with little ones, turn exhaling into a game ('blow on hot cocoa,' 'blow out a birthday candle,' 'blow up a giant invisible balloon'), and offer clay, drawing, coloring, or a favorite plush toy.",
+      "<strong>Restore a small choice (sense of control):</strong> <em>\"Which book should we bring — the cat or outer space?\" \"Do you want to carry the flashlight or the blanket?\"</em> Choice eases helplessness."
+    ],
+    "techniques": [
+      {
+        "name": "Co-Regulation (Attachment Theory)",
+        "desc": "Warm, predictable connection with a trusted caregiver lowers a child's stress hormones and prevents the feeling of 'facing a huge danger alone.'",
+        "src": "Bowlby & Ainsworth; IASC / WHO PFA for Children reviews"
+      },
+      {
+        "name": "Limiting Screen Exposure",
+        "desc": "Children are deeply sensitive to repeated footage of destruction and screaming in the news: keep TVs and loud news videos off around them.",
+        "src": "WHO (2011) PFA / guidelines on child protection in crises"
+      },
+      {
+        "name": "Protecting Basic Routines (Sleep, Water, Food, Play)",
+        "desc": "Even in a shelter or a new city, tiny repeating rituals (a bedtime story, a familiar blanket, a snack) signal stability to a child's brain.",
+        "src": "Hobfoll et al. (2007); UNICEF MHPSS"
+      }
+    ],
+    "script": "\"Hear how loud it is? That's scary, I know. It's okay to feel scared or mad — I feel a bit nervous too. I'm right here with you in the safest spot we have. Want a hug or to shine the flashlight on a book?\"",
+    "trap": "Don't promise 'nothing will ever happen' (if another alert sounds, trust erodes), and never shame tears, clinginess, or regression ('you're a big kid, stop crying') — temporarily acting younger under stress is completely normal.",
+    "flag": "If for weeks after the threat a child refuses to eat or sleep, stops speaking (mutism), has severe nightmares, marked regression, or prolonged numbness — consult a child psychologist or trauma-informed specialist."
+  },
+  {
+    "id": "crisis_chronic",
+    "cat": "crisis",
+    "tag": "Survival / Displacement",
+    "mod": "m4",
+    "readMin": "6 min",
+    "title": "Long-Term Threat, Losing Home, and Forced Displacement",
+    "summary": "Energy-saving mode, news hygiene, micro-routines, and gently navigating survivor guilt.",
+    "soothe": "When danger and uncertainty drag on for months, the mind <strong>switches into battery-saver mode</strong>: emotions flatten, memory slips, and irritability or guilt creeps in ('others have it worse, I don't have the right to be tired'). That isn't decline or coldness — it's protective armor in abnormal conditions.",
+    "why": "Prolonged threat keeps the stress axis (hypothalamic–pituitary–adrenal) running nonstop. Chronic cortisol erodes sleep, focus, and immunity, while uncertainty drains the brain faster than hard work itself. The way through isn't demanding pre-crisis productivity, but building a steady 'low-power scaffold.'",
+    "steps": [
+      "<strong>Lower the bar to 'survival mode':</strong> split tasks into 'critical for safety and food today' and 'everything else can wait.' Completing even one anchor per day is enough.",
+      "<strong>Strict news hygiene:</strong> check verified official channels 2–3 times a day for 10 minutes (e.g., morning, midday, and 2 hours before sleep). Turn off push notifications from emotional news feeds.",
+      "<strong>Pack a 'clarity box' once:</strong> documents, cloud copies, water supply, essential medications, charger/power bank, warm layer, and key contacts written on paper. Once readiness is tangible, worry stops looping.",
+      "<strong>3 micro-routine anchors:</strong> in any city or temporary housing, protect three simple repeats: (1) waking/sleeping at a roughly consistent time, (2) warm food and water, (3) 10 minutes of daylight or quiet walking.",
+      "<strong>Normalize survivor guilt and turn it into action:</strong> if you're safe while loved ones aren't, suffering alone helps no one. Choose one realistic, manageable contribution (a phone call, help with paperwork, a donation, supporting someone nearby) and allow yourself to recharge."
+    ],
+    "techniques": [
+      {
+        "name": "Self-Efficacy and Connection (Hobfoll et al., 2007)",
+        "desc": "Feeling 'I influence at least one small corner of my life' plus regular contact with even 1–2 warm people sharply lowers the risk of severe burnout and depression.",
+        "src": "Hobfoll et al. (2007), Psychiatry"
+      },
+      {
+        "name": "Behavioral Stabilization (BA Micro-Anchors)",
+        "desc": "After losing home and familiar routines, daily structure returns through small predictable bodily actions, not waiting for 'inspiration.'",
+        "src": "Martell — Behavioral Activation"
+      },
+      {
+        "name": "Self-Compassion Over Survivor Guilt",
+        "desc": "Preserving your energy isn't betrayal. A person with sleep and steady footing can help loved ones far more than someone depleted past breaking.",
+        "src": "Kristin Neff — Self-Compassion; reviews on moral injury and survivor guilt"
+      }
+    ],
+    "script": "\"I'm living through a hard, abnormal reality, and I have every right to feel tired. My job isn't to carry the whole world — it's to protect my strength, stay connected to people, and take the next real step.\"",
+    "trap": "Don't ban brief joy, laughter, walks, or good sleep out of guilt — shutting off from life doesn't equal solidarity, only deeper depletion. And avoid numbing anxiety with alcohol.",
+    "flag": "If hopelessness, numbness, inability to get up and care for yourself, or thoughts of not wanting to live last longer than 2 weeks — please contact your country's crisis helpline, a physician, or a therapist."
+  },
+  {
+    "id": "crisis_after",
+    "cat": "crisis",
+    "tag": "Recovery",
+    "mod": "m3",
+    "readMin": "5 min",
+    "title": "After a Dangerous Event: Acute Stress Reaction and PTSD Prevention",
+    "summary": "What's normal in the first weeks after danger, how to help your body 'close the alarm,' and when to seek care.",
+    "soothe": "Even after physical danger has passed, waves of trembling, insomnia, jumping at loud sounds, or intrusive images may keep hitting — <strong>you are not 'permanently broken.'</strong> In the first days and weeks, your mind is simply digesting what happened, and for most people intensity gradually fades with basic care and support.",
+    "why": "After severe threat, the brain stays in heightened alert (hypervigilance) for a while. In ICD-11, an <em>acute stress reaction</em> during the first days is a normal adaptation process; a diagnosis of <strong>PTSD (6B40)</strong> is considered only if the triad of symptoms (intrusive memories/flashbacks, persistent avoidance, ongoing sense of current threat) lasts <strong>several weeks</strong> and impairs daily life.",
+    "steps": [
+      "<strong>4 biological anchors in the first 72 hours:</strong> warmth, water, simple regular food, and protected sleep (earplugs, eye mask, a familiar quiet corner). Sleep loss dramatically intensifies intrusive memories.",
+      "<strong>Don't force yourself to retell every detail:</strong> if you want silence, stay quiet; if you want to talk about your feelings, choose a safe listener — but don't replay graphic traumatic details over and over.",
+      "<strong>Gentle movement to clear adrenaline:</strong> a calm walk, stretching, a warm shower, tidying a table. Physical discharge helps the body register that the 'run/fight' episode is over.",
+      "<strong>'Here and now' anchors during a flashback or startle:</strong> open your eyes, say today's date, city, and 3 safe objects around you: <em>\"It's 2026, that was just a door slamming, I'm not there anymore — I'm in my room.\"</em>",
+      "<strong>Gentle self-monitoring (no self-diagnosing in week one):</strong> notice whether sleep and calm improve at least somewhat over 2–4 weeks. If not, that's a clear signal to invite a specialist in rather than toughing it out."
+    ],
+    "techniques": [
+      {
+        "name": "Avoiding Forced Debriefing (WHO / NICE)",
+        "desc": "Evidence shows forced detailed retelling of trauma in the first hours or days doesn't prevent — and can even raise — PTSD risk. Safety, support, and gentle time help.",
+        "src": "WHO Guidelines on Conditions Specifically Related to Stress; NICE PTSD Guidelines"
+      },
+      {
+        "name": "'Then vs. Now' Discrimination",
+        "desc": "Briefly shifting attention to today's date, room, smells, and physical sensations helps the brain separate a memory from current reality.",
+        "src": "Ehlers & Clark — Cognitive Therapy for PTSD; ICD-11 6B40"
+      },
+      {
+        "name": "Proven Care for Persistent Symptoms",
+        "desc": "If symptoms persist past ~4 weeks, the gold-standard treatments are trauma-focused CBT (TF-CBT), CPT, PE, or EMDR with a trained clinician.",
+        "src": "WHO / NICE / APA Clinical Practice Guideline for PTSD"
+      }
+    ],
+    "script": "\"My body is just clearing a massive overload right now. I can slow down and give myself time, sleep, and warmth. What happened is behind me — right now, I am safe.\"",
+    "trap": "Don't 'wash down' anxiety and insomnia with alcohol (it disrupts the REM sleep your brain needs to process memory), and don't take random strong sedatives or benzodiazepines without a doctor's prescription — they can interfere with natural recovery.",
+    "flag": "Consult a psychiatrist or trauma therapist if distressing flashbacks or nightmares, avoidance of reminders, constant sense of danger, emotional numbness, or severe insomnia persist past ~4 weeks. Treatment at that stage is very effective."
+  }
+]
