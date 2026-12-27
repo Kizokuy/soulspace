@@ -1,14 +1,22 @@
-const CACHE_NAME = "psyatlas-pwa-v15";
+const CACHE_NAME = "psyatlas-pwa-v16";
 const ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./icon.svg?v=230",
+  "./icon.svg?v=240",
+  "./icon-192.png?v=240",
+  "./icon-512.png?v=240",
+  "./apple-touch-icon.png?v=240",
+  "./favicon-32.png?v=240",
   "./lang/ru.json",
   "./lang/uk.json",
   "./lang/en.json",
   "./lang/ko.json",
-  "./lang/fr.json"
+  "./lang/fr.json",
+  "./lang/playbook_uk.json",
+  "./lang/playbook_en.json",
+  "./lang/playbook_ko.json",
+  "./lang/playbook_fr.json"
 ];
 
 self.addEventListener("install", (event) => {
@@ -35,7 +43,9 @@ self.addEventListener("fetch", (event) => {
     req.url.endsWith("/index.html") ||
     req.url.endsWith("/") ||
     req.url.includes("/lang/") ||
-    req.url.includes("icon.svg");
+    req.url.includes("icon") ||
+    req.url.includes("favicon") ||
+    req.url.includes("manifest");
 
   if (isNavOrData) {
     event.respondWith(
