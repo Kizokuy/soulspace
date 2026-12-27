@@ -1,4 +1,4 @@
-const CACHE_NAME = "psykurs-pwa-v11";
+const CACHE_NAME = "psykurs-pwa-v12";
 const ASSETS = [
   "./",
   "./index.html",
@@ -29,18 +29,38 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
-  event.respondWith(
-    caches.match(event.request).then((cached) => {
-      if (cached) return cached;
-      return fetch(event.request)
+  const req = event.request;
+  const isNavOrData =
+    req.mode === "navigate" ||
+    req.url.endsWith("/index.html") ||
+    req.url.endsWith("/") ||
+    req.url.includes("/lang/");
+
+  if (isNavOrData) {
+    event.respondWith(
+      fetch(req, { cache: "no-store" })
         .then((res) => {
           const copy = res.clone();
-          if (res.ok && event.request.url.startsWith(self.location.origin)) {
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          if (res.ok && req.url.startsWith(self.location.origin)) {
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
           }
           return res;
         })
-        .catch(() => caches.match("./index.html"));
+        .catch(() => caches.match(req).then((c) => c || caches.match("./index.html")))
+    );
+    return;
+  }
+
+  event.respondWith(
+    caches.match(req).then((cached) => {
+      if (cached) return cached;
+      return fetch(req).then((res) => {
+        const copy = res.clone();
+        if (res.ok && req.url.startsWith(self.location.origin)) {
+          caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+        }
+        return res;
+      });
     })
   );
 });
