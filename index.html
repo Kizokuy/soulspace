@@ -1565,13 +1565,14 @@
       content: "";
       position: fixed;
       inset: 0;
-      z-index: 9999;
+      z-index: 0;
       pointer-events: none;
-      opacity: 0.78;
+      opacity: 0.22;
       background-image: url("./grain.png?v=332");
       background-repeat: repeat;
       background-size: 165px 165px;
     }
+    .app-shell, footer.site-disclaimer { position: relative; z-index: 1; }
     body.dark {
       background:
         radial-gradient(ellipse 72% 52% at 10% 0%, rgba(30, 82, 56, 0.34), transparent 62%),
@@ -1581,7 +1582,7 @@
       background-attachment: fixed;
     }
     body.dark::after {
-      opacity: 0.68;
+      opacity: 0.20;
     }
     header.app-header {
       background: rgba(24, 54, 41, 0.94);
@@ -5362,7 +5363,7 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.3.2)",
+        aboutLogSum: "История изменений (v3.3.3)",
         aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)"
       },
       uk: {
@@ -5446,7 +5447,7 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.3.2)",
+        aboutLogSum: "Історія змін (v3.3.3)",
         aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)"
       },
       en: {
@@ -5530,7 +5531,7 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.3.2)",
+        aboutLogSum: "Changelog (v3.3.3)",
         aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)"
       },
       ko: {
@@ -5614,7 +5615,7 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.3.2)",
+        aboutLogSum: "변경 이력 (v3.3.3)",
         aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)"
       },
       fr: {
@@ -5698,7 +5699,7 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.3.2)",
+        aboutLogSum: "Historique des versions (v3.3.3)",
         aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)"
       }
     };
@@ -5921,7 +5922,7 @@
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.3.2 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.3.3 · 27.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -5944,13 +5945,14 @@
           </div>
 
           <div class="theory-block" style="margin-top:12px;">
-            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.3.2:</strong> настоящий монохромный плёночный шум (<code>grain.png</code>) вместо ряби SVG, ещё более глубокий и спокойный фон в обеих темах, плюс исправлено прилипание тёмной шапки на iPhone и компактный прокручиваемый архив прошлых версий.</p>
+            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.3.3:</strong> плёночный шум перенесён под карточки и текст (текст снова идеально чистый и чёткий), а его плотность снижена до деликатных <code>0.22 / 0.20</code>.</p>
           </div>
 
           <details class="about-details">
             <summary>${tx("aboutLogSum")} — прошлые обновления</summary>
             <div class="about-details-body about-history-scroll">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.3.2</strong> — добавлен настоящий монохромный плёночный шум (<code>grain.png</code>), затемнён фон в обеих темах.</li>
                 <li><strong>v3.3.1</strong> — затемнена шапка, исправлено смещение фиксированной шапки на iPhone (flush + safe-area), прошлые обновления вынесены в прокручиваемый блок.</li>
                 <li><strong>v3.3.0</strong> — новый благородный мифический маскот <strong>лесной дух-олень</strong> с золотистыми рогами и полумесяцем (в стиле книжной гравюры) во всех иконках, ярлыке и главном блоке; текущая глубокая зелёно-золотая палитра и зернистость сохранены без изменений.</li>
                 <li><strong>v3.2.0</strong> — более глубокая и тёмная зелёно-золотая палитра (вдохновлена мягким зелёным оттенком с тёплым медово-жёлтым акцентом), заметная тактильная зернистость и новый спокойный маскот-совёнок в иконке и главном блоке.</li>
