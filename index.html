@@ -4260,7 +4260,7 @@
     }
     function openSvgLightbox(svgEl, title) {
       if (!svgEl) return;
-      document.getElementById("lightboxTitle").textContent = title || "Схема";
+      document.getElementById("lightboxTitle").textContent = title || tx("visScheme");
       lightboxInner.innerHTML = svgEl.outerHTML;
       lightboxZoom = window.innerWidth <= 768 ? 1.7 : 1.0;
       applyZoom();
@@ -4286,7 +4286,7 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "btn btn-sm";
-        btn.textContent = "⛶ На весь экран";
+        btn.textContent = "⛶ " + tx("visFull");
         btn.addEventListener("click", () => openSvgLightbox(svgWrap.querySelector("svg"), titleEl ? titleEl.textContent : "Схема"));
         header.appendChild(left);
         header.appendChild(btn);
@@ -4347,6 +4347,10 @@
               <svg class="ui-ico" style="width:15px;height:15px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
               <span>${playbookLabel()}</span>
             </button>
+            <button type="button" class="btn hero-cta-ghost" id="openSupportBtn" style="border-color:rgba(184,135,44,0.42);background:rgba(184,135,44,0.14);">
+              <svg class="ui-ico" style="width:15px;height:15px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.3l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+              <span>${supportLabel()}</span>
+            </button>
             <button type="button" class="btn hero-cta-ghost" id="openGlossaryBtn">
               <svg class="ui-ico" style="width:15px;height:15px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
               <span>${t("quickGlossaryBtn")}</span>
@@ -4384,6 +4388,7 @@
       document.getElementById("continueCourseBtn").addEventListener("click", () => go("module", curMod.id, state.moduleTab));
       document.getElementById("openGlossaryBtn").addEventListener("click", () => go("glossary"));
       document.getElementById("openPlaybookBtn").addEventListener("click", () => go("playbook"));
+      document.getElementById("openSupportBtn").addEventListener("click", () => go("support"));
       container.querySelectorAll("[data-open-mod]").forEach(c => c.addEventListener("click", () => go("module", c.dataset.openMod, "theory")));
     }
 
@@ -4537,6 +4542,17 @@
       }
     }
 
+    const VIS_PAIRS = [["Схема: Петля избегания и выход через микрошаг (негативное подкрепление)", "Схема: Петля уникнення та вихід через мікрокрок (негативне підкріплення)", "Diagram: Avoidance loop & micro-step exit (negative reinforcement)", "도표: 회피 고리와 작은 행동 탈출 (부적 강화)", "Schéma : Boucle d’évitement et sortie par micro-pas"], ["Почему отложенный звонок или задача с каждым днём пугают сильнее — и где именно разрывается круг.", "Чому відкладений дзвінок або задача щодня лякають сильніше — і де саме розривається коло.", "Why a postponed call or task gets scarier each day — and where to break the loop.", "미룬 전화나 과제가 날마다 더 무서워지는 이유와 고리를 끊는 지점.", "Pourquoi une tâche repoussée fait de plus en plus peur — et où rompre le cercle."], ["1. Триггер", "1. Тригер", "1. Trigger", "1. 촉발 요인", "1. Déclencheur"], ["звонок / задача / выход", "дзвінок / задача / вихід", "call / task / going out", "전화 / 과제 / 외출", "appel / tâche / sortie"], ["2. Тревога растёт", "2. Тривога росте", "2. Anxiety rises", "2. 불안 상승", "2. L’anxiété monte"], ["дискомфорт 7 / 10", "дискомфорт 7 / 10", "discomfort 7 / 10", "불편함 7 / 10", "inconfort 7 / 10"], ["3. Избегание", "3. Уникнення", "3. Avoidance", "3. 회피", "3. Évitement"], ["«сделаю завтра / скролл»", "«зроблю завтра / скрол»", "“tomorrow / scrolling”", "“내일 할래 / 스크롤”", "« demain / défilement »"], ["4. Быстрое облегчение", "4. Швидке полегшення", "4. Quick relief", "4. 즉각적 안도", "4. Soulagement rapide"], ["тревога упала до 2 / 10", "тривога впала до 2 / 10", "anxiety drops to 2 / 10", "불안이 2/10로 감소", "l’anxiété tombe à 2 / 10"], ["5. Укрепление страха", "5. Зміцнення страху", "5. Fear reinforced", "5. 두려움 강화", "5. Peur renforcée"], ["мозг: «спасло бегство!»", "мозок: «врятувала втеча!»", "brain: “escape saved me!”", "뇌: “도망쳐서 살았다!”", "cerveau : « fuir m’a sauvé ! »"], ["завтра тревога 8 / 10", "завтра тривога 8 / 10", "tomorrow anxiety 8 / 10", "내일 불안 8 / 10", "demain anxiété 8 / 10"], ["Выход", "Вихід", "Exit", "탈출", "Sortie"], ["микрошаг без", "мікрокрок без", "micro-step", "도망 없는", "micro-pas"], ["бегства → тормоз", "втечі → гальмо", "no escape → calm", "작은 한 걸음", "sans fuir → calme"], ["тормозное научение (экспозиция)", "гальмівне навчання (експозиція)", "inhibitory learning (exposure)", "억제 학습 (노출)", "apprentissage inhibiteur (exposition)"], ["Схема: Префронтальный тормоз, ось стресса HPA и баланс ВНС", "Схема: Префронтальне гальмо, вісь стресу HPA і баланс ВНС", "Diagram: Prefrontal brake, HPA stress axis & ANS balance", "도표: 전전두엽 브레이크, HPA 스트레스 축과 자율신경 균형", "Schéma : Frein préfrontal, axe HPA et équilibre SNA"], ["Как одна и та же вегетативная система переключается между режимом защиты и режимом восстановления / возбуждения.", "Як одна й та сама вегетативна система перемикається між захистом і відновленням / збудженням.", "How the autonomic nervous system shifts between threat protection and recovery / arousal.", "자율신경계가 방어 모드와 회복·각성 모드 사이를 전환하는 방식.", "Comment le système nerveux autonome bascule entre défense et récupération / excitation."], ["Префронтальная кора", "Префронтальна кора", "Prefrontal cortex", "전전두피질", "Cortex préfrontal"], ["оценка контекста и «тормоз» тревоги", "оцінка контексту й «гальмо» тривоги", "context appraisal & anxiety brake", "맥락 평가 및 불안 브레이크", "contexte et frein de l’anxiété"], ["Миндалина → Гипоталамус", "Мигдалина → Гіпоталамус", "Amygdala → Hypothalamus", "편도체 → 시상하부", "Amygdale → Hypothalamus"], ["датчик угрозы и центр управления ВНС", "датчик загрози й центр керування ВНС", "threat sensor & ANS control hub", "위협 감지기 및 자율신경 조절", "détecteur de menace et centre SNA"], ["Симпатика + ось HPA («Бей / беги»)", "Симпатика + вісь HPA («Бий / біжи»)", "Sympathetic + HPA (“Fight / flight”)", "교감신경 + HPA (투쟁/도피)", "Sympathique + HPA (« Lutte / fuite »)"], ["адреналин, кортизол · ↑ пульс, ↑ тонус", "адреналін, кортизол · ↑ пульс, ↑ тонус", "adrenaline, cortisol · ↑ HR, ↑ tension", "아드레날린·코르티솔 · 심박·긴장↑", "adrénaline, cortisol · ↑ pouls"], ["подавляет сон, пищеварение и эрекцию/любрикацию", "пригнічує сон, травлення та ерекцію/любрикацію", "inhibits sleep, digestion & erection/lubrication", "수면·소화·성적 반응 억제", "inhibe sommeil, digestion et réponse"], ["Парасимпатика (n. vagus — «Покой»)", "Парасимпатика (n. vagus — «Спокій»)", "Parasympathetic (vagus — “Rest”)", "부교감신경 (미주신경 — 휴식)", "Parasympathique (vague — « Repos »)"], ["↓ пульс · восстановление · пищеварение", "↓ пульс · відновлення · травлення", "↓ HR · recovery · digestion", "심박↓ · 회복 · 소화", "↓ pouls · récupération · digestion"], ["основа безопасности и сексуальной вазоконгестии", "основа безпеки та сексуальної вазоконгестії", "base for safety & sexual vasocongestion", "안전감과 성적 혈류 반응의 기반", "base de sécurité et vasocongestion"], ["тормозит при безопасности", "гальмує за безпеки", "brakes when safe", "안전할 때 억제", "freine en sécurité"], ["Схема: Структурная карта личности (Мак-Вильямс) × Логика МКБ-11", "Схема: Структурна карта особистості (Мак-Вільямс) × Логіка МКХ-11", "Diagram: Personality structure (McWilliams) × ICD-11 logic", "도표: 성격 구조 지도 (McWilliams) × ICD-11 논리", "Schéma : Structure de personnalité (McWilliams) × CIM-11"], ["Три уровня организации личности оцениваются независимо от симптомов, а в МКБ-11 — по шкале тяжести и профилю черт.", "Три рівні організації особистості оцінюються незалежно від симптомів, а в МКХ-11 — за шкалою тяжкості й профілем рис.", "Three personality levels are assessed independently of symptoms; ICD-11 uses severity & trait domains.", "세 수준의 성격 조직은 증상과 별도로 평가하며 ICD-11은 심각도와 특성 영역을 씁니다.", "Trois niveaux évalués indépendamment des symptômes ; la CIM-11 utilise gravité et traits."], ["Невротический", "Невротичний", "Neurotic", "신경증 수준", "Névrotique"], ["• Реальность: сохранна", "• Реальність: збережена", "• Reality testing: intact", "• 현실검증: 보존됨", "• Réalité : préservée"], ["• Идентичность: цельная", "• Ідентичність: цілісна", "• Identity: integrated", "• 정체감: 통합됨", "• Identité : intégrée"], ["• Защиты: зрелые / вторичные", "• Захисти: зрілі / вторинні", "• Defenses: mature / secondary", "• 방어: 성숙·이차적", "• Défenses : matures"], ["(юмор, сублимация, вытеснение)", "(гумор, сублімація, витіснення)", "(humor, sublimation, repression)", "(유머, 승화, 억압)", "(humour, sublimation, refoulement)"], ["Пограничный", "Межовий", "Borderline", "경계선 수준", "Limite"], ["• Реальность: в целом сохранна", "• Реальність: загалом збережена", "• Reality: generally intact", "• 현실검증: 대체로 보존", "• Réalité : globale préservée"], ["• Идентичность: диффузия", "• Ідентичність: дифузія", "• Identity: diffusion", "• 정체감: 혼란", "• Identité : diffuse"], ["• Защиты: расщепление, идеал.", "• Захисти: розщеплення, ідеал.", "• Defenses: splitting, idealiz.", "• 방어: 분열, 이상화", "• Défenses : clivage, idéal."], ["(нужны границы, ДПТ, валидация)", "(потрібні межі, ДПТ, валідація)", "(needs boundaries, DBT, validation)", "(경계·DBT·타당화 필요)", "(limites, TCD, validation)"], ["Психотический", "Психотичний", "Psychotic", "정신병 수준", "Psychotique"], ["• Реальность: грубо нарушена", "• Реальність: грубо порушена", "• Reality: severely impaired", "• 현실검증: 심한 손상", "• Réalité : altérée"], ["• Идентичность: фрагментарна", "• Ідентичність: фрагментарна", "• Identity: fragmented", "• 정체감: 파편화", "• Identité : fragmentée"], ["• Защиты: отрицание, искажение", "• Захисти: заперечення, викривлення", "• Defenses: denial, distortion", "• 방어: 부정, 왜곡", "• Défenses : déni, distorsion"], ["(приоритет: психиатр + опора)", "(пріоритет: психіатр + опора)", "(priority: psychiatrist + support)", "(우선: 정신과 + 지지)", "(priorité : psychiatre + soutien)"], ["МКБ-11 (дименсиональная модель расстройств личности)", "МКХ-11 (дименсійна модель розладів особистості)", "ICD-11 dimensional personality model", "ICD-11 차원적 성격장애 모델", "CIM-11 modèle dimensionnel de personnalité"], ["1) Тяжесть (лёгкое / умеренное / тяжёлое)  →  2) Домены черт (негативная аффективность, отстранённость, расторможенность…)", "1) Тяжкість (легке / помірне / тяжке)  →  2) Домени рис (негативна афективність, відстороненість, розгальмованість…)", "1) Severity (mild / moderate / severe)  →  2) Trait domains (negative affectivity, detachment, disinhibition…)", "1) 심각도 (경도/중등도/중증)  →  2) 특성 영역 (부정 정서, 분리, 탈억제…)", "1) Gravité (léger / modéré / sévère)  →  2) Traits (affectivité négative, détachement…)"], ["Схема: Когнитивная пирамида Бека и маршрутизатор «DBT → КПТ → ACT»", "Схема: Когнітивна піраміда Бека й маршрутизатор «DBT → КПТ → ACT»", "Diagram: Beck’s cognitive pyramid & DBT → CBT → ACT triage", "도표: 벡의 인지 피라미드 및 DBT → CBT → ACT 선택기", "Schéma : Pyramide de Beck et tri TCD → TCC → ACT"], ["Верхний слой меняется за минуты, нижний — через серию поведенческих экспериментов; справа — какой инструмент брать первым.", "Верхній шар змінюється за хвилини, нижній — через серію поведінкових експериментів; праворуч — який інструмент брати першим.", "The top layer shifts in minutes; the bottom shifts via repeated experiments. Right side: which tool comes first.", "위층은 몇 분 만에 바뀌며 아래층은 반복 실험으로 바뀝니다. 오른쪽은 우선 도구입니다.", "La couche haute change en minutes ; la base par expériences. À droite : quel outil en premier."], ["Автоматические", "Автоматичні", "Automatic", "자동적 사고", "Automatiques"], ["мысли («провалюсь»)", "думки («провалюся»)", "thoughts (“I’ll fail”)", "(“망할 거야”)", "pensées (« je vais rater »)"], ["Промежуточные правила", "Проміжні правила", "Intermediate rules", "중간 신념·규칙", "Règles intermédiaires"], ["«Если не идеально — я никто»", "«Якщо не ідеально — я ніхто»", "“If not perfect, I’m nothing”", "“완벽하지 않으면 난 아무것도 아냐”", "« Si imparfait, je ne vaux rien »"], ["Глубинные убеждения (схемы)", "Глибинні переконання (схеми)", "Core beliefs (schemas)", "핵심 신념 (스키마)", "Croyances profondes (schémas)"], ["«я беспомощный / нелюбимый / никчёмный»", "«я безпорадний / нелюблений / нікчемний»", "“I am helpless / unlovable / worthless”", "“무력하다 / 사랑받지 못한다”", "« impuissant / pas aimable »"], ["1. Эмоция 8–10 / 10 (паника, ярость)", "1. Емоція 8–10 / 10 (паніка, лють)", "1. Emotion 8–10 / 10 (panic, rage)", "1. 감정 8–10/10 (공황·분노)", "1. Émotion 8–10 / 10 (panique)"], ["Сначала DBT: TIPP → STOP → длинный выдох", "Спершу DBT: TIPP → STOP → довгий видих", "DBT first: TIPP → STOP → long exhale", "DBT 먼저: TIPP → STOP → 긴 날숨", "TCD d’abord : TIPP → STOP → exp."], ["2. Ложный прогноз / искажение", "2. Хибний прогноз / викривлення", "2. Distorted prediction / thought", "2. 왜곡된 예측 / 인지 오류", "2. Prédiction / distorsion"], ["КПТ: дневник ABCDE + поведенческий эксперимент", "КПТ: щоденник ABCDE + поведінковий експеримент", "CBT: ABCDE log + behavioral experiment", "CBT: ABCDE 일지 + 행동 실험", "TCC : journal ABCDE + expérience"], ["3. Реальная боль / неопределённость", "3. Реальний біль / невизначеність", "3. Real pain / uncertainty", "3. 실제 고통 / 불확실성", "3. Douleur réelle / incertitude"], ["ACT / MCP: разделение с мыслью + ценности", "ACT / MCP: розділення з думкою + цінності", "ACT: defusion + valued action", "ACT: 탈융합 + 가치 행동", "ACT : défusion + valeurs"], ["Интерактивный симулятор SES / SIS («газ» и «тормоз») + Сравнение моделей", "Інтерактивний симулятор SES / SIS («газ» і «гальмо») + Порівняння моделей", "Interactive SES / SIS simulator (gas & brake) + Model comparison", "SES / SIS 인터랙티브 시뮬레이터 + 모델 비교", "Simulateur SES / SIS (gaz & frein) + Comparaison"], ["Попробуйте подвигать ползунки: увидите, почему при высоком стрессе/тревоге (SIS) бесполезно «просто сильнее стараться».", "Спробуйте порухати повзунки: побачите, чому при високому стресі/тривозі (SIS) марно «просто сильніше старатися».", "Drag the sliders to see why “trying harder” fails when stress/anxiety (SIS) is high.", "슬라이더를 움직여 스트레스(SIS)가 높을 때 왜 “더 노력하기”가 안 통하는지 보세요.", "Glissez les curseurs pour voir pourquoi « forcer plus » échoue quand SIS est élevé."], ["Педаль газа (SES — стимуляция, контекст)", "Педаль газу (SES — стимуляція, контекст)", "Gas pedal (SES — excitation, context)", "가속 페달 (SES — 자극·맥락)", "Accélérateur (SES — excitation)"], ["Педаль тормоза (SIS — стресс, тревога, усталость)", "Педаль гальма (SIS — стрес, тривога, втома)", "Brake pedal (SIS — stress, anxiety, fatigue)", "브레이크 (SIS — 스트레스·불안·피로)", "Frein (SIS — stress, fatigue)"], ["Линейная модель (EPOR — Мастерс и Джонсон)", "Лінійна модель (EPOR — Мастерс і Джонсон)", "Linear model (EPOR — Masters & Johnson)", "선형 모델 (EPOR — Masters & Johnson)", "Modèle linéaire (EPOR)"], ["Возбуждение", "Збудження", "Excitement", "흥분기", "Excitation"], ["Плато", "Плато", "Plateau", "고원기", "Plateau"], ["Оргазм", "Оргазм", "Orgasm", "오르가슴", "Orgasme"], ["Разрешение", "Розрішення", "Resolution", "해소기", "Résolution"], ["Циркулярная модель (Бассон — реактивное желание)", "Циркулярна модель (Бассон — реактивне бажання)", "Circular model (Basson — responsive desire)", "순환 모델 (Basson — 반응적 욕구)", "Modèle circulaire (Basson)"], ["Близость / контекст", "Близькість / контекст", "Intimacy / context", "친밀감 / 맥락", "Intimité / contexte"], ["Возбуждение тела", "Збудження тіла", "Physical arousal", "신체 각성", "Excitation du corps"], ["Реактивное желание", "Реактивне бажання", "Responsive desire", "반응적 욕구", "Désir réactif"], ["Схема: Алгоритм диагностики и пошаговая дорожка Sensate Focus", "Схема: Алгоритм діагностики й покрокова доріжка Sensate Focus", "Diagram: Diagnostic pathway & Sensate Focus steps", "도표: 감별 진단 및 Sensate Focus 단계", "Schéma : Diagnostic et parcours Sensate Focus"], ["Первый шаг всегда — отсечь соматику и влияние лекарств; затем разорвать цикл тревоги (SIS1) через Sensate Focus.", "Перший крок завжди — виключити соматику й вплив ліків; далі розірвати цикл тривоги (SIS1) через Sensate Focus.", "First rule out medical/medication causes; then break the anxiety loop (SIS1) with Sensate Focus.", "첫 단계는 신체·약물 원인 배제, 이후 Sensate Focus로 불안 고리(SIS1)를 끊습니다.", "Écarter d’abord les causes médicales/médicaments ; puis briser SIS1 via Sensate Focus."], ["Сексуальная жалоба + дистресс", "Сексуальна скарга + дистрес", "Sexual complaint + distress", "성적 불편 + 고통감", "Plainte sexuelle + détresse"], ["начало · ситуативность · препараты · сон", "початок · ситуативність · препарати · сон", "onset · context · meds · sleep", "발생 · 상황성 · 약물 · 수면", "début · contexte · médicaments · sommeil"], ["Маркеры органики / лекарств", "Маркеры органіки / ліків", "Organic / medication markers", "기질적 / 약물 지표", "Marqueurs organiques / médicaments"], ["• Постепенное начало, всегда (и соло тоже)", "• Поступовий початок, завжди (і соло також)", "• Gradual onset, global (incl. solo)", "• 점진적 시작, 항상 (혼자서도 동일)", "• Début progressif, global (y compris solo)"], ["• Нет утренних эрекций / есть боль при контакте", "• Немає ранкових ерекцій / є біль при контакті", "• Absent morning erections / pain", "• 아침 발기 소실 / 성교통", "• Absence d’érections matinales / douleur"], ["• Диабет, давление, СИОЗС, бета-блокаторы", "• Діабет, тиск, СІЗЗС, бета-блокатори", "• Diabetes, BP, SSRIs, beta-blockers", "• 당뇨·혈압·SSRI·베타차단제", "• Diabète, tension, ISRS, bêtabloquants"], ["→ Уролог / гинеколог / эндокринолог / психиатр", "→ Уролог / гінеколог / ендокринолог / психіатр", "→ Urologist / OB-GYN / Endo / Psychiatrist", "→ 비뇨기과 / 산부인과 / 내분비 / 정신과", "→ Urologue / gynéco / endo / psychiatre"], ["Маркеры психогении / смешанного цикла", "Маркери психогенії / змішаного циклу", "Psychogenic / mixed markers", "심인성 / 혼합 지표", "Marqueurs psychogènes / mixtes"], ["• Ситуативность (соло или без давления — норма)", "• Ситуативність (соло або без тиску — норма)", "• Situational (fine solo or low pressure)", "• 상황적 (혼자거나 부담 없으면 정상)", "• Situationnel (normal seul ou sans pression)"], ["• Утренние реакции сохранны", "• Ранкові реакції збережені", "• Morning responses preserved", "• 아침 반응 유지", "• Réponses matinales conservées"], ["• Высокий SIS1, spectatoring, конфликт, стресс", "• Високий SIS1, spectatoring, конфлікт, стрес", "• High SIS1, spectatoring, conflict, stress", "• 높은 SIS1·관찰자 효과·갈등·스트레스", "• SIS1 élevé, spectatoring, conflit, stress"], ["→ PLISSIT + КПТ + Sensate Focus 1 → 2", "→ PLISSIT + КПТ + Sensate Focus 1 → 2", "→ PLISSIT + CBT + Sensate Focus 1 → 2", "→ PLISSIT + CBT + Sensate Focus 1 → 2", "→ PLISSIT + TCC + Sensate Focus 1 → 2"], ["Шаг 1 · Sensate Focus 1", "Крок 1 · Sensate Focus 1", "Step 1 · Sensate Focus 1", "1단계 · Sensate Focus 1", "Étape 1 · Sensate Focus 1"], ["Запрет на цель и оргазм. Сначала негенитальные касания; внимание дающего — только на <em>своих</em> тактильных ощущениях (тепло, давление, текстура).", "Заборона на мету й оргазм. Спершу негенітальні дотики; увага того, хто дає, — лише на <em>своїх</em> тактильних відчуттях (тепло, тиск, текстура).", "No orgasm/goal. Non-genital touch first; the giver focuses only on <em>their own</em> tactile sensations (warmth, pressure, texture).", "목표·오르가슴 제외. 비생식기 접촉부터 시작하며 주는 사람은 <em>자신의</em> 촉감(온도·압력·질감)에만 집중합니다.", "Pas d’objectif ni d’orgasme. Touchers non génitaux ; celui qui donne se concentre sur <em>ses</em> sensations (chaleur, pression)."], ["Шаг 2 · Sensate Focus 2", "Крок 2 · Sensate Focus 2", "Step 2 · Sensate Focus 2", "2단계 · Sensate Focus 2", "Étape 2 · Sensate Focus 2"], ["Когда тревога ожидания (SIS1) утихла: постепенное включение груди и гениталий, мягкая обратная связь о комфорте, темпе и предпочтениях.", "Коли тривога очікування (SIS1) стихла: поступове залучення грудей і геніталій, м’який зворотний зв’язок про комфорт, темп і вподобання.", "Once performance anxiety (SIS1) calms: gradually include breasts/genitals with gentle feedback on comfort and pace.", "수행 불안(SIS1)이 가라앉으면 편안함과 속도에 대한 부드러운 피드백과 함께 점진적으로 확장합니다.", "Une fois SIS1 apaisé : intégration progressive avec retour doux sur le confort et le rythme."], ["Шаг 3 · Возврат к близости", "Крок 3 · Повернення до близькості", "Step 3 · Return to intimacy", "3단계 · 친밀감 회복", "Étape 3 · Retour à l’intimité"], ["Взаимные касания → спокойный контакт без немедленной спешки → пенетрация только при устойчивом комфорте и праве в любой момент сказать «пауза».", "Взаємні дотики → спокійний контакт без поспіху → пенетрація лише за стійкого комфорту та права в будь-яку мить сказати «пауза».", "Mutual touch → calm unhurried contact → penetration only with steady comfort and the right to pause anytime.", "상호 접촉 → 서두르지 않는 편안한 교감 → 언제든 멈출 수 있는 자유 속에서만 진행합니다.", "Touchers mutuels → contact calme → pénétration uniquement en confort stable, avec droit de pause."]];
+    function localizeVisualHtml(rawHtml) {
+      const idx = { ru: 0, uk: 1, en: 2, ko: 3, fr: 4 }[state.lang] || 0;
+      if (idx === 0) return rawHtml;
+      let out = rawHtml;
+      for (const row of VIS_PAIRS) {
+        if (row[0] && row[idx]) out = out.split(row[0]).join(row[idx]);
+      }
+      return out;
+    }
+
     function renderModule(container, moduleId) {
       const idx = MODULES.findIndex(m => m.id === moduleId);
       const m = MODULES[idx];
@@ -4569,8 +4585,8 @@
         <div id="moduleTabBody" class="fade-in"></div>
 
         <div class="module-nav-footer">
-          ${prevMod ? `<button type="button" class="btn" id="prevModBtn">← ${prevMod.shortTitle}</button>` : `<button type="button" class="btn" id="backHomeBtn">← Главная</button>`}
-          ${nextMod ? `<button type="button" class="btn btn-primary" id="nextModBtn">Далее: ${nextMod.shortTitle} →</button>` : `<button type="button" class="btn btn-primary" id="goLibBtn">Библиотека и экспорт →</button>`}
+          ${prevMod ? `<button type="button" class="btn" id="prevModBtn">← ${prevMod.shortTitle}</button>` : `<button type="button" class="btn" id="backHomeBtn">${tx("modBackHome")}</button>`}
+          ${nextMod ? `<button type="button" class="btn btn-primary" id="nextModBtn">${tx("modNext")} ${nextMod.shortTitle} →</button>` : `<button type="button" class="btn btn-primary" id="goLibBtn">${tx("modGoLib")}</button>`}
         </div>
       `;
 
@@ -4595,7 +4611,7 @@
                 </div>
               `).join("")}
             </div>
-            ${getModuleVisual(m.id)}
+            ${localizeVisualHtml(getModuleVisual(m.id))}
           </section>
         `;
         enhanceVisualCards(body);
@@ -4608,10 +4624,10 @@
             document.getElementById("sisVal").textContent = sis;
             document.getElementById("sesPin").style.left = Math.max(0, Math.min(100, Math.round(50 + (ses - sis) * 0.6))) + "%";
             const v = document.getElementById("sesVerdict");
-            if (sis >= 70 && ses >= 60) v.innerHTML = "<strong>«Две педали в пол»:</strong> стимуляция есть, но тормоз (стресс/тревога) зажат до упора. Сначала снимите SIS1.";
-            else if (sis - ses >= 20) v.innerHTML = "<strong>Доминирует тормоз (SIS):</strong> тело в режиме защиты или усталости. Верните безопасность и уберите давление результата.";
-            else if (ses - sis >= 20) v.innerHTML = "<strong>Преобладает газ (SES):</strong> благоприятный баланс для возбуждения и отклика.";
-            else v.innerHTML = "<strong>Хрупкое равновесие:</strong> отклик сильно зависит от контекста и темпа прелюдии (реактивное желание).";
+            if (sis >= 70 && ses >= 60) v.innerHTML = tx("sesBoth");
+            else if (sis - ses >= 20) v.innerHTML = tx("sesSis");
+            else if (ses - sis >= 20) v.innerHTML = tx("sesSes");
+            else v.innerHTML = tx("sesBal");
           };
           sesSl.addEventListener("input", updateSes);
           sisSl.addEventListener("input", updateSes);
@@ -4639,17 +4655,17 @@
                         <div class="reader-summary-title">${r.title}</div>
                         <div class="reader-summary-meta">
                           <span>${r.source}</span><span>·</span><span>~${r.readTime}</span>
-                          ${isRead ? `<span class="reading-done-badge">✓ Прочитано</span>` : ""}
+                          ${isRead ? `<span class="reading-done-badge">${tx("modReadDone")}</span>` : ""}
                         </div>
                       </div>
                       <span class="reader-chevron">▾</span>
                     </summary>
                     <div class="reader-toolbar">
                       <div class="reader-actions">
-                        <button type="button" class="btn ${isRead ? "btn-ok" : "btn-primary"} btn-sm toggle-read-done" data-rkey="${rKey}">${isRead ? "✓ Прочитано" : "Отметить прочитанным"}</button>
-                        <button type="button" class="btn btn-sm toggle-reader-height" data-ri="${ri}">На всю высоту</button>
+                        <button type="button" class="btn ${isRead ? "btn-ok" : "btn-primary"} btn-sm toggle-read-done" data-rkey="${rKey}">${isRead ? tx("modReadDone") : tx("modMarkRead")}</button>
+                        <button type="button" class="btn btn-sm toggle-reader-height" data-ri="${ri}">${tx("modExpand")}</button>
                       </div>
-                      <a class="btn btn-sm" href="${r.url}" target="_blank" rel="noopener noreferrer">Первоисточник ↗</a>
+                      <a class="btn btn-sm" href="${r.url}" target="_blank" rel="noopener noreferrer">${tx("modPrimarySrc")}</a>
                     </div>
                     <div class="reader-scroll" id="readerScroll_${m.id}_${ri}">${r.content}</div>
                   </details>
@@ -4675,7 +4691,7 @@
         body.querySelectorAll(".toggle-reader-height").forEach(btn => btn.addEventListener("click", () => {
           const pane = document.getElementById(`readerScroll_${m.id}_${btn.dataset.ri}`);
           if (!pane) return;
-          btn.textContent = pane.classList.toggle("expanded") ? "Компактно" : "На всю высоту";
+          btn.textContent = pane.classList.toggle("expanded") ? tx("modCompact") : tx("modExpand");
         }));
         body.querySelectorAll("[data-jump-r]").forEach(btn => btn.addEventListener("click", () => {
           const ri = Number(btn.dataset.jumpR);
@@ -4687,22 +4703,22 @@
       } else if (tab === "plain") {
         body.innerHTML = `
           <section class="card">
-            <div class="plain-subheading" style="margin-top:0;">Словарь без зауми</div>
+            <div class="plain-subheading" style="margin-top:0;">${tx("plainVocab")}</div>
             <div class="glossary-grid">
               ${(m.plainGuide?.glossary || []).map(g => `
                 <div class="glossary-card"><strong>${g.term}</strong>${g.simple} <span class="aside-humor">${g.humor}</span></div>
               `).join("")}
             </div>
-            <div class="plain-subheading">Как это работает на простых ситуациях</div>
+            <div class="plain-subheading">${tx("plainExamples")}</div>
             ${(m.plainGuide?.examples || []).map(ex => `<div class="simple-example"><strong>${ex.title}</strong>${ex.text}</div>`).join("")}
-            <div class="plain-subheading">Сноски и частая путаница</div>
-            ${(m.plainGuide?.footnotes || []).map(fn => `<div class="footnote-box"><strong>Сноска:</strong> ${fn}</div>`).join("")}
+            <div class="plain-subheading">${tx("plainNotes")}</div>
+            ${(m.plainGuide?.footnotes || []).map(fn => `<div class="footnote-box"><strong>${tx("plainNoteLbl")}</strong> ${fn}</div>`).join("")}
           </section>
         `;
       } else {
         body.innerHTML = `
           <section class="card" style="margin-bottom:14px;">
-            <div class="plain-subheading" style="margin-top:0;">Проверка понимания взаимосвязей</div>
+            <div class="plain-subheading" style="margin-top:0;">${tx("quizHeading")}</div>
             ${m.quiz.map((qItem, qi) => {
               const selected = state.quiz[`${m.id}_${qi}`];
               const answered = selected !== undefined;
@@ -4719,7 +4735,7 @@
                       return `<button type="button" class="${cls}" data-qi="${qi}" data-oi="${oi}">${opt}</button>`;
                     }).join("")}
                   </div>
-                  <div class="quiz-explanation ${answered ? "visible" : ""}"><strong>Пояснение:</strong> ${qItem.explanation}</div>
+                  <div class="quiz-explanation ${answered ? "visible" : ""}"><strong>${tx("quizExplain")}</strong> ${qItem.explanation}</div>
                 </div>
               `;
             }).join("")}
@@ -4728,20 +4744,20 @@
           <section class="card reflection-box" style="margin-bottom:14px;">
             <div class="plain-subheading" style="margin-top:0;">${m.reflection.title}</div>
             <p style="margin:0;font-size:0.9rem;color:var(--text-muted);">${m.reflection.prompt}</p>
-            <textarea id="reflectionInput" placeholder="Запишите свой разбор — всё автоматически сохраняется локально…">${(state.notes[m.id] || "").replace(/</g, "&lt;")}</textarea>
+            <textarea id="reflectionInput" placeholder="${tx("refPlaceholder")}">${(state.notes[m.id] || "").replace(/</g, "&lt;")}</textarea>
           </section>
 
           <section class="card">
-            <div class="plain-subheading" style="margin-top:0;">Клинический учебный кейс</div>
+            <div class="plain-subheading" style="margin-top:0;">${tx("caseHeading")}</div>
             <div class="case-box">
-              <p style="margin:0 0 8px;font-size:0.91rem;"><strong>Ситуация:</strong> ${m.clinicalCase.scenario}</p>
-              <p style="margin:0 0 12px;font-size:0.91rem;"><strong>Вопрос:</strong> ${m.clinicalCase.question}</p>
-              <button type="button" class="btn btn-primary btn-sm" id="toggleCaseBtn">Показать эталонный разбор</button>
+              <p style="margin:0 0 8px;font-size:0.91rem;"><strong>${tx("caseScenario")}</strong> ${m.clinicalCase.scenario}</p>
+              <p style="margin:0 0 12px;font-size:0.91rem;"><strong>${tx("caseQuestion")}</strong> ${m.clinicalCase.question}</p>
+              <button type="button" class="btn btn-primary btn-sm" id="toggleCaseBtn">${tx("caseShow")}</button>
               <div class="case-answer" id="caseAnswer">${m.clinicalCase.answer}</div>
             </div>
             <div class="practice-complete-bar ${s.practiceDone ? "done" : ""}">
-              <span><strong>Засчитать практику и разбор кейса</strong> в прогресс модуля</span>
-              <button type="button" class="btn ${s.practiceDone ? "btn-ok" : "btn-primary"} btn-sm" id="togglePracticeDoneBtn">${s.practiceDone ? "✓ Выполнено" : "Отметить выполненным"}</button>
+              <span>${tx("pracCredit")}</span>
+              <button type="button" class="btn ${s.practiceDone ? "btn-ok" : "btn-primary"} btn-sm" id="togglePracticeDoneBtn">${s.practiceDone ? tx("pracDone") : tx("pracMarkDone")}</button>
             </div>
           </section>
         `;
@@ -4758,7 +4774,7 @@
         });
         document.getElementById("toggleCaseBtn").addEventListener("click", (e) => {
           const open = document.getElementById("caseAnswer").classList.toggle("visible");
-          e.target.textContent = open ? "Скрыть разбор" : "Показать эталонный разбор";
+          e.target.textContent = open ? tx("caseHide") : tx("caseShow");
         });
         document.getElementById("togglePracticeDoneBtn").addEventListener("click", () => {
           if (!state.practice) state.practice = {};
@@ -4767,7 +4783,7 @@
           updateOverallProgress();
           renderNav();
           renderModule(container, m.id);
-          showToast(state.practice[m.id] ? "Практика засчитана!" : "Отметка снята");
+          showToast(state.practice[m.id] ? tx("pracToastOn") : tx("pracToastOff"));
         });
       }
 
@@ -5769,8 +5785,43 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.5.0)",
-        aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)"
+        aboutLogSum: "История изменений (v3.6.0)",
+        aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)",
+        modBackHome: "← Главная",
+        modNext: "Далее:",
+        modGoLib: "Библиотека и экспорт →",
+        modReadDone: "✓ Прочитано",
+        modMarkRead: "Отметить прочитанным",
+        modExpand: "На всю высоту",
+        modCompact: "Компактно",
+        modPrimarySrc: "Первоисточник ↗",
+        plainVocab: "Словарь без зауми",
+        plainExamples: "Как это работает на простых ситуациях",
+        plainNotes: "Сноски и частая путаница",
+        plainNoteLbl: "Сноска:",
+        quizHeading: "Проверка понимания взаимосвязей",
+        quizExplain: "Пояснение:",
+        refPlaceholder: "Запишите свой разбор — всё автоматически сохраняется локально…",
+        caseHeading: "Клинический учебный кейс",
+        caseScenario: "Ситуация:",
+        caseQuestion: "Вопрос:",
+        caseShow: "Показать эталонный разбор",
+        caseHide: "Скрыть разбор",
+        pracCredit: "<strong>Засчитать практику и разбор кейса</strong> в прогресс раздела",
+        pracDone: "✓ Выполнено",
+        pracMarkDone: "Отметить выполненным",
+        pracToastOn: "Практика засчитана!",
+        pracToastOff: "Отметка снята",
+        sesBoth: "<strong>«Две педали в пол»:</strong> стимуляция есть, но тормоз (стресс/тревога) зажат до упора. Сначала снимите SIS1.",
+        sesSis: "<strong>Доминирует тормоз (SIS):</strong> тело в режиме защиты или усталости. Верните безопасность и уберите давление результата.",
+        sesSes: "<strong>Преобладает газ (SES):</strong> благоприятный баланс для возбуждения и отклика.",
+        sesBal: "<strong>Хрупкое равновесие:</strong> отклик сильно зависит от контекста и темпа прелюдии (реактивное желание).",
+        visFull: "На весь экран",
+        visScheme: "Схема",
+        warmCustomBtn: "+ Добавить своё слово",
+        warmCustomPh: "Напишите короткую фразу, которая поддерживает лично вас…",
+        warmCustomSave: "Сохранить",
+        warmCycleLbl: "без повторов"
       },
       uk: {
         drawerSubPb: "23 протоколи · НС · дихання · ABCDE",
@@ -5857,8 +5908,43 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.5.0)",
-        aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)"
+        aboutLogSum: "Історія змін (v3.6.0)",
+        aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)",
+        modBackHome: "← Головна",
+        modNext: "Далі:",
+        modGoLib: "Бібліотека та експорт →",
+        modReadDone: "✓ Прочитано",
+        modMarkRead: "Позначити прочитаним",
+        modExpand: "На всю висоту",
+        modCompact: "Компактно",
+        modPrimarySrc: "Першоджерело ↗",
+        plainVocab: "Словник без складних слів",
+        plainExamples: "Як це працює на простих ситуаціях",
+        plainNotes: "Примітки та часта плутанина",
+        plainNoteLbl: "Примітка:",
+        quizHeading: "Перевірка розуміння взаємозв’язків",
+        quizExplain: "Пояснення:",
+        refPlaceholder: "Запишіть свій розбір — усе автоматично зберігається локально…",
+        caseHeading: "Клінічний навчальний кейс",
+        caseScenario: "Ситуація:",
+        caseQuestion: "Питання:",
+        caseShow: "Показати еталонний розбір",
+        caseHide: "Сховати розбір",
+        pracCredit: "<strong>Зарахувати практику й розбір кейсу</strong> у прогрес розділу",
+        pracDone: "✓ Виконано",
+        pracMarkDone: "Позначити виконаним",
+        pracToastOn: "Практику зараховано!",
+        pracToastOff: "Позначку знято",
+        sesBoth: "<strong>«Дві педалі в підлогу»:</strong> стимуляція є, але гальмо (стрес/тривога) затиснуте. Спочатку зніміть SIS1.",
+        sesSis: "<strong>Домінує гальмо (SIS):</strong> тіло в режимі захисту або втоми. Поверніть безпеку й приберіть тиск результату.",
+        sesSes: "<strong>Переважає газ (SES):</strong> сприятливий баланс для збудження та відгуку.",
+        sesBal: "<strong>Крихка рівновага:</strong> відгук сильно залежить від контексту й темпу прелюдії (реактивне бажання).",
+        visFull: "На весь екран",
+        visScheme: "Схема",
+        warmCustomBtn: "+ Додати своє слово",
+        warmCustomPh: "Напишіть коротку фразу, яка підтримує саме вас…",
+        warmCustomSave: "Зберегти",
+        warmCycleLbl: "без повторів"
       },
       en: {
         drawerSubPb: "23 guides · Crisis · breathing · ABCDE",
@@ -5945,8 +6031,43 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.5.0)",
-        aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)"
+        aboutLogSum: "Changelog (v3.6.0)",
+        aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)",
+        modBackHome: "← Home",
+        modNext: "Next:",
+        modGoLib: "Library & Export →",
+        modReadDone: "✓ Read",
+        modMarkRead: "Mark as read",
+        modExpand: "Expand",
+        modCompact: "Compact",
+        modPrimarySrc: "Source ↗",
+        plainVocab: "Plain-language glossary",
+        plainExamples: "How it works in everyday life",
+        plainNotes: "Footnotes & common mix-ups",
+        plainNoteLbl: "Note:",
+        quizHeading: "Understanding connections (Quiz)",
+        quizExplain: "Explanation:",
+        refPlaceholder: "Write your reflection here — saved automatically in your browser…",
+        caseHeading: "Clinical learning case",
+        caseScenario: "Scenario:",
+        caseQuestion: "Question:",
+        caseShow: "Show reference analysis",
+        caseHide: "Hide analysis",
+        pracCredit: "<strong>Count practice & case review</strong> toward section progress",
+        pracDone: "✓ Completed",
+        pracMarkDone: "Mark as completed",
+        pracToastOn: "Practice counted!",
+        pracToastOff: "Unmarked",
+        sesBoth: "<strong>“Both pedals floored”:</strong> stimulation is present, yet the brake (stress/anxiety) is slammed down. Lower SIS1 first.",
+        sesSis: "<strong>Brake dominates (SIS):</strong> the body is in protection or fatigue mode. Restore safety and drop performance pressure.",
+        sesSes: "<strong>Gas dominates (SES):</strong> supportive balance for arousal and response.",
+        sesBal: "<strong>Delicate balance:</strong> response depends strongly on context and slow foreplay (responsive desire).",
+        visFull: "Fullscreen",
+        visScheme: "Diagram",
+        warmCustomBtn: "+ Add your own note",
+        warmCustomPh: "Write a short comforting phrase for yourself…",
+        warmCustomSave: "Save",
+        warmCycleLbl: "no repeats"
       },
       ko: {
         drawerSubPb: "23개 가이드 · 위기 · 호흡 · ABCDE",
@@ -6033,8 +6154,43 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.5.0)",
-        aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)"
+        aboutLogSum: "변경 이력 (v3.6.0)",
+        aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)",
+        modBackHome: "← 홈",
+        modNext: "다음:",
+        modGoLib: "자료실 및 내보내기 →",
+        modReadDone: "✓ 읽음",
+        modMarkRead: "읽음으로 표시",
+        modExpand: "전체 보기",
+        modCompact: "간단히",
+        modPrimarySrc: "원문 출처 ↗",
+        plainVocab: "쉽게 풀어쓴 용어 사전",
+        plainExamples: "일상 상황으로 이해하기",
+        plainNotes: "각주 및 자주 하는 혼동",
+        plainNoteLbl: "각주:",
+        quizHeading: "개념 연결 확인 퀴즈",
+        quizExplain: "해설:",
+        refPlaceholder: "자신의 생각을 적어 보세요 — 브라우저에 자동 저장됩니다…",
+        caseHeading: "임상 학습 사례",
+        caseScenario: "상황:",
+        caseQuestion: "질문:",
+        caseShow: "모범 해설 보기",
+        caseHide: "해설 숨기기",
+        pracCredit: "<strong>실습 및 사례 분석</strong>을 섹션 진행률에 반영",
+        pracDone: "✓ 완료됨",
+        pracMarkDone: "완료로 표시",
+        pracToastOn: "실습이 반영되었습니다!",
+        pracToastOff: "표시가 해제되었습니다",
+        sesBoth: "<strong>“양쪽 페달 동시 밟기”:</strong> 자극은 있으나 브레이크(스트레스·불안)가 강하게 눌려 있습니다. 먼저 SIS1을 낮추세요.",
+        sesSis: "<strong>브레이크 우세(SIS):</strong> 몸이 방어 또는 피로 상태입니다. 안전감을 회복하고 성과 압박을 내려놓으세요.",
+        sesSes: "<strong>가속 우세(SES):</strong> 각성과 반응에 우호적인 균형입니다.",
+        sesBal: "<strong>미묘한 균형:</strong> 맥락과 천천히 이어지는 전희(반응적 욕구)에 크게 좌우됩니다.",
+        visFull: "전체 화면",
+        visScheme: "도표",
+        warmCustomBtn: "+ 나만의 문구 추가",
+        warmCustomPh: "나를 위로해 주는 짧은 문장을 적어 보세요…",
+        warmCustomSave: "저장",
+        warmCycleLbl: "중복 없음"
       },
       fr: {
         drawerSubPb: "23 guides · Crise · respiration · ABCDE",
@@ -6121,8 +6277,43 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.5.0)",
-        aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)"
+        aboutLogSum: "Historique des versions (v3.6.0)",
+        aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)",
+        modBackHome: "← Accueil",
+        modNext: "Suivant :",
+        modGoLib: "Bibliothèque et export →",
+        modReadDone: "✓ Lu",
+        modMarkRead: "Marquer comme lu",
+        modExpand: "Agrandir",
+        modCompact: "Réduire",
+        modPrimarySrc: "Source ↗",
+        plainVocab: "Glossaire sans jargon",
+        plainExamples: "Exemples du quotidien",
+        plainNotes: "Notes et confusions fréquentes",
+        plainNoteLbl: "Note :",
+        quizHeading: "Vérifier les liens (Quiz)",
+        quizExplain: "Explication :",
+        refPlaceholder: "Notez votre réflexion — enregistrée localement automatiquement…",
+        caseHeading: "Cas clinique d’apprentissage",
+        caseScenario: "Situation :",
+        caseQuestion: "Question :",
+        caseShow: "Afficher l’analyse de référence",
+        caseHide: "Masquer l’analyse",
+        pracCredit: "<strong>Compter la pratique et le cas</strong> dans la progression",
+        pracDone: "✓ Terminé",
+        pracMarkDone: "Marquer comme terminé",
+        pracToastOn: "Pratique comptabilisée !",
+        pracToastOff: "Marquage retiré",
+        sesBoth: "<strong>« Les deux pédales à fond » :</strong> la stimulation est là, mais le frein (stress/anxiété) est bloqué. Baissez d’abord SIS1.",
+        sesSis: "<strong>Le frein domine (SIS) :</strong> le corps est en mode défense ou fatigue. Restaurez la sécurité et relâchez la pression.",
+        sesSes: "<strong>L’accélérateur domine (SES) :</strong> équilibre favorable à l’excitation et à la réponse.",
+        sesBal: "<strong>Équilibre fragile :</strong> la réponse dépend fortement du contexte et du rythme (désir réactif).",
+        visFull: "Plein écran",
+        visScheme: "Schéma",
+        warmCustomBtn: "+ Ajouter mon mot",
+        warmCustomPh: "Écrivez une courte phrase qui vous apaise…",
+        warmCustomSave: "Enregistrer",
+        warmCycleLbl: "sans répétition"
       }
     };
     const tx = (k) => (UI_EXTRA[state.lang] && UI_EXTRA[state.lang][k]) || UI_EXTRA.ru[k] || k;
@@ -6755,11 +6946,19 @@
               <div class="warm-card-stage">
                 <p class="warm-quote">«${currentText}»</p>
                 <p class="warm-prompt">${catObj.prompt}</p>
+                <div style="font-size:0.74rem;color:var(--text-muted);opacity:0.85;">${((state.warmSeen && state.warmSeen[cat]) ? state.warmSeen[cat].length : 1)} / ${catObj.items.length} · ${tx("warmCycleLbl")}</div>
               </div>
               <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px;">
                 <button type="button" class="btn btn-primary" id="warmNextBtn">${wd.nextBtn}</button>
                 <button type="button" class="btn ${isFav?"pacer-pill-on":""}" id="warmFavBtn">${isFav ? "★ " + wd.savedBtn : "☆ " + wd.saveBtn}</button>
               </div>
+              <details class="about-details" style="margin-top:14px;">
+                <summary>${tx("warmCustomBtn")}</summary>
+                <div class="about-details-body" style="display:flex;flex-direction:column;gap:8px;">
+                  <input type="text" class="search-input" id="warmCustomInput" placeholder="${tx("warmCustomPh")}" style="margin:0;" />
+                  <div><button type="button" class="btn btn-primary btn-sm" id="warmCustomSaveBtn">${tx("warmCustomSave")}</button></div>
+                </div>
+              </details>
             ` : `
               <div class="warm-stream" id="warmStreamBox">
                 ${stream.length ? stream.map(m => `
@@ -6804,11 +7003,35 @@
         renderSupport(container);
         const sb = document.getElementById("warmStreamBox"); if (sb) sb.scrollTop = sb.scrollHeight;
       }));
+      const pickNoRepeat = (cKey, len, curI) => {
+        if (!state.warmSeen || typeof state.warmSeen !== "object") state.warmSeen = {};
+        let seen = Array.isArray(state.warmSeen[cKey]) ? state.warmSeen[cKey].filter(x => x < len) : [curI];
+        let avail = [];
+        for (let i = 0; i < len; i++) if (!seen.includes(i)) avail.push(i);
+        if (!avail.length) {
+          seen = [];
+          for (let i = 0; i < len; i++) if (i !== curI || len === 1) avail.push(i);
+        }
+        const pick = avail[Math.floor(Math.random() * avail.length)];
+        seen.push(pick);
+        state.warmSeen[cKey] = seen;
+        return pick;
+      };
       const nextBtn = document.getElementById("warmNextBtn");
       if (nextBtn) nextBtn.addEventListener("click", () => {
-        const len = catObj.items.length;
-        state.warmIdx = (idx + 1 + Math.floor(Math.random() * Math.max(1, len - 1))) % len;
+        state.warmIdx = pickNoRepeat(cat, catObj.items.length, idx);
         saveState(); renderSupport(container);
+      });
+      const csBtn = document.getElementById("warmCustomSaveBtn");
+      if (csBtn) csBtn.addEventListener("click", () => {
+        const inp = document.getElementById("warmCustomInput");
+        const val = inp ? inp.value.trim() : "";
+        if (!val) return;
+        if (!Array.isArray(state.favWords)) state.favWords = [];
+        state.favWords.unshift({ cat, text: val });
+        saveState();
+        showToast("✓ " + wd.savedBtn);
+        renderSupport(container);
       });
       const favBtn = document.getElementById("warmFavBtn");
       if (favBtn) favBtn.addEventListener("click", () => {
@@ -6843,7 +7066,7 @@
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.5.0 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.6.0 · 27.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -6866,13 +7089,14 @@
           </div>
 
           <div class="theory-block" style="margin-top:12px;">
-            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.5.0:</strong> добавлен отдельный спокойный раздел <strong>«Опора»</strong> с 150 тёплыми поддерживающими фразами на 5 языках (6 состояний, режимы «Карточки», «Тихий поток» и локальное «Избранное», 100% офлайн и без ИИ), а также автоматическое обновление Service Worker.</p>
+            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.6.0:</strong> допереведены все оставшиеся подписи внутри модулей (тесты, кейсы, словарь без зауми, сноски, чтение, симулятор SES/SIS) и <strong>все 6 SVG-схем</strong> на 5 языков; кнопка <strong>«Опора»</strong> вынесена на главную; в «Тёплых словах» добавлен режим без повторов по колоде и сохранение своих личных фраз.</p>
           </div>
 
           <details class="about-details">
             <summary>${tx("aboutLogSum")} — прошлые обновления</summary>
             <div class="about-details-body about-history-scroll">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.5.0</strong> — добавлен раздел «Опора» (150 тёплых фраз на 5 языках) и автообновление Service Worker.</li>
                 <li><strong>v3.4.3</strong> — слышимый мгновенный эмбиент Cmaj9/Am9 на iPhone и мягкий пастельный цветок.</li>
                 <li><strong>v3.4.2</strong> — непрерывный звук при включении и асимметричный цветок.</li>
                 <li><strong>v3.4.1</strong> — плоская ботаническая розетка вместо 3D-шара.</li>
