@@ -1412,14 +1412,24 @@
       opacity: 0.86;
     }
     .pacer-art .p-petal {
-      fill: rgba(54, 108, 80, 0.16);
-      stroke: rgba(36, 92, 64, 0.55);
-      stroke-width: 1.25;
+      fill: rgba(54, 108, 80, 0.14);
+      stroke: rgba(34, 78, 56, 0.62);
+      stroke-width: 1.35;
       stroke-linecap: round;
+      stroke-linejoin: round;
     }
     body.dark .pacer-art .p-petal {
-      fill: rgba(110, 180, 138, 0.14);
-      stroke: rgba(154, 206, 174, 0.55);
+      fill: rgba(110, 180, 138, 0.12);
+      stroke: rgba(170, 212, 184, 0.58);
+    }
+    .pacer-art .p-vein {
+      fill: none;
+      stroke: rgba(34, 78, 56, 0.34);
+      stroke-width: 0.9;
+      stroke-linecap: round;
+    }
+    body.dark .pacer-art .p-vein {
+      stroke: rgba(170, 212, 184, 0.30);
     }
     .pacer-art .p-ring-gold {
       fill: none;
@@ -5472,7 +5482,16 @@
       if (pacerSubTimer) { clearTimeout(pacerSubTimer); pacerSubTimer = null; }
       if (pacerTickTimer) { clearInterval(pacerTickTimer); pacerTickTimer = null; }
       while (pacerTimers.length) { clearTimeout(pacerTimers.pop()); }
-      stopPacerAudio();
+      // Keep ambient sound flowing continuously if user enabled it; only reset filter gently
+      if (state.pacerSound && pacerAudio) {
+        try {
+          const now = pacerAudio.ctx.currentTime;
+          pacerAudio.filter.frequency.cancelScheduledValues(now);
+          pacerAudio.filter.frequency.setTargetAtTime(420, now, 0.8);
+        } catch (e) {}
+      } else {
+        stopPacerAudio();
+      }
     }
 
     function openPlaybookDetail(pbId) {
@@ -5571,7 +5590,7 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.4.1)",
+        aboutLogSum: "История изменений (v3.4.2)",
         aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)"
       },
       uk: {
@@ -5659,7 +5678,7 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.4.1)",
+        aboutLogSum: "Історія змін (v3.4.2)",
         aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)"
       },
       en: {
@@ -5747,7 +5766,7 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.4.1)",
+        aboutLogSum: "Changelog (v3.4.2)",
         aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)"
       },
       ko: {
@@ -5835,7 +5854,7 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.4.1)",
+        aboutLogSum: "변경 이력 (v3.4.2)",
         aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)"
       },
       fr: {
@@ -5923,7 +5942,7 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.4.1)",
+        aboutLogSum: "Historique des versions (v3.4.2)",
         aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)"
       }
     };
@@ -6003,20 +6022,36 @@
             <div class="pacer-stage">
               <div class="pacer-circle-wrap">
                 <svg class="pacer-svg" viewBox="0 0 140 140" aria-hidden="true">
-                  <circle cx="70" cy="70" r="64" fill="none" stroke="rgba(184,135,44,0.28)" stroke-width="1" stroke-dasharray="2 5"/>
+                  <!-- Imperfect hand-sketched outer orbit -->
+                  <path d="M71 7 C104 6 131 32 133 67 C134 103 107 132 72 133 C34 134 8 107 7 71 C6 38 32 10 66 7" fill="none" stroke="rgba(184,135,44,0.34)" stroke-width="1.05" stroke-linecap="round" stroke-dasharray="3 6 1 5"/>
                   <g class="pacer-art" id="pacerArt">
-                    <circle class="p-ring-gold" cx="70" cy="70" r="56"/>
-                    <g transform="translate(70 70)">
-                      <path class="p-petal" d="M0 -8 C-14 -24 -12 -46 0 -55 C12 -46 14 -24 0 -8 Z"/>
-                      <path class="p-petal" d="M0 -8 C-14 -24 -12 -46 0 -55 C12 -46 14 -24 0 -8 Z" transform="rotate(45)"/>
-                      <path class="p-petal" d="M0 -8 C-14 -24 -12 -46 0 -55 C12 -46 14 -24 0 -8 Z" transform="rotate(90)"/>
-                      <path class="p-petal" d="M0 -8 C-14 -24 -12 -46 0 -55 C12 -46 14 -24 0 -8 Z" transform="rotate(135)"/>
-                      <path class="p-petal" d="M0 -8 C-14 -24 -12 -46 0 -55 C12 -46 14 -24 0 -8 Z" transform="rotate(180)"/>
-                      <path class="p-petal" d="M0 -8 C-14 -24 -12 -46 0 -55 C12 -46 14 -24 0 -8 Z" transform="rotate(225)"/>
-                      <path class="p-petal" d="M0 -8 C-14 -24 -12 -46 0 -55 C12 -46 14 -24 0 -8 Z" transform="rotate(270)"/>
-                      <path class="p-petal" d="M0 -8 C-14 -24 -12 -46 0 -55 C12 -46 14 -24 0 -8 Z" transform="rotate(315)"/>
+                    <!-- Hand-drawn dashed gold ring -->
+                    <path class="p-ring-gold" d="M68 15 C99 13 125 38 126 70 C127 101 101 124 70 125 C38 126 14 100 15 68 C16 39 39 17 65 15"/>
+                    <!-- 8 unique hand-drawn asymmetric petals with delicate ink veins -->
+                    <g>
+                      <path class="p-petal" d="M69 52 C58 38 56 22 68 12 C81 21 80 39 71 52 Z"/>
+                      <path class="p-vein" d="M69 49 Q68 32 68 18"/>
+                      <path class="p-petal" d="M81 56 C86 38 99 27 111 29 C112 43 99 57 83 60 Z"/>
+                      <path class="p-vein" d="M84 57 Q97 44 107 33"/>
+                      <path class="p-petal" d="M88 68 C102 58 119 60 127 72 C117 83 101 82 88 73 Z"/>
+                      <path class="p-vein" d="M91 71 Q108 71 121 72"/>
+                      <path class="p-petal" d="M83 82 C98 88 109 101 106 112 C93 111 81 98 79 84 Z"/>
+                      <path class="p-vein" d="M83 86 Q95 98 103 108"/>
+                      <path class="p-petal" d="M72 88 C81 104 79 119 68 128 C57 118 59 101 68 88 Z"/>
+                      <path class="p-vein" d="M70 91 Q69 109 68 122"/>
+                      <path class="p-petal" d="M58 84 C52 100 39 112 28 108 C28 95 40 83 56 80 Z"/>
+                      <path class="p-vein" d="M55 84 Q42 96 33 104"/>
+                      <path class="p-petal" d="M51 73 C36 80 20 79 13 67 C22 57 38 59 52 67 Z"/>
+                      <path class="p-vein" d="M48 70 Q32 70 19 67"/>
+                      <path class="p-petal" d="M56 59 C41 53 31 40 34 29 C46 31 58 43 60 57 Z"/>
+                      <path class="p-vein" d="M56 56 Q45 43 37 34"/>
                     </g>
-                    <circle class="p-ring-inner" cx="70" cy="70" r="28"/>
+                    <!-- Tiny stray hand-inked dots -->
+                    <circle cx="94" cy="24" r="1.4" fill="rgba(184,135,44,0.58)"/>
+                    <circle cx="42" cy="117" r="1.3" fill="rgba(184,135,44,0.52)"/>
+                    <circle cx="24" cy="48" r="1.1" fill="rgba(54,108,80,0.48)"/>
+                    <!-- Soft slightly imperfect inner circle -->
+                    <path class="p-ring-inner" d="M69 42 C85 41 98 54 98 70 C99 86 85 98 70 98 C54 99 42 86 42 70 C42 54 53 43 67 42 Z"/>
                   </g>
                 </svg>
                 <div class="pacer-circle idle" id="pacerCircle">${pacerMode === "sigh" ? "Sigh" : "4–6"}</div>
@@ -6148,7 +6183,7 @@
         saveState();
         soundBtn.classList.toggle("pacer-pill-on", !!state.pacerSound);
         soundBtn.textContent = state.pacerSound ? tx("pacerSoundOn") : tx("pacerSoundOff");
-        if (state.pacerSound && running) startPacerAudio();
+        if (state.pacerSound) startPacerAudio();
         else stopPacerAudio();
       });
 
@@ -6215,7 +6250,7 @@
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.4.1 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.4.2 · 27.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -6238,13 +6273,14 @@
           </div>
 
           <div class="theory-block" style="margin-top:12px;">
-            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.4.1:</strong> объёмный шар в дыхательном тренажёре заменён на плоскую рисованную ботаническую розетку с тонкими золотыми контурами в стиле книжной гравюры — идеально вписана в общую эстетику SoulSpace.</p>
+            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.4.2:</strong> звук теперь играет непрерывно, как только включён (даже без запуска таймера дыхания и при переходе по страницам); цветок дыхания перерисован вручную — живые асимметричные лепестки с прожилками и неровным карандашно-тушевым контуром.</p>
           </div>
 
           <details class="about-details">
             <summary>${tx("aboutLogSum")} — прошлые обновления</summary>
             <div class="about-details-body about-history-scroll">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.4.1</strong> — плоская ботаническая розетка вместо 3D-шара.</li>
                 <li><strong>v3.4.0</strong> — переработан дыхательный тренажёр: центровка, отсчёт секунд, точные тайминги, вибрация и офлайн-эмбиент (Web Audio API).</li>
                 <li><strong>v3.3.4</strong> — градиент и зерно в шапке, мягкие тонированные карточки модулей без полосок сверху.</li>
                 <li><strong>v3.3.3</strong> — шум перенесён под карточки и смягчён.</li>
@@ -6448,6 +6484,17 @@
     ["resetProgressBtn", "resetProgressBtnMob"].forEach(id => document.getElementById(id).addEventListener("click", resetProgress));
     document.getElementById("closeInstallModalBtn").addEventListener("click", () => installModal.classList.remove("open"));
     installModal.addEventListener("click", (e) => { if (e.target === installModal) installModal.classList.remove("open"); });
+
+    // Resume saved ambient sound smoothly on first user interaction (browser autoplay policy)
+    if (state.pacerSound) {
+      const unlockSound = () => {
+        if (state.pacerSound) startPacerAudio();
+        window.removeEventListener("pointerdown", unlockSound);
+        window.removeEventListener("keydown", unlockSound);
+      };
+      window.addEventListener("pointerdown", unlockSound, { once: true });
+      window.addEventListener("keydown", unlockSound, { once: true });
+    }
 
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.protocol === "http:")) {
       window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
