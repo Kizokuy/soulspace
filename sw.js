@@ -1,9 +1,9 @@
-const CACHE_NAME = "psykurs-pwa-v14";
+const CACHE_NAME = "psyatlas-pwa-v15";
 const ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./icon.svg",
+  "./icon.svg?v=230",
   "./lang/ru.json",
   "./lang/uk.json",
   "./lang/en.json",
@@ -34,7 +34,8 @@ self.addEventListener("fetch", (event) => {
     req.mode === "navigate" ||
     req.url.endsWith("/index.html") ||
     req.url.endsWith("/") ||
-    req.url.includes("/lang/");
+    req.url.includes("/lang/") ||
+    req.url.includes("icon.svg");
 
   if (isNavOrData) {
     event.respondWith(
