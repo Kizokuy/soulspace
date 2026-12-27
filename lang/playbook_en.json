@@ -872,5 +872,461 @@
     "script": "\"My body is just clearing a massive overload right now. I can slow down and give myself time, sleep, and warmth. What happened is behind me — right now, I am safe.\"",
     "trap": "Don't 'wash down' anxiety and insomnia with alcohol (it disrupts the REM sleep your brain needs to process memory), and don't take random strong sedatives or benzodiazepines without a doctor's prescription — they can interfere with natural recovery.",
     "flag": "Consult a psychiatrist or trauma therapist if distressing flashbacks or nightmares, avoidance of reminders, constant sense of danger, emotional numbness, or severe insomnia persist past ~4 weeks. Treatment at that stage is very effective."
+  },
+  {
+    "id": "boundaries",
+    "cat": "life",
+    "tag": "Boundaries",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Personal Boundaries and Saying \"No\" Without Guilt",
+    "summary": "How to decline calmly, tolerate someone else's disappointment, and stop saying yes at your own expense.",
+    "soothe": "Refusing is not aggression or betrayal. When you honestly say \"no\" to someone's request, you are actually saying <strong>\"yes\" to your sleep, your health, and genuine respect in your relationships</strong>. Mild guilt when practicing a new skill is normal and passes quickly.",
+    "why": "People-pleasing often develops as a safety strategy: it can feel like someone else's disappointment will shatter the bond. Yet chronic reluctant \"yeses\" build quiet resentment and lead to sudden blowups or emotional distance.",
+    "steps": [
+      "<strong>Buy a pause before answering:</strong> instead of an automatic \"yes, of course,\" say <em>\"Let me check my schedule and get back to you in an hour.\"</em>",
+      "<strong>The \"short and warm\" formula:</strong> a kind \"no\" doesn't require lengthy excuses (extra justifications sound like an invitation to debate).",
+      "<strong>Name your limit, not the other person's fault:</strong> \"I won't be able to take this on this week\" instead of \"you're always dumping everything on me.\"",
+      "<strong>Sit with the first moment of awkwardness:</strong> the other person is allowed to feel a little disappointed—your job isn't to rescue them from that feeling, just to stay steady.",
+      "<strong>Use the \"broken record\" under pressure:</strong> calmly, evenly repeat the same sentence without raising your voice."
+    ],
+    "techniques": [
+      {
+        "name": "DBT DEAR MAN (declining without breaking the bond)",
+        "desc": "Describe -> Express -> Assert -> Reinforce + Mindful (stay focused) + Appear confident + Negotiate.",
+        "src": "Marsha Linehan — DBT Skills Training"
+      },
+      {
+        "name": "The \"Broken Record\" Method (assertiveness)",
+        "desc": "Calmly repeating your boundary without arguing or over-explaining reduces manipulative pressure.",
+        "src": "Manuel Smith — When I Say No, I Feel Guilty"
+      },
+      {
+        "name": "Differentiation of Responsibility",
+        "desc": "You are responsible for being honest and respectful in tone; the other person is responsible for their reaction to your refusal.",
+        "src": "Cognitive Behavioral Therapy (CBT) / ACT"
+      }
+    ],
+    "script": "\"I care about supporting you, but right now I'm not able to take this on. We can revisit it next week or look for another option.\"",
+    "trap": "Don't invent elaborate excuses or apologize five times in a row—that weakens your boundary and invites harder pushing.",
+    "flag": "If saying no is regularly followed by intimidation, blackmail, financial or social control, or physical threats, this is no longer a boundary issue but a safety issue; reach out to professionals and support services."
+  },
+  {
+    "id": "burnout",
+    "cat": "life",
+    "tag": "Burnout",
+    "mod": "m4",
+    "readMin": "5 min",
+    "title": "Burnout and Loss of Meaning at Work",
+    "summary": "How to tell fatigue apart from burnout, rebuild real recovery, and avoid waiting until your body forces a shutdown.",
+    "soothe": "Burnout is not a sign that you've become \"lazy\" or \"lost your edge.\" It is the <strong>predictable result of prolonged effort without adequate recovery</strong> and without a sense of meaningful impact. You can recover from it—but not through one more heroic push.",
+    "why": "In ICD-11, burnout (`QD85`) is defined as an occupational phenomenon with three markers: energy depletion, increasing cynicism or mental distance from one's job, and reduced professional efficacy.",
+    "steps": [
+      "<strong>Plug the \"leaky buckets\":</strong> list the 3 biggest energy drains this week (unnecessary calls, late-night messages, other people's tasks) and cut at least one.",
+      "<strong>Psychological detachment after work (Sonnentag):</strong> create a clear end-of-day ritual (close the laptop -> change clothes -> step outside for 10 minutes, no work chats).",
+      "<strong>Separate \"self\" from \"job title\":</strong> you are not equal to your daily output. Bring back 1 activity per week with no KPIs and no productivity goal.",
+      "<strong>Check your body and sleep:</strong> chronic sleep debt, iron or vitamin D deficiency, or hypothyroidism frequently masquerade as burnout.",
+      "<strong>Review the workload structurally:</strong> when conditions are objectively unsustainable, a single vacation won't fix the system—you need a conversation about scope, boundaries, or changing roles."
+    ],
+    "techniques": [
+      {
+        "name": "4 Pillars of Recovery (Sonnentag & Fritz)",
+        "desc": "Psychological detachment from work, physical relaxation, small mastery hobbies, and a sense of control over your off-work time.",
+        "src": "Sonnentag & Fritz (2007), Recovery Experience Questionnaire"
+      },
+      {
+        "name": "Differentiating Burnout vs. Depression",
+        "desc": "Burnout is usually tied to work and eases with sustained rest; depression spans all areas of life (sleep, pleasure, self-worth).",
+        "src": "WHO ICD-11 QD85 vs 6A70"
+      },
+      {
+        "name": "Values Calibration (ACT)",
+        "desc": "Helps distinguish exhaustion from overload from exhaustion caused by meaningless tasks that conflict with your values.",
+        "src": "Steven Hayes — ACT"
+      }
+    ],
+    "script": "\"I'm depleted, not broken. This week my main KPI is restoring my sleep and dropping one unnecessary obligation—not squeezing even more out of myself.\"",
+    "trap": "Don't try to \"power through until vacation on coffee and energy drinks\"—keeping your sympathetic nervous system stuck in overdrive often leads to somatic crashes and heavy apathy on day one of rest.",
+    "flag": "If after 2–3 weeks of genuine rest you still feel empty, wake up early, lose pleasure in things you used to love, or have thoughts of hopelessness, see a psychiatrist or physician to rule out depression and medical causes."
+  },
+  {
+    "id": "jealousy",
+    "cat": "life",
+    "tag": "Jealousy",
+    "mod": "m2",
+    "readMin": "4 min",
+    "title": "Jealousy, Distrust, and the Fear of Losing Your Partner",
+    "summary": "How to stop checking the phone, separate attachment anxiety from facts, and speak calmly.",
+    "soothe": "Sharp jealousy can feel like a punch to the stomach—because beneath it isn't a \"bad personality,\" but the <strong>fear of losing someone vital and the vulnerability of attachment</strong>. You can ride out this wave without damaging the relationship through interrogation.",
+    "why": "With an anxious attachment style, any ambiguity (a late reply, a stray like) instantly activates an abandonment script. Checking the phone delivers a second of relief, yet locks in the cycle of distrust through negative reinforcement.",
+    "steps": [
+      "<strong>Pause before checking or accusing:</strong> when a spike hits, take 10 minutes with no texts and no scrolling through social media.",
+      "<strong>Separate fact from story:</strong> fact—\"replied after 3 hours\"; story—\"they've definitely fallen out of love / are cheating.\"",
+      "<strong>Name the vulnerable feeling beneath the anger:</strong> sharpness usually hides \"I'm scared of not being wanted\" and \"I'm missing closeness.\"",
+      "<strong>Ask for a clear action instead of control:</strong> \"I feel calmer when we agree to send a quick text if one of us is running late.\"",
+      "<strong>Step back from reassurance rituals:</strong> asking \"are you sure you love me?\" ten times a day doesn't heal anxiety—it deepens dependence on checking."
+    ],
+    "techniques": [
+      {
+        "name": "Attachment Theory (protest behavior)",
+        "desc": "Spotting automatic \"interrogate / check / stonewall\" reactions lets you replace them with a direct request for what you need.",
+        "src": "Bowlby & Ainsworth; Amir Levine"
+      },
+      {
+        "name": "Cognitive Reappraisal of Facts (CBT)",
+        "desc": "Testing alternative explanations reduces catastrophizing and brings you back into real contact.",
+        "src": "Aaron & Judith Beck — CBT"
+      },
+      {
+        "name": "Fear-Based \"I\"-Statement (NVC / Gottman)",
+        "desc": "Naming your own vulnerability invites care and support rather than defensiveness.",
+        "src": "Gottman; Marshall Rosenberg (NVC)"
+      }
+    ],
+    "script": "\"A wave of fear about losing you just came up—I don't want to accuse or control you. What would really help right now is a little warmth and a calm talk.\"",
+    "trap": "Don't snoop through private messages or set \"loyalty tests\"—that erodes trust even faster than jealousy itself and traps you in chronic surveillance.",
+    "flag": "If there is concrete evidence of deceit, lying, or gaslighting, or if controlling jealousy has disrupted your life for months, working with a couples or individual therapist can help."
+  },
+  {
+    "id": "breakup",
+    "cat": "life",
+    "tag": "Breakup",
+    "mod": "m3",
+    "readMin": "5 min",
+    "title": "Breakups and Obsessive Thoughts About an Ex",
+    "summary": "Why your brain aches like withdrawal, why a digital pause matters, and how to gradually come back to yourself.",
+    "soothe": "Physical pain in your chest, insomnia, and the urge to text at 2 a.m. are a <strong>normal neurochemical withdrawal after losing an attachment bond</strong>—not proof that you \"can't survive without them.\" The acute peak inevitably fades.",
+    "why": "Losing a partner activates the same brain regions involved in physical pain and reward withdrawal (dropping dopamine and oxytocin, spiking cortisol). Repeatedly checking old photos and chats restarts the dopamine anticipation loop.",
+    "steps": [
+      "<strong>A 30-day minimum digital \"quarantine\":</strong> mute or unfollow your ex on social media and archive shared photos (you don't have to delete them—just move them out of sight).",
+      "<strong>Cover the physical baseline:</strong> sleep, water, warm food, and contact with at least one real person every day.",
+      "<strong>Write an \"unsent letter\":</strong> pour out all the anger, tenderness, and unanswered questions on paper so your mind stops rehearsing the same conversation.",
+      "<strong>Reality list (undoing idealization):</strong> honestly write down 5 things that were painful or hard for you to tolerate in that relationship.",
+      "<strong>Reclaim one anchor point in your day:</strong> an activity, route, or hobby that has no connection to your ex."
+    ],
+    "techniques": [
+      {
+        "name": "Dual Process Model of Grief (Stroebe & Schut)",
+        "desc": "Healthy grieving oscillates between moments of sadness and moments of shifting attention to daily life, work, and restoration.",
+        "src": "Stroebe & Schut (1999), Dual Process Model"
+      },
+      {
+        "name": "Trigger Reduction (stimulus control)",
+        "desc": "Every story view extends the \"hope -> crash -> pain\" cycle. Reducing cues speeds up adaptation.",
+        "src": "CBT / behavioral relapse prevention"
+      },
+      {
+        "name": "Expressive Writing (Pennebaker)",
+        "desc": "Brief, structured writing about your feelings helps the brain process the experience into a coherent, completed story.",
+        "src": "James Pennebaker — Expressive Writing"
+      }
+    ],
+    "script": "\"It hurts because I'm capable of real attachment. I don't have to text today to make this pain stop—I'm just going to give myself one more day of quiet and care.\"",
+    "trap": "Don't chase a \"perfect closure talk\" to erase the pain—it usually reopens the wound. And avoid jumping into a rebound relationship during the first month solely to numb the emptiness.",
+    "flag": "If months later the pain still paralyzes daily life, you stop sleeping or eating, or suicidal thoughts appear, please reach out to a therapist, doctor, or crisis helpline."
+  },
+  {
+    "id": "health_anxiety",
+    "cat": "life",
+    "tag": "Health",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Health Anxiety and Compulsive Symptom Googling",
+    "summary": "How to break the loop of pulse-checking, body scanning, and searching terrifying diagnoses online.",
+    "soothe": "Wanting to look up a symptom makes total sense—you just want to know you're safe. The paradox is that <strong>the more often we check our bodies, the louder ordinary sensations become</strong>. Calm returns through trusting facts and placing a pause between checks.",
+    "why": "In health anxiety (cyberchondria), the brain scans the body like radar. Selective attention amplifies heartbeats, tingles, and twitches; online searches surface worst-case scenarios; repeated checking reinforces the belief \"I'm seriously ill.\"",
+    "steps": [
+      "<strong>The \"stop-Googling\" rule:</strong> agree not to search symptoms online—if something genuinely worries you, write the question down for a real doctor.",
+      "<strong>Cap body checks:</strong> instead of checking your pulse or temperature 15 times a day, limit it to at most once (unless a physician instructs otherwise).",
+      "<strong>Separate \"normal body noise\" from illness:</strong> a tired nervous system easily produces a lump in the throat, ringing ears, shallow breathing, and muscle twitches.",
+      "<strong>Postpone worry for a day:</strong> \"If this still scares me tomorrow at 2:00 p.m., then I'll decide whether to book an appointment.\"",
+      "<strong>Anchor to one doctor:</strong> complete an appropriate baseline checkup once rather than cycling through five identical tests for temporary reassurance."
+    ],
+    "techniques": [
+      {
+        "name": "Exposure and Response Prevention (ERP / CBT)",
+        "desc": "Gently stepping back from repeated Googling and body-checking teaches the brain to tolerate ordinary bodily uncertainty.",
+        "src": "Salkovskis & Warwick — CBT for Health Anxiety"
+      },
+      {
+        "name": "Selective Attention Model",
+        "desc": "The more closely you monitor your heartbeat or stomach, the more vividly you perceive normal physiological activity.",
+        "src": "CBT for Health Anxiety (NICE / StatPearls)"
+      },
+      {
+        "name": "Uncertainty Tolerance",
+        "desc": "No test can offer a 1000% lifetime guarantee—peace grows from sensible care paired with accepting everyday risk.",
+        "src": "ACT / CBT"
+      }
+    ],
+    "script": "\"My anxiety radar just turned on again. This body sensation feels unpleasant, not necessarily dangerous. I'm closing the search tab and letting myself live this hour in the real world.\"",
+    "trap": "Avoid asking loved ones ten times a day \"are you sure it's not a heart attack?\"—the relief lasts only minutes and strengthens the anxiety loop.",
+    "flag": "Genuine new red flags (severe chest pain, shortness of breath at rest, persistent high fever, bleeding, sudden limb weakness or slurred speech) always require prompt in-person medical evaluation—never dismiss everything as anxiety."
+  },
+  {
+    "id": "social_anxiety",
+    "cat": "life",
+    "tag": "Social",
+    "mod": "m1",
+    "readMin": "4 min",
+    "title": "Social Anxiety, Awkwardness, and Fear of Judgment",
+    "summary": "How to stop obsessing over \"what they'll think of me,\" shift attention outward, and feel steadier around people.",
+    "soothe": "You are almost certainly judging yourself ten times more harshly than anyone else is. Most people are preoccupied with themselves, their to-do lists, and how <em>they</em> come across—<strong>almost no one notices or remembers your pauses or slight blush</strong>.",
+    "why": "During social interaction, someone with social anxiety turns on an \"internal camera\" (self-focused attention) and constantly monitors their face and voice. That overloads working memory and creates the feeling of awkwardness even when nothing actually went wrong.",
+    "steps": [
+      "<strong>Turn the camera outward:</strong> during conversation, notice the other person's eye color, tone, and topic instead of \"what are my hands doing.\"",
+      "<strong>Drop \"safety behaviors\":</strong> try not to hide in your phone or rehearse every sentence beforehand—those habits keep fear alive.",
+      "<strong>The spotlight rule (Gilovich):</strong> remind yourself that people notice roughly 2–3 times fewer of your small slip-ups than it feels like.",
+      "<strong>Ask one simple open question:</strong> the easiest way to ease awkwardness is genuine curiosity (\"How was your week?\", \"What did you enjoy about it?\").",
+      "<strong>A gentle social ladder:</strong> smile at the cashier -> a brief comment to a neighbor -> a question in a group chat -> a 40-minute meetup."
+    ],
+    "techniques": [
+      {
+        "name": "Clark & Wells Model (shifting attention)",
+        "desc": "Moving focus from self-monitoring to the outside world noticeably lowers physical tension and makes speech flow more naturally.",
+        "src": "Clark & Wells (1995), Cognitive Model of Social Phobia"
+      },
+      {
+        "name": "The Spotlight Effect (Gilovich et al., 2000)",
+        "desc": "Classic experiments showed we dramatically overestimate how closely others track our mistakes and appearance.",
+        "src": "Gilovich, Medvec & Savitsky (2000), JPSP"
+      },
+      {
+        "name": "Behavioral Experiment",
+        "desc": "Intentionally allow a tiny \"imperfection\" (ask someone to repeat themselves, take a pause) and see firsthand that the world doesn't collapse.",
+        "src": "CBT for Social Anxiety"
+      }
+    ],
+    "script": "\"I don't need to be the life of the party or razor-sharp. It's enough to be a calm, real person who's interested in listening to someone else.\"",
+    "trap": "Don't dissect the conversation syllable by syllable before bed (\"why did I make that joke at 6:14 p.m.?\")—a late-night postmortem turns an ordinary moment into a frightening memory.",
+    "flag": "If fear of people leads to complete isolation, avoiding work or school, or panic when leaving home, a structured course of CBT for social anxiety with a therapist is the most effective path."
+  },
+  {
+    "id": "perfectionism",
+    "cat": "life",
+    "tag": "Perfectionism",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Perfectionism and \"All-or-Nothing\" Paralysis",
+    "summary": "How to allow yourself \"good enough,\" finish what you start, and stop postponing life until the ideal day.",
+    "soothe": "Perfectionism is rarely about arrogance—more often it hides the <strong>fear that imperfect work, and we ourselves, will be rejected</strong>. Yet a \"good enough\" finished step is always worth more than a brilliant draft that never leaves your head.",
+    "why": "Maladaptive perfectionism runs on black-and-white thinking (\"100% or 0%\"). The bar climbs so high that merely starting triggers anxiety and procrastination, while every real accomplishment still feels \"not enough.\"",
+    "steps": [
+      "<strong>The 70% rule (MVP version):</strong> deliberately submit or finish a draft at 70%—very often, that already solves the problem.",
+      "<strong>Time-box polishing:</strong> set a timer: \"25 minutes for edits—then I hit send.\"",
+      "<strong>Ask the price of perfection:</strong> what will going from 90% to 100% actually add, and how much sleep or nerve energy will it cost?",
+      "<strong>Separate output from self-worth:</strong> an imperfect slide deck means \"this chart could be clearer,\" not \"I'm a failure.\"",
+      "<strong>Small imperfection drills:</strong> send a slightly casual message, share a work-in-progress draft, or rest while items remain on your to-do list."
+    ],
+    "techniques": [
+      {
+        "name": "Cognitive Restructuring of \"All-or-Nothing\" Thinking",
+        "desc": "Shifting from binary \"perfect / failure\" to a 0–100% scale restores realism and satisfaction in finished work.",
+        "src": "Shafran, Egan & Wade — Overcoming Perfectionism (CBT)"
+      },
+      {
+        "name": "The \"Good Enough\" Principle (satisficing)",
+        "desc": "Schwartz's research shows people who choose \"good enough\" options tend to be calmer and happier than maximizers.",
+        "src": "Barry Schwartz — The Paradox of Choice"
+      },
+      {
+        "name": "Behavioral Experiment (time-boxing)",
+        "desc": "Test it in reality: does anyone actually punish you for delivering solid 80%-quality work?",
+        "src": "CBT for Perfectionism"
+      }
+    ],
+    "script": "\"75% done and out in the world beats flawless in my head and never finished. This version is good enough to move forward.\"",
+    "trap": "Stop labeling perfectionism as \"my secret strength\"—clinically, rigid perfectionism sharply raises the risk of burnout, anxiety, and depression.",
+    "flag": "If chasing perfection costs you sleep, harms your health (including rigid food or exercise rules), or completely paralyzes your work, consider working with a therapist (CBT/ACT)."
+  },
+  {
+    "id": "body_image",
+    "cat": "life",
+    "tag": "Body Image",
+    "mod": "m5",
+    "readMin": "4 min",
+    "title": "Body Shame and Exhaustion From Appearance Scrutiny",
+    "summary": "Shifting from war with the mirror toward body neutrality, respect, and gentle care.",
+    "soothe": "You don't have to wake up every morning \"madly in love with every fold\"—that leap often feels fake. It's far more honest and calming to start with <strong>body neutrality: this is my living body, it carries me through life, and it doesn't owe the world decoration</strong>.",
+    "why": "Social media and algorithms constantly pit an ordinary, living body against filtered, frozen frames. Frequent mirror checking (body checking) and harsh dieting only heighten fixation and shame.",
+    "steps": [
+      "<strong>Curate your feed:</strong> unfollow for a month any accounts that leave you feeling ashamed or desperate to \"fix\" yourself.",
+      "<strong>Interrupt constant body scanning:</strong> drop the habit of weighing yourself or inspecting flaws repeatedly throughout the day.",
+      "<strong>Swap evaluation for function:</strong> instead of \"bad legs / stomach,\" try \"my legs got me home; my body breathes, hugs, and feels warmth.\"",
+      "<strong>Dress the body you have today:</strong> tight \"goal-weight clothes\" hanging in the closet act as a daily trigger for shame.",
+      "<strong>Care instead of punishment:</strong> choose movement and food for energy and enjoyment, not to \"earn\" or \"burn off\" what you ate."
+    ],
+    "techniques": [
+      {
+        "name": "Body Neutrality",
+        "desc": "A grounded alternative to toxic positivity: attention shifts from *how* the body looks to *what* it lets you experience.",
+        "src": "Body image psychology reviews (Tylka & Wood-Barcalow)"
+      },
+      {
+        "name": "Reducing Body Checking",
+        "desc": "Cutting back on mirror time and photo comparisons noticeably lowers anxious preoccupation with appearance.",
+        "src": "CBT-E (Fairburn)"
+      },
+      {
+        "name": "Body Self-Compassion (Neff)",
+        "desc": "Kindness toward imperfection lowers the risk of diet rebound cycles and chronic shame.",
+        "src": "Kristin Neff; positive body image reviews"
+      }
+    ],
+    "script": "\"My body isn't an exam or a storefront window. I don't need to change it today to deserve respect, comfortable clothes, or joy.\"",
+    "trap": "Don't postpone joy, vacations, photos, or intimacy until \"after I lose 10 pounds / fix this\"—your life is happening in your body right now.",
+    "flag": "If thoughts about weight or shape consume hours each day, or involve severe restriction, purging, bingeing, or panic in front of the mirror, please reach out to an eating disorder specialist (CBT-E) or psychiatrist."
+  },
+  {
+    "id": "consent_talk",
+    "cat": "sex",
+    "tag": "Couple Talk",
+    "mod": "m6",
+    "readMin": "4 min",
+    "title": "How to Talk About Desires, Fantasies, and Boundaries in Bed",
+    "summary": "A gentle conversation outside the bedroom, the \"traffic light\" approach, and easing the fear of offending your partner.",
+    "soothe": "Even loving partners can't read minds. Talking about your preferences and your \"no\" is <strong>not an awkward demand—it's the shortest path to both of you feeling genuinely safe and good</strong>.",
+    "why": "Silence in the bedroom comes from fearing you'll seem \"weird\" or \"clumsy.\" Both partners end up guessing, frustration builds, and desire dips. A calm conversation in the daytime with clothes on dramatically lowers vulnerability.",
+    "steps": [
+      "<strong>Talk outside conflict or undressing:</strong> pick a walk or a quiet evening when neither of you is tense or expecting an immediate test.",
+      "<strong>Start with what already feels good:</strong> \"I feel so close when you...\"—appreciation lowers defensiveness right away.",
+      "<strong>Use a \"Yes / Maybe / No\" list:</strong> each partner fills it out separately so it's easy to spot overlaps with zero pressure.",
+      "<strong>Specifics beat hints:</strong> \"A little slower and lighter\" or \"I love when you kiss my neck first\" works far better than \"just make it good.\"",
+      "<strong>Protect the right to pause:</strong> agreeing that \"either of us can stop at any moment without hurt feelings\" remarkably deepens relaxation and desire."
+    ],
+    "techniques": [
+      {
+        "name": "\"Yes / Maybe / No\" Map",
+        "desc": "A playful, structured way to explore desires and boundaries without fear of rejection or awkward improvisation.",
+        "src": "Clinical sex therapy / PLISSIT model"
+      },
+      {
+        "name": "Positive Feedback (Sensate Focus)",
+        "desc": "Instead of \"you're doing it wrong,\" calmly guide a hand, pace, or pressure with \"let's try it like this.\"",
+        "src": "Weiner & Avery-Clark (2014/2017)"
+      },
+      {
+        "name": "Active Consent (enthusiasm and comfort)",
+        "desc": "Healthy consent can be withdrawn at any point—it's the foundation of emotional safety and trust between partners.",
+        "src": "WHO (sexual health standards)"
+      }
+    ],
+    "script": "\"I really value our closeness, and I'd love for it to feel even warmer for both of us. Sometime soon, could we calmly talk about what each of us enjoys most and what we'd rather skip?\"",
+    "trap": "Don't stay silent or fake pleasure \"just not to upset them\"—your partner will keep repeating what doesn't work for you, and distance will quietly grow.",
+    "flag": "If a partner ignores \"stop,\" shames you, or pushes for consent through guilt or anger, that is a violation of safety and boundaries; seek support from a qualified specialist."
+  },
+  {
+    "id": "body_shame_sex",
+    "cat": "sex",
+    "tag": "Body Shame in Sex",
+    "mod": "m6",
+    "readMin": "4 min",
+    "title": "Body Shame During Intimacy (Spectatoring)",
+    "summary": "How to stop watching yourself \"from the ceiling\" and return from thoughts about angles to live physical sensation.",
+    "soothe": "In moments of intimacy, your partner is almost never grading you like a beauty-pageant judge—they're absorbed in <strong>your warmth, scent, touch, and pleasure right beside them</strong>. Worrying about angles steals the sensations from you, not them.",
+    "why": "Masters and Johnson called this <em>spectatoring</em>: you \"leave\" your body and watch yourself through a critical outside lens. Mental bandwidth drains into evaluating your appearance, causing arousal and orgasm to drop sharply (high SIS1).",
+    "steps": [
+      "<strong>Lower the starting load of the environment:</strong> soft warm light, comfortable temperature, music—give yourself conditions where relaxing feels easy.",
+      "<strong>Drop the self-inspection:</strong> when \"how do I look right now?\" pops up, gently redirect focus to 1 concrete sensation (a warm palm, fabric, your partner's breathing).",
+      "<strong>Use small bridges instead of forcing full nudity immediately:</strong> keeping a shirt on or dimming the lights isn't \"defeat\"—it's a practical bridge to comfort.",
+      "<strong>Shift focus to touch (Sensate Focus 1):</strong> closing your eyes for 5 minutes helps move your brain out of the \"overhead camera\" and back into your skin.",
+      "<strong>Agree on grounding words of warmth:</strong> an honest \"I love feeling you close\" steadies you far better than vague compliments."
+    ],
+    "techniques": [
+      {
+        "name": "Decentering From Spectatoring (Masters & Johnson)",
+        "desc": "Returning attention from external appearance (\"how do I look?\") to sensory experience (\"what do I feel right now?\") reduces SIS1.",
+        "src": "Masters & Johnson; Weiner & Avery-Clark"
+      },
+      {
+        "name": "Breath & Sensory Anchoring (Mindfulness)",
+        "desc": "Briefly tuning into temperature, texture, and breath rhythm reconnects you with your body in seconds.",
+        "src": "Lori Brotto — Mindfulness-Based Sex Therapy"
+      },
+      {
+        "name": "Gradual Reduction of Avoidance",
+        "desc": "Small steps of comfort (dim light -> longer holding -> greater openness) ease body shame far more sustainably than forcing yourself.",
+        "src": "CBT / Sex Therapy"
+      }
+    ],
+    "script": "\"Sometimes I get self-conscious about my body and zone out of the moment. Soft lighting and just feeling your hands and breathing help me stay present.\"",
+    "trap": "Don't avoid intimacy for years while waiting for a \"perfect body\"—shame rarely disappears with weight loss; it heals through safe, lived experience.",
+    "flag": "If body shame is so intense that it triggers panic attacks, disgust, dissociation, or a complete shutdown around touch, gentle work with a therapist (CBT/ACT/sex therapy) can make a real difference."
+  },
+  {
+    "id": "crisis_blackout",
+    "cat": "crisis",
+    "tag": "Blackout / Daily Life",
+    "mod": "m2",
+    "readMin": "4 min",
+    "title": "Blackouts, Lost Signal, Water, or Heating",
+    "summary": "Practical and emotional grounding when everyday comfort suddenly vanishes and anxiety surges.",
+    "soothe": "When the lights go out, the internet drops, or the room turns cold, anxiety spikes instantly because <strong>familiar anchors of stability disappear</strong>. You don't need to maintain your usual pace—just calmly switch your home into autonomous mode.",
+    "why": "Darkness, cold, and lost connectivity amplify isolation and helplessness (the feeling of being cut off from the world). A short list of concrete physical steps reduces uncertainty and restores a sense of footing fast.",
+    "steps": [
+      "<strong>Practical safety first:</strong> unplug sensitive electronics (against surges when power returns), use flashlights/power banks instead of open candles (or never leave candles unattended), and set up one warm corner.",
+      "<strong>Offline basics:</strong> keep a charged power bank, some drinking water, essential medications, and key contacts/addresses written <em>on paper</em>.",
+      "<strong>A warm point of light and sound:</strong> one soft warm lantern plus a familiar offline podcast, playlist, or paper book noticeably reduces the oppressiveness of darkness.",
+      "<strong>Conserve body heat:</strong> layer up (thermal base -> fleece -> blanket), use a hot water bottle, and close unused doors to hold warmth in one smaller room.",
+      "<strong>Scheduled check-ins instead of constant checking:</strong> agree with loved ones on a simple rule (\"we text once every 4 hours when signal is back\") so you don't spiral."
+    ],
+    "techniques": [
+      {
+        "name": "Grounding Through Concrete Action (Hobfoll — Efficacy)",
+        "desc": "Filling a thermos, setting out a flashlight and warm socks—simple physical tasks sharply reduce helplessness.",
+        "src": "Hobfoll et al. (2007), Five Essential Elements"
+      },
+      {
+        "name": "Energy-Saving Mode (WHO PFA)",
+        "desc": "During outages, lowering non-essential demands helps preserve sleep, warmth, and phone battery.",
+        "src": "WHO (2011), Psychological First Aid"
+      },
+      {
+        "name": "Predictability Anchor",
+        "desc": "A repeated evening ritual (tea from a thermos, lantern, board game or book) recreates a feeling of home even without power.",
+        "src": "Crisis resilience practices / IASC"
+      }
+    ],
+    "script": "\"The power is out and it's exhausting, yet we're ready for the next few hours. Let's get warmth, water, and light set up in one corner—everything else can wait until it's back.\"",
+    "trap": "Don't burn the last 20% of your phone battery endlessly refreshing chats asking \"when is the power back?\"—save connectivity for emergencies.",
+    "flag": "In cases of dangerous hypothermia, carbon monoxide poisoning (headache, nausea, drowsiness from a generator or stove), severe water shortage, or missing critical medications, contact emergency services immediately (101/103/112, or your local emergency number) or official aid points."
+  },
+  {
+    "id": "crisis_news",
+    "cat": "crisis",
+    "tag": "News / Stress",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Media Trauma, Doomscrolling, and Grief Overload",
+    "summary": "How to avoid drowning in an endless stream of distressing news without losing your humanity or grip on reality.",
+    "soothe": "Hurting over grim images and other people's tragedies is a sign of living empathy. Still, <strong>endlessly watching suffering doesn't rescue anyone or make you a better person—it only drains the nervous system you need for real life</strong>.",
+    "why": "Research (Holman et al., PNAS) shows that repeated exposure to graphic news of disasters and war can trigger acute stress symptoms comparable to being there directly—the brain struggles to distinguish video on a screen from a threat in the room.",
+    "steps": [
+      "<strong>2–3 short windows instead of an endless feed:</strong> check verified text summaries (for example, 10:00 a.m. and 6:00 p.m. for 10 minutes), not every 5 minutes.",
+      "<strong>Skip videos and graphic photos:</strong> text delivers the facts without hitting your nervous system with repeated sensory shock.",
+      "<strong>Mute news push notifications:</strong> keep only official air-raid or emergency alerts turned on.",
+      "<strong>Zero news for an hour before bed:</strong> an anxious stream fractures deep sleep, cutting into your resilience the next morning.",
+      "<strong>Swap helpless scrolling for 1 small action:</strong> check in on a loved one, contribute something manageable, or tidy the space around you."
+    ],
+    "techniques": [
+      {
+        "name": "Limiting Secondary Media Trauma (Holman et al.)",
+        "desc": "Cutting daily hours of news exposure directly lowers acute stress and anxiety levels.",
+        "src": "Holman, Garfin & Silver (2014), PNAS"
+      },
+      {
+        "name": "Attention Hygiene (environmental friction)",
+        "desc": "Removing intense news apps from your phone's home screen works far better than relying on willpower late at night.",
+        "src": "James Clear / CBT stimulus control"
+      },
+      {
+        "name": "Action Over Helpless Empathy",
+        "desc": "Channeling overwhelming empathic pain into one concrete, sustainable contribution protects against compassion fatigue.",
+        "src": "Compassion fatigue reviews / Hobfoll et al. (2007)"
+      }
+    ],
+    "script": "\"I stay informed just enough to make decisions and help—I don't have to watch every horrifying clip to stay a caring human being.\"",
+    "trap": "Don't shame yourself for closing the feed and going to sleep: being burnt out and terrified around the clock saves no one.",
+    "flag": "If intrusive news images haunt your sleep or trigger panic, numbness, or pervasive hopelessness for weeks, take a strict news break and reach out to a therapist."
   }
 ]
