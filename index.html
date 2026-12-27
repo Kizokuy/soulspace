@@ -1412,24 +1412,33 @@
       opacity: 0.86;
     }
     .pacer-art .p-petal {
-      fill: rgba(54, 108, 80, 0.14);
-      stroke: rgba(34, 78, 56, 0.62);
-      stroke-width: 1.35;
+      fill: rgba(58, 114, 84, 0.24);
+      stroke: rgba(44, 88, 64, 0.22);
+      stroke-width: 0.7;
       stroke-linecap: round;
       stroke-linejoin: round;
     }
     body.dark .pacer-art .p-petal {
-      fill: rgba(110, 180, 138, 0.12);
-      stroke: rgba(170, 212, 184, 0.58);
+      fill: rgba(122, 184, 146, 0.22);
+      stroke: rgba(176, 214, 188, 0.20);
+    }
+    .pacer-art .p-petal-alt {
+      fill: rgba(206, 162, 74, 0.22);
+      stroke: rgba(168, 128, 48, 0.22);
+      stroke-width: 0.65;
+    }
+    body.dark .pacer-art .p-petal-alt {
+      fill: rgba(223, 176, 87, 0.20);
+      stroke: rgba(232, 194, 116, 0.20);
     }
     .pacer-art .p-vein {
       fill: none;
-      stroke: rgba(34, 78, 56, 0.34);
-      stroke-width: 0.9;
+      stroke: rgba(44, 88, 64, 0.18);
+      stroke-width: 0.6;
       stroke-linecap: round;
     }
     body.dark .pacer-art .p-vein {
-      stroke: rgba(170, 212, 184, 0.30);
+      stroke: rgba(180, 216, 190, 0.16);
     }
     .pacer-art .p-ring-gold {
       fill: none;
@@ -5396,40 +5405,77 @@
     let pacerTimers = [];
     let pacerAudio = null;
 
-    function startPacerAudio() {
+    function startPacerAudio(playConfirmChime) {
       try {
         const AC = window.AudioContext || window.webkitAudioContext;
         if (!AC) return null;
         if (!pacerAudio) {
           const ctx = new AC();
+          // Set iOS audio session to playback when supported so sound plays gently even on silent switch
+          try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {}
           const master = ctx.createGain();
           master.gain.value = 0.0001;
           const filter = ctx.createBiquadFilter();
           filter.type = "lowpass";
-          filter.frequency.value = 340;
-          filter.Q.value = 0.8;
+          filter.frequency.value = 980;
+          filter.Q.value = 0.65;
           filter.connect(master);
           master.connect(ctx.destination);
-          // Warm Fmaj9 forest ambient pad
-          const freqs = [174.61, 220.0, 261.63, 329.63];
-          const oscs = freqs.map((f, idx) => {
+          // Warm audible Cmaj9 / Am9 ambient pad tuned for both phone speakers & headphones
+          const notes = [
+            { f: 220.00, g: 0.14, t: "sine" },
+            { f: 261.63, g: 0.13, t: "triangle" },
+            { f: 329.63, g: 0.12, t: "sine" },
+            { f: 392.00, g: 0.09, t: "triangle" },
+            { f: 493.88, g: 0.045, t: "sine" }
+          ];
+          const oscs = notes.map((n, idx) => {
             const o = ctx.createOscillator();
             const g = ctx.createGain();
-            o.type = idx === 0 ? "sine" : "triangle";
-            o.frequency.value = f;
-            o.detune.value = (idx - 1.5) * 3.5;
-            g.gain.value = idx === 0 ? 0.16 : 0.055;
+            o.type = n.t;
+            o.frequency.value = n.f;
+            o.detune.value = (idx - 2) * 3.0;
+            g.gain.value = n.g;
             o.connect(g);
             g.connect(filter);
             o.start();
             return o;
           });
-          pacerAudio = { ctx, master, filter, oscs };
+          // Subtle slow breath LFO for gentle organic warmth
+          const lfo = ctx.createOscillator();
+          const lfoGain = ctx.createGain();
+          lfo.frequency.value = 0.12;
+          lfoGain.gain.value = 110;
+          lfo.connect(lfoGain);
+          lfoGain.connect(filter.frequency);
+          lfo.start();
+          pacerAudio = { ctx, master, filter, oscs, lfo };
         }
-        if (pacerAudio.ctx.state === "suspended") pacerAudio.ctx.resume();
-        const now = pacerAudio.ctx.currentTime;
-        pacerAudio.master.gain.cancelScheduledValues(now);
-        pacerAudio.master.gain.setTargetAtTime(0.24, now, 0.45);
+        const runFade = () => {
+          const now = pacerAudio.ctx.currentTime;
+          pacerAudio.master.gain.cancelScheduledValues(now);
+          pacerAudio.master.gain.setValueAtTime(Math.max(0.0001, pacerAudio.master.gain.value), now);
+          pacerAudio.master.gain.linearRampToValueAtTime(0.42, now + 0.35);
+          pacerAudio.filter.frequency.cancelScheduledValues(now);
+          pacerAudio.filter.frequency.setTargetAtTime(980, now, 0.3);
+          if (playConfirmChime) {
+            const co = pacerAudio.ctx.createOscillator();
+            const cg = pacerAudio.ctx.createGain();
+            co.type = "sine";
+            co.frequency.setValueAtTime(523.25, now);
+            cg.gain.setValueAtTime(0.0001, now);
+            cg.gain.linearRampToValueAtTime(0.14, now + 0.03);
+            cg.gain.exponentialRampToValueAtTime(0.0001, now + 1.4);
+            co.connect(cg);
+            cg.connect(pacerAudio.master);
+            co.start(now);
+            co.stop(now + 1.45);
+          }
+        };
+        if (pacerAudio.ctx.state === "suspended") {
+          pacerAudio.ctx.resume().then(runFade).catch(runFade);
+        }
+        runFade();
         return pacerAudio;
       } catch (e) { return null; }
     }
@@ -5590,7 +5636,7 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.4.2)",
+        aboutLogSum: "История изменений (v3.4.3)",
         aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)"
       },
       uk: {
@@ -5678,7 +5724,7 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.4.2)",
+        aboutLogSum: "Історія змін (v3.4.3)",
         aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)"
       },
       en: {
@@ -5766,7 +5812,7 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.4.2)",
+        aboutLogSum: "Changelog (v3.4.3)",
         aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)"
       },
       ko: {
@@ -5854,7 +5900,7 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.4.2)",
+        aboutLogSum: "변경 이력 (v3.4.3)",
         aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)"
       },
       fr: {
@@ -5942,7 +5988,7 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.4.2)",
+        aboutLogSum: "Historique des versions (v3.4.3)",
         aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)"
       }
     };
@@ -6022,36 +6068,32 @@
             <div class="pacer-stage">
               <div class="pacer-circle-wrap">
                 <svg class="pacer-svg" viewBox="0 0 140 140" aria-hidden="true">
-                  <!-- Imperfect hand-sketched outer orbit -->
-                  <path d="M71 7 C104 6 131 32 133 67 C134 103 107 132 72 133 C34 134 8 107 7 71 C6 38 32 10 66 7" fill="none" stroke="rgba(184,135,44,0.34)" stroke-width="1.05" stroke-linecap="round" stroke-dasharray="3 6 1 5"/>
-                  <g class="pacer-art" id="pacerArt">
-                    <!-- Hand-drawn dashed gold ring -->
-                    <path class="p-ring-gold" d="M68 15 C99 13 125 38 126 70 C127 101 101 124 70 125 C38 126 14 100 15 68 C16 39 39 17 65 15"/>
-                    <!-- 8 unique hand-drawn asymmetric petals with delicate ink veins -->
+                  <defs>
+                    <filter id="ssPastel" x="-15%" y="-15%" width="130%" height="130%">
+                      <feTurbulence type="fractalNoise" baseFrequency="0.16" numOctaves="2" seed="7" result="n"/>
+                      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+                      <feGaussianBlur in="d" stdDeviation="0.55"/>
+                    </filter>
+                  </defs>
+                  <g class="pacer-art" id="pacerArt" filter="url(#ssPastel)">
+                    <!-- Soft pastel chalk halo wash -->
+                    <circle cx="70" cy="70" r="56" fill="rgba(184,135,44,0.09)"/>
+                    <path class="p-ring-gold" d="M68 15 C99 13 125 38 126 70 C127 101 101 124 70 125 C38 126 14 100 15 68 C16 39 39 17 65 15" stroke-width="0.9"/>
+                    <!-- Soft hand-painted oil-pastel petals alternating sage & warm honey -->
                     <g>
-                      <path class="p-petal" d="M69 52 C58 38 56 22 68 12 C81 21 80 39 71 52 Z"/>
-                      <path class="p-vein" d="M69 49 Q68 32 68 18"/>
-                      <path class="p-petal" d="M81 56 C86 38 99 27 111 29 C112 43 99 57 83 60 Z"/>
-                      <path class="p-vein" d="M84 57 Q97 44 107 33"/>
-                      <path class="p-petal" d="M88 68 C102 58 119 60 127 72 C117 83 101 82 88 73 Z"/>
-                      <path class="p-vein" d="M91 71 Q108 71 121 72"/>
-                      <path class="p-petal" d="M83 82 C98 88 109 101 106 112 C93 111 81 98 79 84 Z"/>
-                      <path class="p-vein" d="M83 86 Q95 98 103 108"/>
-                      <path class="p-petal" d="M72 88 C81 104 79 119 68 128 C57 118 59 101 68 88 Z"/>
-                      <path class="p-vein" d="M70 91 Q69 109 68 122"/>
-                      <path class="p-petal" d="M58 84 C52 100 39 112 28 108 C28 95 40 83 56 80 Z"/>
-                      <path class="p-vein" d="M55 84 Q42 96 33 104"/>
-                      <path class="p-petal" d="M51 73 C36 80 20 79 13 67 C22 57 38 59 52 67 Z"/>
-                      <path class="p-vein" d="M48 70 Q32 70 19 67"/>
-                      <path class="p-petal" d="M56 59 C41 53 31 40 34 29 C46 31 58 43 60 57 Z"/>
-                      <path class="p-vein" d="M56 56 Q45 43 37 34"/>
+                      <path class="p-petal" d="M69 52 C56 38 55 20 68 11 C82 20 81 38 71 52 Z"/>
+                      <path class="p-petal-alt" d="M81 56 C86 38 99 26 112 28 C113 43 99 57 83 60 Z"/>
+                      <path class="p-petal" d="M88 68 C103 57 120 60 128 72 C117 84 101 82 88 73 Z"/>
+                      <path class="p-petal-alt" d="M83 82 C98 88 109 101 106 113 C92 112 80 98 79 84 Z"/>
+                      <path class="p-petal" d="M72 88 C82 104 79 120 68 128 C56 118 58 101 68 88 Z"/>
+                      <path class="p-petal-alt" d="M58 84 C52 101 39 112 27 108 C27 94 40 82 56 80 Z"/>
+                      <path class="p-petal" d="M51 73 C35 80 19 79 12 67 C22 56 38 58 52 67 Z"/>
+                      <path class="p-petal-alt" d="M56 59 C40 53 30 39 33 28 C46 30 58 43 60 57 Z"/>
                     </g>
-                    <!-- Tiny stray hand-inked dots -->
-                    <circle cx="94" cy="24" r="1.4" fill="rgba(184,135,44,0.58)"/>
-                    <circle cx="42" cy="117" r="1.3" fill="rgba(184,135,44,0.52)"/>
-                    <circle cx="24" cy="48" r="1.1" fill="rgba(54,108,80,0.48)"/>
-                    <!-- Soft slightly imperfect inner circle -->
-                    <path class="p-ring-inner" d="M69 42 C85 41 98 54 98 70 C99 86 85 98 70 98 C54 99 42 86 42 70 C42 54 53 43 67 42 Z"/>
+                    <!-- Second delicate feather layer tilted slightly -->
+                    <path class="p-vein" d="M69 49 Q67 32 68 19 M84 57 Q97 44 106 34 M91 71 Q108 71 120 72 M83 86 Q95 98 102 107 M70 91 Q69 108 68 121 M55 84 Q42 95 33 103 M48 70 Q32 70 19 67 M56 56 Q45 43 37 34"/>
+                    <!-- Powdery cream-sage center dab -->
+                    <path class="p-ring-inner" d="M69 42 C85 41 98 54 98 70 C99 86 85 98 70 98 C54 99 42 86 42 70 C42 54 53 43 67 42 Z" stroke-width="0.6"/>
                   </g>
                 </svg>
                 <div class="pacer-circle idle" id="pacerCircle">${pacerMode === "sigh" ? "Sigh" : "4–6"}</div>
@@ -6163,17 +6205,17 @@
         if (!running) return;
         while (pacerTimers.length) clearTimeout(pacerTimers.pop());
         if (pacerMode === "sigh") {
-          runPhase("inhale", tx("pacerIn"), 2500, [22], 329.63, 760);
+          runPhase("inhale", tx("pacerIn"), 2500, [22], 523.25, 1380);
           pacerTimers.push(setTimeout(() => {
-            runPhase("topup", tx("pacerHoldIn"), 1000, [16, 45, 16], 392.0, 960);
+            runPhase("topup", tx("pacerHoldIn"), 1000, [16, 45, 16], 587.33, 1620);
           }, 2500));
           pacerTimers.push(setTimeout(() => {
-            runPhase("exhale", tx("pacerOut"), 6500, [38], 261.63, 280);
+            runPhase("exhale", tx("pacerOut"), 6500, [38], 392.00, 620);
           }, 3500));
         } else {
-          runPhase("inhale", tx("pacerIn4"), 4000, [22], 329.63, 780);
+          runPhase("inhale", tx("pacerIn4"), 4000, [22], 523.25, 1420);
           pacerTimers.push(setTimeout(() => {
-            runPhase("exhale", tx("pacerOut6"), 6000, [38], 261.63, 280);
+            runPhase("exhale", tx("pacerOut6"), 6000, [38], 392.00, 620);
           }, 4000));
         }
       };
@@ -6183,7 +6225,7 @@
         saveState();
         soundBtn.classList.toggle("pacer-pill-on", !!state.pacerSound);
         soundBtn.textContent = state.pacerSound ? tx("pacerSoundOn") : tx("pacerSoundOff");
-        if (state.pacerSound) startPacerAudio();
+        if (state.pacerSound) startPacerAudio(true);
         else stopPacerAudio();
       });
 
@@ -6250,7 +6292,7 @@
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.4.2 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.4.3 · 27.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -6273,13 +6315,14 @@
           </div>
 
           <div class="theory-block" style="margin-top:12px;">
-            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.4.2:</strong> звук теперь играет непрерывно, как только включён (даже без запуска таймера дыхания и при переходе по страницам); цветок дыхания перерисован вручную — живые асимметричные лепестки с прожилками и неровным карандашно-тушевым контуром.</p>
+            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.4.3:</strong> исправлена громкость и мгновенный запуск фонового звука на iPhone (слышимый тёплый аккорд <code>Cmaj9/Am9</code> с мягким колокольчиком-подтверждением сразу по нажатию «Звук: вкл» даже без старта таймера + режим <code>playback</code>); цветок переведён в мягкую пастельную технику с эффектом мелка (без толстых линий).</p>
           </div>
 
           <details class="about-details">
             <summary>${tx("aboutLogSum")} — прошлые обновления</summary>
             <div class="about-details-body about-history-scroll">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.4.2</strong> — непрерывный звук при включении и асимметричный цветок.</li>
                 <li><strong>v3.4.1</strong> — плоская ботаническая розетка вместо 3D-шара.</li>
                 <li><strong>v3.4.0</strong> — переработан дыхательный тренажёр: центровка, отсчёт секунд, точные тайминги, вибрация и офлайн-эмбиент (Web Audio API).</li>
                 <li><strong>v3.3.4</strong> — градиент и зерно в шапке, мягкие тонированные карточки модулей без полосок сверху.</li>
