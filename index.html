@@ -8,9 +8,12 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="ПсихоАтлас" />
-  <link rel="manifest" href="./manifest.webmanifest" />
-  <link rel="icon" href="./icon.svg?v=230" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="./icon.svg?v=230" />
+  <link rel="manifest" href="./manifest.webmanifest?v=240" />
+  <link rel="icon" href="./icon.svg?v=240" type="image/svg+xml" />
+  <link rel="icon" href="./favicon-32.png?v=240" sizes="32x32" type="image/png" />
+  <link rel="icon" href="./icon-192.png?v=240" sizes="192x192" type="image/png" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=240" sizes="180x180" />
+  <link rel="apple-touch-icon-precomposed" href="./apple-touch-icon.png?v=240" />
   <title>ПсихоАтлас — Психология, психотерапия и сексология</title>
   <style>
     :root {
@@ -1529,13 +1532,95 @@
       line-height: 1.6;
       margin-top: 9px;
     }
+
+    /* === Lightweight Apple Health / Liquid Glass Polish (preserving comfortable font sizes) === */
+    body {
+      background:
+        radial-gradient(ellipse 75% 50% at 12% 0%, rgba(56, 189, 248, 0.14), transparent 60%),
+        radial-gradient(ellipse 68% 48% at 92% 10%, rgba(16, 185, 129, 0.12), transparent 58%),
+        radial-gradient(ellipse 60% 45% at 50% 100%, rgba(99, 102, 241, 0.09), transparent 60%),
+        #f2f5fa;
+      background-attachment: fixed;
+    }
+    body.dark {
+      background:
+        radial-gradient(ellipse 70% 50% at 12% 0%, rgba(37, 99, 235, 0.18), transparent 60%),
+        radial-gradient(ellipse 62% 48% at 92% 10%, rgba(16, 185, 129, 0.13), transparent 58%),
+        radial-gradient(ellipse 58% 45% at 50% 100%, rgba(99, 102, 241, 0.11), transparent 60%),
+        #070b14;
+      background-attachment: fixed;
+    }
+    header.app-header {
+      background: rgba(248, 250, 255, 0.72);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    body.dark header.app-header {
+      background: rgba(11, 17, 30, 0.72);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
+    }
+    .card, nav.sidebar {
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.74);
+      backdrop-filter: blur(22px) saturate(175%);
+      -webkit-backdrop-filter: blur(22px) saturate(175%);
+      border: 1px solid rgba(255, 255, 255, 0.82);
+      box-shadow:
+        0 10px 30px rgba(15, 23, 42, 0.055),
+        0 1px 0 rgba(255, 255, 255, 0.90) inset;
+    }
+    body.dark .card, body.dark nav.sidebar {
+      background: rgba(19, 27, 43, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.34),
+        0 1px 0 rgba(255, 255, 255, 0.09) inset;
+    }
+    .stat-tile, .mod-card, .pb-section, .glossary-card {
+      border-radius: 18px;
+      border: 1px solid rgba(15, 23, 42, 0.07);
+      box-shadow:
+        0 4px 16px rgba(15, 23, 42, 0.045),
+        0 1px 0 rgba(255, 255, 255, 0.78) inset;
+    }
+    body.dark .stat-tile, body.dark .mod-card, body.dark .pb-section, body.dark .glossary-card {
+      border-color: rgba(255, 255, 255, 0.08);
+      box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.25),
+        0 1px 0 rgba(255, 255, 255, 0.06) inset;
+    }
+    .segmented-tabs {
+      border-radius: 999px;
+      padding: 4px;
+      background: rgba(255, 255, 255, 0.62);
+      backdrop-filter: blur(18px) saturate(165%);
+      -webkit-backdrop-filter: blur(18px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05) inset;
+    }
+    body.dark .segmented-tabs {
+      background: rgba(20, 29, 46, 0.68);
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    .seg-tab { border-radius: 999px; }
+    .btab { border-radius: 999px; }
+    .hero-cta-primary, .hero-cta-ghost { border-radius: 999px; }
+    .mod-card, .pb-card { transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease; }
+    .mod-card:active, .pb-card:active, .btn:active { transform: scale(0.985); }
+    @media (max-width: 900px) {
+      .card { border-radius: 20px; }
+      body, body.dark { background-attachment: scroll; }
+    }
   </style>
 </head>
 <body>
   <header class="app-header" id="appHeader">
     <div class="header-inner">
       <div class="brand-row" id="brandHomeBtn" title="На главную">
-        <img src="./icon.svg?v=230" alt="ПсихоАтлас" class="brand-logo" />
+        <img src="./icon.svg?v=240" alt="ПсихоАтлас" class="brand-logo" />
         <div>
           <div class="brand-title">ПсихоАтлас</div>
           <div class="brand-sub">Психология · Психотерапия · Сексология</div>
@@ -3916,12 +4001,12 @@
       MODULES.forEach((m, idx) => {
         (m.plainGuide?.glossary || []).forEach(g => allTerms.push({ type: "term", modId: m.id, modNum: `М${idx+1}`, color: MOD_COLORS[m.id], title: g.term, text: g.simple, humor: g.humor }));
         (m.plainGuide?.examples || []).forEach(ex => allTerms.push({ type: "example", modId: m.id, modNum: `М${idx+1}`, color: MOD_COLORS[m.id], title: ex.title, text: ex.text, humor: "" }));
-        (m.plainGuide?.footnotes || []).forEach(fn => allTerms.push({ type: "note", modId: m.id, modNum: `М${idx+1}`, color: MOD_COLORS[m.id], title: "Частая путаница / сноска", text: fn, humor: "" }));
+        (m.plainGuide?.footnotes || []).forEach(fn => allTerms.push({ type: "note", modId: m.id, modNum: `М${idx+1}`, color: MOD_COLORS[m.id], title: tx("glNoteTitle"), text: fn, humor: "" }));
       });
       container.innerHTML = `
         <section class="card fade-in">
           <h2 style="margin:0 0 6px;font-size:1.35rem;">${t("glossaryTitle")}</h2>${t("contentLangNote") ? `<div class="lang-banner" style="margin:8px 0 10px;">${t("contentLangNote")}</div>` : ""}
-          <p style="margin:0 0 12px;font-size:0.88rem;color:var(--text-muted);">Мгновенный поиск по всем <strong>30 терминам</strong>, <strong>12 житейским примерам</strong> и <strong>12 сноскам</strong> из всех 6 модулей.</p>
+          <p style="margin:0 0 12px;font-size:0.88rem;color:var(--text-muted);">${tx("glSub")}</p>
           <input type="search" class="search-input" id="glossarySearch" placeholder="${t("glossaryPlaceholder")}" />
         </section>
         <section id="glossaryResults" class="glossary-grid fade-in"></section>
@@ -3931,14 +4016,14 @@
         const needle = q.trim().toLowerCase();
         const filtered = allTerms.filter(t => !needle || (t.title + " " + t.text + " " + t.humor).toLowerCase().includes(needle));
         if (!filtered.length) {
-          resBox.innerHTML = `<div class="card" style="grid-column:1/-1;color:var(--text-muted);">Ничего не найдено по запросу «${escHtml(q)}».</div>`;
+          resBox.innerHTML = `<div class="card" style="grid-column:1/-1;color:var(--text-muted);">${tx("glEmpty")} «${escHtml(q)}».</div>`;
           return;
         }
         resBox.innerHTML = filtered.map(t => `
           <div class="glossary-card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;">
-              <span class="badge" style="background:${t.color}22;color:${t.color}">${t.modNum} · ${t.type === "term" ? "Термин" : t.type === "example" ? "Пример" : "Сноска"}</span>
-              <button type="button" class="btn btn-sm" style="padding:2px 8px;font-size:0.72rem;" data-jump="${t.modId}">Открыть</button>
+              <span class="badge" style="background:${t.color}22;color:${t.color}">${t.modNum} · ${t.type === "term" ? tx("glTerm") : t.type === "example" ? tx("glExample") : tx("glNote")}</span>
+              <button type="button" class="btn btn-sm" style="padding:2px 8px;font-size:0.72rem;" data-jump="${t.modId}">${tx("glOpen")}</button>
             </div>
             <strong>${t.title}</strong>
             <div>${t.text} ${t.humor ? `<span class="aside-humor">${t.humor}</span>` : ""}</div>
@@ -3955,7 +4040,7 @@
       container.innerHTML = `
         <section class="card fade-in">
           <h2 style="margin:0 0 6px;font-size:1.35rem;">${t("libraryFull")}</h2>
-          <p style="margin:0 0 14px;font-size:0.88rem;color:var(--text-muted);">Дополнительные материалы вынесены сюда, чтобы не перегружать разделы. На общий прогресс они не влияют.</p>
+          <p style="margin:0 0 14px;font-size:0.88rem;color:var(--text-muted);">${t("libDesc")}</p>
           <div class="segmented-tabs" style="grid-template-columns:1fr 1fr;">
             <button type="button" class="seg-tab ${tab === "sources" ? "active" : ""}" data-lib="sources">
               <span>${t("libSources")}</span><span class="sub">${t("libSourcesSub")}</span>
@@ -3984,7 +4069,7 @@
                 <summary>
                   <div class="reader-summary-main">
                     <div class="reader-summary-title" style="color:${col}">${t("moduleLabel")} ${idx+1} — ${modTitle(m)}</div>
-                    <div class="reader-summary-meta"><span>Источников: ${m.sources.length}</span><span>·</span><span>Отмечено глав: ${doneC}/${m.checklist.length}</span></div>
+                    <div class="reader-summary-meta"><span>${tx("libSourcesCnt")} ${m.sources.length}</span><span>·</span><span>${tx("libChaptersCnt")} ${doneC}/${m.checklist.length}</span></div>
                   </div>
                   <span class="reader-chevron">▾</span>
                 </summary>
@@ -3994,15 +4079,15 @@
                       <div class="source-card">
                         <div>
                           <h4>${src.title}</h4>
-                          <p><strong>Формат:</strong> ${src.format}</p>
+                          <p><strong>${tx("libFormat")}</strong> ${src.format}</p>
                           <p>${src.note}</p>
                           <code>${src.url}</code>
                         </div>
-                        <a class="btn btn-primary btn-sm" href="${src.url}" target="_blank" rel="noopener noreferrer">Открыть ↗</a>
+                        <a class="btn btn-primary btn-sm" href="${src.url}" target="_blank" rel="noopener noreferrer">${tx("libOpenExt")}</a>
                       </div>
                     `).join("")}
                   </div>
-                  <div class="plain-subheading" style="margin-top:4px;">Необязательный список глав (для самостоятельного углубления)</div>
+                  <div class="plain-subheading" style="margin-top:4px;">${tx("libOptList")}</div>
                   <div class="checklist">
                     ${m.checklist.map(c => {
                       const checked = !!state.checks[c.id];
@@ -4033,8 +4118,8 @@
             <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
               <strong style="color:${MOD_COLORS[m.id]}">${t("moduleLabel")} ${idx+1} — ${modTitle(m)}</strong>
               <div style="display:flex;gap:6px;flex-wrap:wrap;">
-                <button type="button" class="btn btn-sm" data-copy-mod="${m.id}">Копировать</button>
-                <button type="button" class="btn btn-primary btn-sm" data-dl-mod="${m.id}">Скачать .txt</button>
+                <button type="button" class="btn btn-sm" data-copy-mod="${m.id}">${tx("libCopy")}</button>
+                <button type="button" class="btn btn-primary btn-sm" data-dl-mod="${m.id}">${tx("libDl")}</button>
               </div>
             </div>
             <div class="script-box" id="scr_${m.id}"></div>
@@ -4043,8 +4128,8 @@
         MODULES.forEach(m => { document.getElementById("scr_" + m.id).textContent = m.script; });
         body.querySelectorAll("[data-copy-mod]").forEach(btn => btn.addEventListener("click", async () => {
           const mod = MODULES.find(x => x.id === btn.dataset.copyMod);
-          try { await navigator.clipboard.writeText(mod.script); showToast("Сценарий скопирован"); }
-          catch { showToast("Скопируйте текст вручную"); }
+          try { await navigator.clipboard.writeText(mod.script); showToast(tx("libCopied")); }
+          catch { showToast(tx("libCopyErr")); }
         }));
         body.querySelectorAll("[data-dl-mod]").forEach(btn => btn.addEventListener("click", () => {
           const mod = MODULES.find(x => x.id === btn.dataset.dlMod);
@@ -4308,7 +4393,7 @@
       return m[state.lang] || m.ru;
     }
 
-    const PLAYBOOK_ITEMS = [
+    let PLAYBOOK_ITEMS = [
       {
         id: "stage",
         cat: "life",
@@ -5069,57 +5154,482 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
+
+    const UI_EXTRA = {
+      ru: {
+        drawerSubPb: "23 протокола · ЧС · дыхание · ABCDE",
+        drawerDispLbl: "Отображение и язык",
+        drawerAppLbl: "Приложение и данные",
+        pbTitle: "Самопомощь: подробные инструкции",
+        pbIntro: "Нажмите на любую карточку — откроется <strong>отдельная спокойная страница</strong> с объяснением механизма, пошаговым планом, доказательными техниками, фразами и «красными флагами».",
+        pbDisclaimer: "<strong>Важно (для общего ознакомления):</strong> все инструкции ниже основаны на открытых доказательных практиках (КПТ, DBT, ACT, CBT-I, PLISSIT, Sensate Focus, ВОЗ PFA), но <strong>не являются медицинской диагностикой, назначением лечения или заменой очного специалиста</strong>. При тяжёлом, затяжном или остром состоянии обязательно обратитесь к врачу, психотерапевту или в службу экстренной поддержки.",
+        pacerTitle: "Дыхательный тренажёр",
+        pacerReady: "Готов",
+        pacerStart: "Запустить",
+        pacerStop: "Остановить",
+        pacerIn: "Вдох",
+        pacerHoldIn: "До-вдох",
+        pacerOut: "Выдох",
+        pacerIn4: "Вдох 4с",
+        pacerOut6: "Выдох 6с",
+        pacerModeSigh: "Режим: Вздох (Stanford)",
+        pacerMode46: "Режим: 4–6",
+        pacerDescSigh: "Циклический вздох (Stanford, 2023): вдох носом 2.5с → до-вдох 1с → медленный выдох ртом 6.5с.",
+        pacerDesc46: "Ритм 4–6: спокойный вдох 4 секунды → плавный выдох 6 секунд (активирует блуждающий нерв).",
+        pbTabAll: "Все",
+        pbTabLife: "Обычные",
+        pbTabSex: "Секс",
+        pbTabCrisis: "ЧС",
+        pbCrisisBanner: "<strong>Важно при реальной опасности / войне / ЧС:</strong> физическая безопасность, укрытие и официальные указания экстренных служб всегда важнее любых упражнений. Эти протоколы опираются на <em>Первую психологическую помощь ВОЗ (PFA, 2011)</em> и <em>5 опор Hobfoll et al. (2007)</em> — они предназначены для мягкой самостабилизации и поддержки близких в защищённом месте.",
+        pbOpenGuide: "Открыть пошаговый гайд →",
+        pbBackAll: "← Все инструкции самопомощи",
+        pbBackList: "← Назад к списку",
+        pbOpenTheory: "Открыть теорию раздела →",
+        pbSafetyFirst: "<strong>Безопасность прежде всего:</strong> в ситуации угрозы жизни всегда следуйте официальным сигналам тревоги, указаниям служб ГО/ЧС и экстренной помощи (103 / 112 или локальный номер). Психологические техники выполняются только в защищённом месте.",
+        pbHWhy: "Что происходит в теле и психике прямо сейчас",
+        pbHSteps: "Пошаговый план на первые 5–15 минут",
+        pbHTech: "Доказательные техники, которые реально работают",
+        pbSource: "Опора:",
+        pbHScript: "Готовая фраза (себе или партнёру)",
+        pbTrapLbl: "Частая ловушка (что НЕ делать):",
+        pbFlagLbl: "Когда обратиться к специалисту:",
+        pbReminder: "<strong>Напоминание:</strong> этот гайд предназначен исключительно для общего ознакомления и бережной самоподдержки — при выраженных или длительных симптомах обязательно проконсультируйтесь с профильным врачом или психотерапевтом.",
+        abcTitle: "Личный дневник ABCDE (КПТ)",
+        abcDesc: "Сохраняется локально в вашем браузере — удобно разбирать тревогу, подавленность и самокритику.",
+        abcA: "A — Факт / ситуация (без оценок)",
+        abcAPh: "Например: руководитель не ответил на письмо 4 часа",
+        abcB: "B — Автоматическая мысль (0–100%)",
+        abcBPh: "«Я облажался, меня уволят» (80%)",
+        abcC: "C — Эмоция и интенсивность",
+        abcCPh: "Тревога 75%, стыд 40%",
+        abcD: "D — Реалистичная альтернатива",
+        abcDPh: "«Он на совещаниях; прошлые 10 писем были ок»",
+        abcE: "E — Новое чувство и маленький шаг",
+        abcEPh: "Тревога 25%; спокойно занимаюсь следующей задачей",
+        abcSave: "Сохранить разбор",
+        abcEmpty: "Записей пока нет — разберите первую неприятную ситуацию выше.",
+        abcNeedAB: "Заполните хотя бы A и B",
+        abcSaved: "Разбор сохранён локально",
+        glSub: "Мгновенный поиск по всем <strong>30 терминам</strong>, <strong>12 житейским примерам</strong> и <strong>12 сноскам</strong> из всех 6 разделов.",
+        glEmpty: "Ничего не найдено по запросу",
+        glTerm: "Термин",
+        glExample: "Пример",
+        glNote: "Сноска",
+        glNoteTitle: "Частая путаница / сноска",
+        glOpen: "Открыть",
+        libSourcesCnt: "Источников:",
+        libChaptersCnt: "Отмечено глав:",
+        libFormat: "Формат:",
+        libOpenExt: "Открыть ↗",
+        libOptList: "Необязательный список глав (для самостоятельного углубления)",
+        libCopy: "Копировать",
+        libDl: "Скачать .txt",
+        libCopied: "Сценарий скопирован",
+        libCopyErr: "Скопируйте текст вручную",
+        loadingTr: "Загрузка перевода...",
+        aboutTitle: "О приложении «ПсихоАтлас»",
+        aboutIntro: "Интерактивный офлайн-справочник и набор практик самопомощи по психологии, доказательной психотерапии и сексологии. Работает на iPhone, Android, Mac и Windows.",
+        aboutProgH: "Как устроен прогресс",
+        aboutProgP: "Прогресс считается только по встроенным материалам внутри приложения: прочитанным главам хрестоматии (25 текстов), ответам в тестах (19 вопросов) и выполненным практическим разборам/кейсам (6 разделов). Внешние книги вынесены в раздел «Библиотека» и не влияют на шкалу.",
+        aboutPrivH: "Приватность и хранение данных",
+        aboutPrivP: "У сайта нет сервера, базы данных и регистрации. Все заметки, дневник ABCDE и настройки сохраняются исключительно локально в браузере (<code>localStorage</code>). Для переноса между устройствами используйте кнопку «Экспорт».",
+        aboutSrcH: "Опорные открытые источники",
+        aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
+        aboutDiscH: "Отказ от ответственности",
+        aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
+        aboutLogSum: "История изменений (v2.4.0)",
+        aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)"
+      },
+      uk: {
+        drawerSubPb: "23 протоколи · НС · дихання · ABCDE",
+        drawerDispLbl: "Відображення та мова",
+        drawerAppLbl: "Застосунок і дані",
+        pbTitle: "Самодопомога: докладні інструкції",
+        pbIntro: "Натисніть на будь-яку картку — відкриється <strong>окрема спокійна сторінка</strong> з поясненням механізму, покроковим планом, доказовими техніками, фразами та «червоними прапорцями».",
+        pbDisclaimer: "<strong>Важливо (для загального ознайомлення):</strong> усі інструкції нижче спираються на відкриті доказові практики (КПТ, DBT, ACT, CBT-I, PLISSIT, Sensate Focus, ВООЗ PFA), але <strong>не є медичною діагностикою, призначенням лікування чи заміною очного спеціаліста</strong>. У тяжкому, затяжному чи гострому стані обов’язково зверніться до лікаря, психотерапевта або служби екстреної підтримки.",
+        pacerTitle: "Дихальний тренажер",
+        pacerReady: "Готовий",
+        pacerStart: "Запустити",
+        pacerStop: "Зупинити",
+        pacerIn: "Вдих",
+        pacerHoldIn: "До-вдих",
+        pacerOut: "Видих",
+        pacerIn4: "Вдих 4с",
+        pacerOut6: "Видих 6с",
+        pacerModeSigh: "Режим: Вдих (Stanford)",
+        pacerMode46: "Режим: 4–6",
+        pacerDescSigh: "Циклічний видих (Stanford, 2023): вдих носом 2.5с → до-вдих 1с → повільний видих ротом 6.5с.",
+        pacerDesc46: "Ритм 4–6: спокійний вдих 4 секунди → плавний видих 6 секунд (активує блукаючий нерв).",
+        pbTabAll: "Усі",
+        pbTabLife: "Звичайні",
+        pbTabSex: "Секс",
+        pbTabCrisis: "НС",
+        pbCrisisBanner: "<strong>Важливо при реальній небезпеці / війні / НС:</strong> фізична безпека, укриття та офіційні вказівки екстрених служб завжди важливіші за будь-які вправи. Ці протоколи спираються на <em>Першу психологічну допомогу ВООЗ (PFA, 2011)</em> та <em>5 опор Hobfoll et al. (2007)</em> — вони призначені для м’якої самостабілізації та підтримки близьких у захищеному місці.",
+        pbOpenGuide: "Відкрити покроковий гайд →",
+        pbBackAll: "← Усі інструкції самодопомоги",
+        pbBackList: "← Назад до списку",
+        pbOpenTheory: "Відкрити теорію розділу →",
+        pbSafetyFirst: "<strong>Безпека передусім:</strong> у ситуації загрози життю завжди виконуйте офіційні сигнали тривоги, вказівки служб ДСНС та екстреної допомоги (103 / 112 або локальний номер). Психологічні техніки виконуються лише в захищеному місці.",
+        pbHWhy: "Що відбувається в тілі та психіці просто зараз",
+        pbHSteps: "Покроковий план на перші 5–15 хвилин",
+        pbHTech: "Доказові техніки, які справді працюють",
+        pbSource: "Джерело:",
+        pbHScript: "Готова фраза (собі або партнеру)",
+        pbTrapLbl: "Часта пастка (чого НЕ робити):",
+        pbFlagLbl: "Коли звернутися до спеціаліста:",
+        pbReminder: "<strong>Нагадування:</strong> цей гайд призначений виключно для загального ознайомлення та дбайливої самопідтримки — при виражених або тривалих симптомах обов’язково проконсультуйтеся з профільним лікарем або психотерапевтом.",
+        abcTitle: "Особистий щоденник ABCDE (КПТ)",
+        abcDesc: "Зберігається локально у вашому браузері — зручно розбирати тривогу, пригніченість та самокритику.",
+        abcA: "A — Факт / ситуація (без оцінок)",
+        abcAPh: "Наприклад: керівник не відповів на лист 4 години",
+        abcB: "B — Автоматична думка (0–100%)",
+        abcBPh: "«Я облажався, мене звільнять» (80%)",
+        abcC: "C — Емоція та інтенсивність",
+        abcCPh: "Тривога 75%, сором 40%",
+        abcD: "D — Реалістична альтернатива",
+        abcDPh: "«Він на нарадах; попередні 10 листів були ок»",
+        abcE: "E — Нове почуття та маленький крок",
+        abcEPh: "Тривога 25%; спокійно займаюся наступним завданням",
+        abcSave: "Зберегти розбір",
+        abcEmpty: "Записів поки немає — розберіть першу неприємну ситуацію вище.",
+        abcNeedAB: "Заповніть принаймні A і B",
+        abcSaved: "Розбір збережено локально",
+        glSub: "Миттєвий пошук по всіх <strong>30 термінах</strong>, <strong>12 життєвих прикладах</strong> та <strong>12 примітках</strong> із усіх 6 розділів.",
+        glEmpty: "Нічого не знайдено за запитом",
+        glTerm: "Термін",
+        glExample: "Приклад",
+        glNote: "Примітка",
+        glNoteTitle: "Часта плутанина / примітка",
+        glOpen: "Відкрити",
+        libSourcesCnt: "Джерел:",
+        libChaptersCnt: "Позначено глав:",
+        libFormat: "Формат:",
+        libOpenExt: "Відкрити ↗",
+        libOptList: "Необов’язковий список глав (для самостійного поглиблення)",
+        libCopy: "Копіювати",
+        libDl: "Завантажити .txt",
+        libCopied: "Сценарій скопійовано",
+        libCopyErr: "Скопіюйте текст вручну",
+        loadingTr: "Завантаження перекладу...",
+        aboutTitle: "Про застосунок «ПсихоАтлас»",
+        aboutIntro: "Інтерактивний офлайн-довідник і набір практик самодопомоги з психології, доказової психотерапії та сексології. Працює на iPhone, Android, Mac і Windows.",
+        aboutProgH: "Як влаштований прогрес",
+        aboutProgP: "Прогрес рахується лише за вбудованими матеріалами всередині застосунку: прочитаними главами хрестоматії (25 текстів), відповідями в тестах (19 питань) і виконаними практичними розборами/кейсами (6 розділів). Зовнішні книги винесені в «Бібліотеку» й не впливають на шкалу.",
+        aboutPrivH: "Приватність і зберігання даних",
+        aboutPrivP: "У сайту немає сервера, бази даних і реєстрації. Усі нотатки, щоденник ABCDE та налаштування зберігаються виключно локально в браузері (<code>localStorage</code>). Для перенесення між пристроями використовуйте кнопку «Експорт».",
+        aboutSrcH: "Опорні відкриті джерела",
+        aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
+        aboutDiscH: "Відмова від відповідальності",
+        aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
+        aboutLogSum: "Історія змін (v2.4.0)",
+        aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)"
+      },
+      en: {
+        drawerSubPb: "23 guides · Crisis · breathing · ABCDE",
+        drawerDispLbl: "Display & language",
+        drawerAppLbl: "App & data",
+        pbTitle: "Self-Help: Step-by-Step Guides",
+        pbIntro: "Tap any card to open a <strong>calm standalone page</strong> with the mechanism, step-by-step plan, evidence-based techniques, sample scripts, and red flags.",
+        pbDisclaimer: "<strong>Important (general information only):</strong> all guides below draw on open evidence-based practices (CBT, DBT, ACT, CBT-I, PLISSIT, Sensate Focus, WHO PFA), yet are <strong>not medical diagnosis, treatment advice, or a substitute for a qualified clinician</strong>. For severe, persistent, or acute distress, please consult a physician, therapist, or emergency service.",
+        pacerTitle: "Breathing Pacer",
+        pacerReady: "Ready",
+        pacerStart: "Start",
+        pacerStop: "Stop",
+        pacerIn: "Inhale",
+        pacerHoldIn: "Top-up",
+        pacerOut: "Exhale",
+        pacerIn4: "In 4s",
+        pacerOut6: "Out 6s",
+        pacerModeSigh: "Mode: Cyclic Sigh (Stanford)",
+        pacerMode46: "Mode: 4–6",
+        pacerDescSigh: "Cyclic sighing (Stanford, 2023): nasal inhale 2.5s → short top-up 1s → long mouth exhale 6.5s.",
+        pacerDesc46: "4–6 rhythm: calm inhale 4s → gentle exhale 6s (stimulates the vagus nerve).",
+        pbTabAll: "All",
+        pbTabLife: "Everyday",
+        pbTabSex: "Sex",
+        pbTabCrisis: "Crisis",
+        pbCrisisBanner: "<strong>Safety first in real danger / war / emergencies:</strong> physical shelter and official civil-defense / emergency instructions always come before any exercise. These protocols draw on <em>WHO Psychological First Aid (PFA, 2011)</em> and <em>Hobfoll et al. (2007)</em> to support gentle stabilization once you are in a protected place.",
+        pbOpenGuide: "Open step-by-step guide →",
+        pbBackAll: "← All self-help guides",
+        pbBackList: "← Back to list",
+        pbOpenTheory: "Open section theory →",
+        pbSafetyFirst: "<strong>Physical safety first:</strong> in life-threatening danger, always follow official alerts, civil-defense guidance, and emergency services (112 / 911 or your local number). Use psychological techniques only once in a protected place.",
+        pbHWhy: "What is happening in your body and mind right now",
+        pbHSteps: "Step-by-step plan for the first 5–15 minutes",
+        pbHTech: "Evidence-based techniques that actually work",
+        pbSource: "Source:",
+        pbHScript: "Ready-to-use phrase (for yourself or a partner)",
+        pbTrapLbl: "Common trap (what NOT to do):",
+        pbFlagLbl: "When to seek professional help:",
+        pbReminder: "<strong>Reminder:</strong> this guide is strictly for general education and gentle self-support — for persistent or severe symptoms, please consult a qualified clinician or therapist.",
+        abcTitle: "Personal ABCDE Log (CBT)",
+        abcDesc: "Stored locally in your browser — handy for unpacking anxiety, low mood, and self-criticism.",
+        abcA: "A — Fact / situation (no judgment)",
+        abcAPh: "E.g., my manager hasn't replied to my email for 4 hours",
+        abcB: "B — Automatic thought (0–100%)",
+        abcBPh: "“I messed up, I’ll be fired” (80%)",
+        abcC: "C — Emotion & intensity",
+        abcCPh: "Anxiety 75%, shame 40%",
+        abcD: "D — Balanced alternative",
+        abcDPh: "“They’re in meetings; my last 10 emails were fine”",
+        abcE: "E — New feeling & tiny next step",
+        abcEPh: "Anxiety 25%; calmly move to the next task",
+        abcSave: "Save entry",
+        abcEmpty: "No entries yet — unpack your first stressful moment above.",
+        abcNeedAB: "Fill in at least A and B",
+        abcSaved: "Entry saved locally",
+        glSub: "Instant search across all <strong>30 terms</strong>, <strong>12 everyday examples</strong>, and <strong>12 footnotes</strong> from all 6 sections.",
+        glEmpty: "No matches found for",
+        glTerm: "Term",
+        glExample: "Example",
+        glNote: "Note",
+        glNoteTitle: "Common mix-up / note",
+        glOpen: "Open",
+        libSourcesCnt: "Sources:",
+        libChaptersCnt: "Checked chapters:",
+        libFormat: "Format:",
+        libOpenExt: "Open ↗",
+        libOptList: "Optional reading checklist (for deeper study)",
+        libCopy: "Copy",
+        libDl: "Download .txt",
+        libCopied: "Script copied",
+        libCopyErr: "Copy the text manually",
+        loadingTr: "Loading translation...",
+        aboutTitle: "About PsyAtlas",
+        aboutIntro: "An interactive offline reference and self-help toolkit covering psychology, evidence-based psychotherapy, and sexology. Works on iPhone, Android, Mac, and Windows.",
+        aboutProgH: "How progress works",
+        aboutProgP: "Progress counts only built-in items inside the app: completed readings (25 texts), quiz answers (19 questions), and reflections/cases (6 sections). External books live in Library and do not affect your score.",
+        aboutPrivH: "Privacy & data storage",
+        aboutPrivP: "There is no server, database, or account. All notes, ABCDE entries, and settings stay strictly local in your browser (<code>localStorage</code>). Use Export to move data between devices.",
+        aboutSrcH: "Core open sources",
+        aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
+        aboutDiscH: "Disclaimer",
+        aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
+        aboutLogSum: "Changelog (v2.4.0)",
+        aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)"
+      },
+      ko: {
+        drawerSubPb: "23개 가이드 · 위기 · 호흡 · ABCDE",
+        drawerDispLbl: "화면 및 언어",
+        drawerAppLbl: "앱 및 데이터",
+        pbTitle: "자가 도움: 상세 가이드",
+        pbIntro: "카드를 누르면 메커니즘 설명, 단계별 행동 계획, 근거기반 기법, 대화 문구, 주의 신호가 담긴 <strong>차분한 개별 페이지</strong>가 열립니다.",
+        pbDisclaimer: "<strong>중요 안내(일반 참고용):</strong> 아래 안내는 공개된 근거기반 기법(CBT, DBT, ACT, CBT-I, PLISSIT, Sensate Focus, WHO PFA)을 바탕으로 하지만 <strong>의학적 진단, 치료 처방 또는 전문가 상담을 대체하지 않습니다</strong>. 증상이 심하거나 지속되면 반드시 전문의·심리치료사·긴급 지원 서비스에 연락하세요.",
+        pacerTitle: "호흡 페이서",
+        pacerReady: "준비",
+        pacerStart: "시작",
+        pacerStop: "중지",
+        pacerIn: "들이쉬기",
+        pacerHoldIn: "짧게 더",
+        pacerOut: "내쉬기",
+        pacerIn4: "들숨 4초",
+        pacerOut6: "날숨 6초",
+        pacerModeSigh: "모드: 사이클릭 한숨 (Stanford)",
+        pacerMode46: "모드: 4–6",
+        pacerDescSigh: "사이클릭 한숨(Stanford, 2023): 코로 2.5초 들숨 → 1초 추가 들숨 → 입으로 6.5초 천천히 날숨.",
+        pacerDesc46: "4–6 리듬: 편안한 4초 들숨 → 부드러운 6초 날숨(미주신경 활성화).",
+        pbTabAll: "전체",
+        pbTabLife: "일상",
+        pbTabSex: "성건강",
+        pbTabCrisis: "위기",
+        pbCrisisBanner: "<strong>실제 위험·전쟁·재난 시 최우선 원칙:</strong> 대피와 공식 민방위/긴급 구조 지침 등 물리적 안전이 모든 심리 기법보다 우선합니다. 이 가이드는 <em>WHO 심리적 응급처치(PFA, 2011)</em>와 <em>Hobfoll 외(2007)의 5요소</em>를 바탕으로 안전한 공간에서의 안정을 돕습니다.",
+        pbOpenGuide: "단계별 가이드 열기 →",
+        pbBackAll: "← 전체 자가 도움 가이드",
+        pbBackList: "← 목록으로",
+        pbOpenTheory: "해당 섹션 이론 보기 →",
+        pbSafetyFirst: "<strong>신체 안전이 최우선입니다:</strong> 생명의 위협 상황에서는 반드시 공식 경보·대피 안내 및 긴급 구조 번호(112 / 119 또는 현지 번호)를 따르세요. 심리 안정 기법은 안전한 곳에서만 진행하세요.",
+        pbHWhy: "지금 몸과 마음에서 일어나는 일",
+        pbHSteps: "처음 5–15분 단계별 행동 계획",
+        pbHTech: "실제로 효과가 검증된 기법",
+        pbSource: "근거:",
+        pbHScript: "바로 쓰는 문구 (자신 또는 파트너에게)",
+        pbTrapLbl: "흔한 함정 (하지 말아야 할 것):",
+        pbFlagLbl: "전문가를 찾아야 할 때:",
+        pbReminder: "<strong>안내:</strong> 이 가이드는 일반 정보와 부드러운 자기 돌봄을 위한 것입니다. 증상이 심하거나 오래 지속되면 반드시 전문의나 심리치료사와 상담하세요.",
+        abcTitle: "개인 ABCDE 일지 (CBT)",
+        abcDesc: "브라우저에 로컬로 저장되며 불안, 우울감, 자기비난을 정리할 때 유용합니다.",
+        abcA: "A — 사실 / 상황 (평가 제외)",
+        abcAPh: "예: 상사가 4시간째 메일에 답하지 않음",
+        abcB: "B — 자동적 사고 (0–100%)",
+        abcBPh: "“망했다, 잘릴 거야” (80%)",
+        abcC: "C — 감정과 강도",
+        abcCPh: "불안 75%, 수치심 40%",
+        abcD: "D — 현실적인 대안 사고",
+        abcDPh: "“회의 중일 수 있고 이전 메일 10개는 괜찮았음”",
+        abcE: "E — 바뀐 감정과 작은 행동",
+        abcEPh: "불안 25%; 차분히 다음 업무 진행",
+        abcSave: "기록 저장",
+        abcEmpty: "아직 기록이 없습니다. 위에서 불편했던 상황을 하나 정리해 보세요.",
+        abcNeedAB: "최소 A와 B를 입력하세요",
+        abcSaved: "로컬에 저장되었습니다",
+        glSub: "6개 섹션의 <strong>30개 용어</strong>, <strong>12개 일상 예시</strong>, <strong>12개 각주</strong>를 즉시 검색합니다.",
+        glEmpty: "검색 결과가 없습니다:",
+        glTerm: "용어",
+        glExample: "예시",
+        glNote: "각주",
+        glNoteTitle: "자주 혼동하는 점 / 각주",
+        glOpen: "열기",
+        libSourcesCnt: "자료 수:",
+        libChaptersCnt: "체크한 장:",
+        libFormat: "형식:",
+        libOpenExt: "열기 ↗",
+        libOptList: "선택형 읽기 목록 (심화 학습용)",
+        libCopy: "복사",
+        libDl: ".txt 저장",
+        libCopied: "스크립트를 복사했습니다",
+        libCopyErr: "텍스트를 직접 복사해 주세요",
+        loadingTr: "번역 불러오는 중...",
+        aboutTitle: "심리아틀라스 소개",
+        aboutIntro: "심리학, 근거기반 심리치료, 성과학을 다루는 오프라인 인터랙티브 참고서 및 자가 도움 도구입니다. iPhone, Android, Mac, Windows에서 작동합니다.",
+        aboutProgH: "진행률 계산 방식",
+        aboutProgP: "진행률은 앱에 내장된 콘텐츠(읽기 25편, 퀴즈 19문항, 실습/사례 6개 섹션)만 반영합니다. 외부 도서 목록은 자료실에 분리되어 있으며 점수에 영향을 주지 않습니다.",
+        aboutPrivH: "개인정보 및 저장",
+        aboutPrivP: "서버·DB·회원가입이 없습니다. 모든 메모, ABCDE 일지, 설정은 브라우저(<code>localStorage</code>)에만 저장됩니다. 기기 간 이동은 ‘내보내기’를 이용하세요.",
+        aboutSrcH: "핵심 공개 출처",
+        aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
+        aboutDiscH: "면책 조항",
+        aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
+        aboutLogSum: "변경 이력 (v2.4.0)",
+        aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)"
+      },
+      fr: {
+        drawerSubPb: "23 guides · Crise · respiration · ABCDE",
+        drawerDispLbl: "Affichage et langue",
+        drawerAppLbl: "Application et données",
+        pbTitle: "Auto-aide : guides détaillés",
+        pbIntro: "Touchez une carte pour ouvrir une <strong>page dédiée et apaisante</strong> avec le mécanisme, le plan étape par étape, les techniques validées, des phrases prêtes et les signaux d’alerte.",
+        pbDisclaimer: "<strong>Important (information générale) :</strong> ces guides s’appuient sur des approches fondées sur les preuves (TCC, TCD/DBT, ACT, TCC-I, PLISSIT, Sensate Focus, OMS PFA), mais ne constituent <strong>ni un diagnostic médical, ni une prescription, ni un substitut à un professionnel</strong>. En cas de détresse aiguë ou prolongée, consultez un médecin, un thérapeute ou les secours.",
+        pacerTitle: "Guide respiratoire",
+        pacerReady: "Prêt",
+        pacerStart: "Démarrer",
+        pacerStop: "Arrêter",
+        pacerIn: "Inspirer",
+        pacerHoldIn: "Reprise",
+        pacerOut: "Expirer",
+        pacerIn4: "Insp. 4s",
+        pacerOut6: "Exp. 6s",
+        pacerModeSigh: "Mode : Soupir cyclique (Stanford)",
+        pacerMode46: "Mode : 4–6",
+        pacerDescSigh: "Soupir cyclique (Stanford, 2023) : inspiration nasale 2,5s → courte reprise 1s → longue expiration buccale 6,5s.",
+        pacerDesc46: "Rythme 4–6 : inspiration calme 4s → expiration douce 6s (active le nerf vague).",
+        pbTabAll: "Tous",
+        pbTabLife: "Quotidien",
+        pbTabSex: "Sexo",
+        pbTabCrisis: "Crise",
+        pbCrisisBanner: "<strong>Sécurité avant tout en cas de danger réel / guerre / urgence :</strong> l’abri et les consignes officielles des secours passent toujours avant tout exercice. Ces protocoles s’appuient sur les <em>Premiers Secours Psychologiques de l’OMS (PFA, 2011)</em> et <em>Hobfoll et al. (2007)</em> pour une stabilisation douce une fois en lieu sûr.",
+        pbOpenGuide: "Ouvrir le guide →",
+        pbBackAll: "← Tous les guides d’auto-aide",
+        pbBackList: "← Retour à la liste",
+        pbOpenTheory: "Ouvrir la théorie de la section →",
+        pbSafetyFirst: "<strong>Sécurité physique d’abord :</strong> en cas de menace vitale, suivez toujours les alertes officielles et les secours (112 / 15 ou numéro local). Les exercices psychologiques se pratiquent uniquement dans un endroit protégé.",
+        pbHWhy: "Ce qui se passe dans votre corps et votre esprit",
+        pbHSteps: "Plan concret pour les 5 à 15 premières minutes",
+        pbHTech: "Techniques validées scientifiquement",
+        pbSource: "Source :",
+        pbHScript: "Phrase prête (pour vous ou votre partenaire)",
+        pbTrapLbl: "Piège fréquent (ce qu’il faut ÉVITER) :",
+        pbFlagLbl: "Quand consulter un professionnel :",
+        pbReminder: "<strong>Rappel :</strong> ce guide vise uniquement l’information générale et l’auto-soutien bienveillant — en cas de symptômes intenses ou durables, consultez un médecin ou un psychothérapeute.",
+        abcTitle: "Journal ABCDE personnel (TCC)",
+        abcDesc: "Enregistré localement dans votre navigateur — utile pour analyser l’anxiété, la baisse de moral et l’autocritique.",
+        abcA: "A — Fait / situation (sans jugement)",
+        abcAPh: "Ex. : mon manager n’a pas répondu depuis 4 heures",
+        abcB: "B — Pensée automatique (0–100 %)",
+        abcBPh: "« J’ai tout raté, je vais être viré » (80 %)",
+        abcC: "C — Émotion et intensité",
+        abcCPh: "Anxiété 75 %, honte 40 %",
+        abcD: "D — Alternative réaliste",
+        abcDPh: "« Il est en réunion ; mes 10 derniers mails étaient bons »",
+        abcE: "E — Nouvelle émotion et petit pas",
+        abcEPh: "Anxiété 25 % ; je passe calmement à la suite",
+        abcSave: "Enregistrer",
+        abcEmpty: "Aucune entrée pour l’instant — analysez une situation ci-dessus.",
+        abcNeedAB: "Remplissez au moins A et B",
+        abcSaved: "Entrée enregistrée localement",
+        glSub: "Recherche instantanée parmi <strong>30 termes</strong>, <strong>12 exemples</strong> et <strong>12 notes</strong> issus des 6 sections.",
+        glEmpty: "Aucun résultat pour",
+        glTerm: "Terme",
+        glExample: "Exemple",
+        glNote: "Note",
+        glNoteTitle: "Confusion fréquente / note",
+        glOpen: "Ouvrir",
+        libSourcesCnt: "Sources :",
+        libChaptersCnt: "Chapitres cochés :",
+        libFormat: "Format :",
+        libOpenExt: "Ouvrir ↗",
+        libOptList: "Liste de lecture optionnelle (pour approfondir)",
+        libCopy: "Copier",
+        libDl: "Télécharger .txt",
+        libCopied: "Script copié",
+        libCopyErr: "Copiez le texte manuellement",
+        loadingTr: "Chargement de la traduction...",
+        aboutTitle: "À propos de PsyAtlas",
+        aboutIntro: "Un guide de référence hors ligne et une boîte à outils d’auto-aide couvrant psychologie, psychothérapie fondée sur les preuves et sexologie. Fonctionne sur iPhone, Android, Mac et Windows.",
+        aboutProgH: "Fonctionnement de la progression",
+        aboutProgP: "La progression ne compte que les contenus intégrés : 25 lectures, 19 questions de quiz et 6 exercices/cas. Les livres externes sont séparés dans la Bibliothèque.",
+        aboutPrivH: "Confidentialité et stockage",
+        aboutPrivP: "Aucun serveur, aucune base de données ni inscription. Notes, journal ABCDE et réglages restent strictement dans votre navigateur (<code>localStorage</code>). Utilisez Exporter pour transférer vos données.",
+        aboutSrcH: "Sources ouvertes principales",
+        aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
+        aboutDiscH: "Avertissement",
+        aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
+        aboutLogSum: "Historique des versions (v2.4.0)",
+        aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)"
+      }
+    };
+    const tx = (k) => (UI_EXTRA[state.lang] && UI_EXTRA[state.lang][k]) || UI_EXTRA.ru[k] || k;
+
     function renderPlaybookDetail(container, pbId) {
       stopPacer();
       const it = PLAYBOOK_ITEMS.find(x => x.id === pbId) || PLAYBOOK_ITEMS[0];
       const col = MOD_COLORS[it.mod] || "var(--accent)";
       container.innerHTML = `
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-sm" id="pbBackBtn">← Все инструкции самопомощи</button>
+          <button type="button" class="btn btn-sm" id="pbBackBtn">${tx("pbBackAll")}</button>
           <span class="badge" style="background:${col}22;color:${col}">${it.tag} · ~${it.readMin}</span>
         </div>
 
         <section class="card fade-in">
           <h2 style="margin:0 0 12px;font-size:1.38rem;line-height:1.28;">${it.title}</h2>
-          ${it.cat === "crisis" ? `<div class="pb-safety-first" style="margin-bottom:12px;"><strong>Безопасность прежде всего:</strong> в ситуации угрозы жизни всегда следуйте официальным сигналам тревоги, указаниям служб ГО/ЧС и экстренной помощи (103 / 112 или локальный номер). Психологические техники выполняются только в защищённом месте.</div>` : ""}
+          ${it.cat === "crisis" ? `<div class="pb-safety-first" style="margin-bottom:12px;">${tx("pbSafetyFirst")}</div>` : ""}
           <div class="pb-soothe">${it.soothe}</div>
         </section>
 
         <section class="pb-section fade-in">
-          <h4>Что происходит в теле и психике прямо сейчас</h4>
+          <h4>${tx("pbHWhy")}</h4>
           <p style="margin:0;">${it.why}</p>
         </section>
 
         <section class="pb-section fade-in">
-          <h4>Пошаговый план на первые 5–15 минут</h4>
+          <h4>${tx("pbHSteps")}</h4>
           <ol>${it.steps.map(s => `<li>${s}</li>`).join("")}</ol>
         </section>
 
         <section class="pb-section fade-in">
-          <h4>Доказательные техники, которые реально работают</h4>
+          <h4>${tx("pbHTech")}</h4>
           ${it.techniques.map(tc => `
             <div class="pb-tech-card">
               <strong>${tc.name}</strong>
               <div>${tc.desc}</div>
-              <small>Опора: ${tc.src}</small>
+              <small>${tx("pbSource")} ${tc.src}</small>
             </div>
           `).join("")}
         </section>
 
         <section class="pb-section fade-in">
-          <h4>Готовая фраза (себе или партнёру)</h4>
+          <h4>${tx("pbHScript")}</h4>
           <div class="pb-script">${it.script}</div>
         </section>
 
         <section class="pb-section fade-in" style="display:flex;flex-direction:column;gap:10px;">
-          <div class="pb-trap"><strong>Частая ловушка (что НЕ делать):</strong> ${it.trap}</div>
-          <div class="pb-flag"><strong>Когда обратиться к специалисту:</strong> ${it.flag}</div>
+          <div class="pb-trap"><strong>${tx("pbTrapLbl")}</strong> ${it.trap}</div>
+          <div class="pb-flag"><strong>${tx("pbFlagLbl")}</strong> ${it.flag}</div>
         </section>
 
-        <div class="footnote-box" style="margin-bottom:4px;"><strong>Напоминание:</strong> этот гайд предназначен исключительно для общего ознакомления и бережной самоподдержки — при выраженных или длительных симптомах обязательно проконсультируйтесь с профильным врачом или психотерапевтом.</div>
+        <div class="footnote-box" style="margin-bottom:4px;">${tx("pbReminder")}</div>
         <div class="module-nav-footer">
-          <button type="button" class="btn" id="pbBackBtn2">← Назад к списку</button>
-          <button type="button" class="btn btn-primary" id="pbTheoryBtn">Открыть теорию модуля →</button>
+          <button type="button" class="btn" id="pbBackBtn2">${tx("pbBackList")}</button>
+          <button type="button" class="btn btn-primary" id="pbTheoryBtn">${tx("pbOpenTheory")}</button>
         </div>
       `;
       document.getElementById("pbBackBtn").addEventListener("click", () => go("playbook"));
@@ -5136,30 +5646,30 @@
 
       container.innerHTML = `
         <section class="card fade-in">
-          <h2 style="margin:0 0 6px;font-size:1.35rem;">Самопомощь: подробные инструкции</h2>
-          <p style="margin:0 0 14px;font-size:0.89rem;color:var(--text-muted);">Нажмите на любую карточку — откроется <strong>отдельная спокойная страница</strong> с объяснением механизма, пошаговым планом, доказательными техниками, фразами и «красными флагами».</p>
-          <div class="pb-flag" style="margin-bottom:14px;font-size:0.83rem;"><strong>Важно (для общего ознакомления):</strong> все инструкции ниже основаны на открытых доказательных практиках (КПТ, DBT, ACT, CBT-I, PLISSIT, Sensate Focus), но <strong>не являются медицинской диагностикой, назначением лечения или заменой очного специалиста</strong>. При тяжёлом, затяжном или остром состоянии обязательно обратитесь к врачу, психотерапевту или в службу экстренной поддержки.</div>
+          <h2 style="margin:0 0 6px;font-size:1.35rem;">${tx("pbTitle")}</h2>
+          <p style="margin:0 0 14px;font-size:0.89rem;color:var(--text-muted);">${tx("pbIntro")}</p>
+          <div class="pb-flag" style="margin-bottom:14px;font-size:0.83rem;">${tx("pbDisclaimer")}</div>
           <div class="pacer-box">
-            <div class="pacer-circle-wrap"><div class="pacer-circle" id="pacerCircle">Готов</div></div>
+            <div class="pacer-circle-wrap"><div class="pacer-circle" id="pacerCircle">${tx("pacerReady")}</div></div>
             <div style="flex:1;min-width:210px;">
-              <strong style="font-size:0.96rem;">Дыхательный тренажёр</strong>
-              <p style="margin:4px 0 10px;font-size:0.84rem;color:var(--text-muted);">${pacerMode === "sigh" ? "Циклический вздох (Stanford, 2023): вдох носом 2.5с → до-вдох 1с → медленный выдох ртом 6.5с." : "Ритм 4–6: спокойный вдох 4 секунды → плавный выдох 6 секунд (активирует блуждающий нерв)."}</p>
+              <strong style="font-size:0.96rem;">${tx("pacerTitle")}</strong>
+              <p style="margin:4px 0 10px;font-size:0.84rem;color:var(--text-muted);">${pacerMode === "sigh" ? tx("pacerDescSigh") : tx("pacerDesc46")}</p>
               <div style="display:flex;gap:7px;flex-wrap:wrap;align-items:center;">
-                <button type="button" class="btn btn-primary btn-sm" id="pacerToggleBtn">Запустить</button>
-                <button type="button" class="btn btn-sm" id="pacerModeBtn">${pacerMode === "sigh" ? "Режим: Вздох (Stanford)" : "Режим: 4–6"}</button>
+                <button type="button" class="btn btn-primary btn-sm" id="pacerToggleBtn">${tx("pacerStart")}</button>
+                <button type="button" class="btn btn-sm" id="pacerModeBtn">${pacerMode === "sigh" ? tx("pacerModeSigh") : tx("pacerMode46")}</button>
               </div>
             </div>
           </div>
         </section>
 
         <div class="segmented-tabs" style="grid-template-columns:repeat(4,1fr);">
-          <button type="button" class="seg-tab ${cat==="all"?"active":""}" data-pcat="all"><span>Все</span><span class="sub">${PLAYBOOK_ITEMS.length}</span></button>
-          <button type="button" class="seg-tab ${cat==="life"?"active":""}" data-pcat="life"><span>Обычные</span><span class="sub">${PLAYBOOK_ITEMS.filter(x=>x.cat==="life").length}</span></button>
-          <button type="button" class="seg-tab ${cat==="sex"?"active":""}" data-pcat="sex"><span>Секс</span><span class="sub">${PLAYBOOK_ITEMS.filter(x=>x.cat==="sex").length}</span></button>
-          <button type="button" class="seg-tab crisis-tab ${cat==="crisis"?"active":""}" data-pcat="crisis"><span>ЧС</span><span class="sub">${PLAYBOOK_ITEMS.filter(x=>x.cat==="crisis").length}</span></button>
+          <button type="button" class="seg-tab ${cat==="all"?"active":""}" data-pcat="all"><span>${tx("pbTabAll")}</span><span class="sub">${PLAYBOOK_ITEMS.length}</span></button>
+          <button type="button" class="seg-tab ${cat==="life"?"active":""}" data-pcat="life"><span>${tx("pbTabLife")}</span><span class="sub">${PLAYBOOK_ITEMS.filter(x=>x.cat==="life").length}</span></button>
+          <button type="button" class="seg-tab ${cat==="sex"?"active":""}" data-pcat="sex"><span>${tx("pbTabSex")}</span><span class="sub">${PLAYBOOK_ITEMS.filter(x=>x.cat==="sex").length}</span></button>
+          <button type="button" class="seg-tab crisis-tab ${cat==="crisis"?"active":""}" data-pcat="crisis"><span>${tx("pbTabCrisis")}</span><span class="sub">${PLAYBOOK_ITEMS.filter(x=>x.cat==="crisis").length}</span></button>
         </div>
 
-        ${cat === "crisis" ? `<div class="pb-safety-first fade-in"><strong>Важно при реальной опасности / войне / ЧС:</strong> физическая безопасность, укрытие и официальные указания экстренных служб всегда важнее любых упражнений. Эти протоколы опираются на <em>Первую психологическую помощь ВОЗ (PFA, 2011)</em> и <em>5 опор Hobfoll et al. (2007)</em> — они предназначены для мягкой самостабилизации и поддержки близких в защищённом месте.</div>` : ""}
+        ${cat === "crisis" ? `<div class="pb-safety-first fade-in">${tx("pbCrisisBanner")}</div>` : ""}
 
         <section class="playbook-grid fade-in">
           ${filtered.map(it => `
@@ -5170,23 +5680,23 @@
               </div>
               <strong style="font-size:0.97rem;line-height:1.3;">${it.title}</strong>
               <span style="font-size:0.84rem;color:var(--text-muted);line-height:1.48;">${it.summary}</span>
-              <span style="font-size:0.8rem;font-weight:700;color:var(--accent);margin-top:auto;">Открыть пошаговый гайд →</span>
+              <span style="font-size:0.8rem;font-weight:700;color:var(--accent);margin-top:auto;">${tx("pbOpenGuide")}</span>
             </button>
           `).join("")}
         </section>
 
         <section class="card fade-in">
-          <h3 style="margin:0 0 4px;font-size:1.05rem;">Личный дневник ABCDE (КПТ)</h3>
-          <p style="margin:0 0 12px;font-size:0.84rem;color:var(--text-muted);">Сохраняется локально в вашем браузере — удобно разбирать тревогу, подавленность и самокритику.</p>
+          <h3 style="margin:0 0 4px;font-size:1.05rem;">${tx("abcTitle")}</h3>
+          <p style="margin:0 0 12px;font-size:0.84rem;color:var(--text-muted);">${tx("abcDesc")}</p>
           <div class="abcde-grid">
-            <label>A — Факт / ситуация (без оценок)<input id="abcA" placeholder="Например: руководитель не ответил на письмо 4 часа" /></label>
-            <label>B — Автоматическая мысль (0–100%)<input id="abcB" placeholder="«Я облажался, меня уволят» (80%)" /></label>
-            <label>C — Эмоция и интенсивность<input id="abcC" placeholder="Тревога 75%, стыд 40%" /></label>
-            <label>D — Реалистичная альтернатива<input id="abcD" placeholder="«Он на совещаниях; прошлые 10 писем были ок»" /></label>
-            <label style="grid-column:1/-1;">E — Новое чувство и маленький шаг<input id="abcE" placeholder="Тревога 25%; спокойно занимаюсь следующей задачей" /></label>
+            <label>${tx("abcA")}<input id="abcA" placeholder="${tx("abcAPh")}" /></label>
+            <label>${tx("abcB")}<input id="abcB" placeholder="${tx("abcBPh")}" /></label>
+            <label>${tx("abcC")}<input id="abcC" placeholder="${tx("abcCPh")}" /></label>
+            <label>${tx("abcD")}<input id="abcD" placeholder="${tx("abcDPh")}" /></label>
+            <label style="grid-column:1/-1;">${tx("abcE")}<input id="abcE" placeholder="${tx("abcEPh")}" /></label>
           </div>
           <div style="margin-top:10px;display:flex;gap:8px;">
-            <button type="button" class="btn btn-primary btn-sm" id="abcSaveBtn">Сохранить разбор</button>
+            <button type="button" class="btn btn-primary btn-sm" id="abcSaveBtn">${tx("abcSave")}</button>
           </div>
           <div id="abcHistory" style="margin-top:12px;">
             ${entries.length ? entries.map((e, i) => `
@@ -5199,7 +5709,7 @@
                 <div><strong>C:</strong> ${escHtml(e.c)} → <strong>D:</strong> ${escHtml(e.d)}</div>
                 <div><strong>E:</strong> ${escHtml(e.e)}</div>
               </div>
-            `).join("") : `<div style="font-size:0.84rem;color:var(--text-muted);">Записей пока нет — разберите первую неприятную ситуацию выше.</div>`}
+            `).join("") : `<div style="font-size:0.84rem;color:var(--text-muted);">${tx("abcEmpty")}</div>`}
           </div>
         </section>
       `;
@@ -5211,26 +5721,26 @@
 
       const runCycle = () => {
         if (pacerMode === "sigh") {
-          circle.textContent = "Вдох";
+          circle.textContent = tx("pacerIn");
           circle.classList.remove("exhale");
           circle.classList.add("inhale");
           pacerSubTimer = setTimeout(() => {
             if (!running) return;
-            circle.textContent = "До-вдох";
+            circle.textContent = tx("pacerHoldIn");
             pacerSubTimer = setTimeout(() => {
               if (!running) return;
-              circle.textContent = "Выдох";
+              circle.textContent = tx("pacerOut");
               circle.classList.remove("inhale");
               circle.classList.add("exhale");
             }, 1000);
           }, 2500);
         } else {
-          circle.textContent = "Вдох 4с";
+          circle.textContent = tx("pacerIn4");
           circle.classList.remove("exhale");
           circle.classList.add("inhale");
           pacerSubTimer = setTimeout(() => {
             if (!running) return;
-            circle.textContent = "Выдох 6с";
+            circle.textContent = tx("pacerOut6");
             circle.classList.remove("inhale");
             circle.classList.add("exhale");
           }, 4000);
@@ -5247,14 +5757,14 @@
       pBtn.addEventListener("click", () => {
         running = !running;
         if (running) {
-          pBtn.textContent = "Остановить";
+          pBtn.textContent = tx("pacerStop");
           runCycle();
           pacerTimer = setInterval(runCycle, 10000);
         } else {
           stopPacer();
           circle.classList.remove("inhale", "exhale");
-          circle.textContent = "Готов";
-          pBtn.textContent = "Запустить";
+          circle.textContent = tx("pacerReady");
+          pBtn.textContent = tx("pacerStart");
         }
       });
 
@@ -5267,12 +5777,12 @@
         const c = document.getElementById("abcC").value.trim();
         const dv = document.getElementById("abcD").value.trim();
         const e = document.getElementById("abcE").value.trim();
-        if (!a && !b) { showToast("Заполните хотя бы A и B"); return; }
+        if (!a && !b) { showToast(tx("abcNeedAB")); return; }
         if (!Array.isArray(state.abcde)) state.abcde = [];
         state.abcde.unshift({ date: new Date().toLocaleString("ru-RU"), a, b, c, d: dv, e });
         saveState();
         renderPlaybook(container);
-        showToast("Разбор сохранён локально");
+        showToast(tx("abcSaved"));
       });
       container.querySelectorAll("[data-del-abc]").forEach(btn => btn.addEventListener("click", () => {
         state.abcde.splice(Number(btn.dataset.delAbc), 1);
@@ -5285,33 +5795,34 @@
       container.innerHTML = `
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
-            <h2 style="margin:0;font-size:1.38rem;">О приложении «ПсихоАтлас»</h2>
-            <span class="badge badge-ok">v2.3.0 · 27.12.2026</span>
+            <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
+            <span class="badge badge-ok">v2.4.0 · 27.12.2026</span>
           </div>
-          <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">Интерактивный офлайн-справочник и набор практик самопомощи по психологии, доказательной психотерапии и сексологии. Работает на iPhone, Android, Mac и Windows.</p>
+          <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
             <div class="theory-block">
-              <h4>Как устроен прогресс</h4>
-              <p>Прогресс считается только по встроенным материалам внутри приложения: прочитанным главам хрестоматии (25 текстов), ответам в тестах (19 вопросов) и выполненным практическим разборам/кейсам (6 модулей). Внешние книги вынесены в раздел «Библиотека» и не влияют на шкалу.</p>
+              <h4>${tx("aboutProgH")}</h4>
+              <p>${tx("aboutProgP")}</p>
             </div>
             <div class="theory-block">
-              <h4>Приватность и хранение данных</h4>
-              <p>У сайта нет сервера, базы данных и регистрации. Все заметки, дневник ABCDE и настройки сохраняются исключительно локально в браузере (<code>localStorage</code>). Для переноса между устройствами используйте кнопку «Экспорт».</p>
+              <h4>${tx("aboutPrivH")}</h4>
+              <p>${tx("aboutPrivP")}</p>
             </div>
             <div class="theory-block">
-              <h4>Опорные открытые источники</h4>
-              <p>Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.</p>
+              <h4>${tx("aboutSrcH")}</h4>
+              <p>${tx("aboutSrcP")}</p>
             </div>
             <div class="theory-block">
-              <h4>Отказ от ответственности</h4>
-              <p>Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.</p>
+              <h4>${tx("aboutDiscH")}</h4>
+              <p>${tx("aboutDiscP")}</p>
             </div>
           </div>
 
           <details class="about-details">
-            <summary>История изменений (v2.3.0)</summary>
+            <summary>${tx("aboutLogSum")}</summary>
             <div class="about-details-body">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v2.4.0</strong> — полный перевод всех <strong>23 протоколов «Самопомощи»</strong> (включая 5 страниц «ЧС») и всех интерфейсных подписей (Самопомощь, дыхание, дневник ABCDE, Словарь, Библиотека, О проекте, меню) на украинский, английский, корейский и французский языки.</li>
                 <li><strong>v2.3.0</strong> — ребрендинг в <strong>«ПсихоАтлас»</strong> (убрано слово «курс» из интерфейса на всех 5 языках), обновлённая чёткая иконка приложения с принудительным обновлением кэша, убраны часы из карточек модулей и дублирующая полоса прогресса из шапки, сбалансированы кнопки главного блока («Самопомощь» и «Словарь» стали заметнее, тень у «Продолжить» мягче), история изменений и схема версий свёрнуты в раскрывающиеся блоки.</li>
                 <li><strong>v2.2.0</strong> — добавлен раздел <strong>ЧС / Опасность</strong> в «Самопомощи» (5 подробных страниц по ВОЗ PFA 2011 и 5 опорам Hobfoll 2007 — итого <strong>23 протокола</strong>), переработан главный Bento-блок прогресса.</li>
                 <li><strong>v2.1.0</strong> — 18 отдельных страниц «Самопомощи» (12 обычных + 6 сексуальных) + режим «Циклический вздох» в дыхательном тренажёре.</li>
@@ -5321,7 +5832,7 @@
           </details>
 
           <details class="about-details">
-            <summary>Схема версионирования (MAJOR.MINOR.PATCH)</summary>
+            <summary>${tx("aboutVerSum")}</summary>
             <div class="about-details-body">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px;">
                 <li><strong>MAJOR (v2.x.x):</strong> крупная перестройка архитектуры, новые языковые пакеты и смена платформы.</li>
@@ -5376,16 +5887,20 @@
       const dtc = document.getElementById("drawerTabChLbl"); if (dtc) dtc.textContent = { ru: "Главы", uk: "Глави", en: "Chapters", ko: "챕터", fr: "Chapitres" }[state.lang] || "Главы";
       const dts = document.getElementById("drawerTabSetLbl"); if (dts) dts.textContent = t("drawerSettings");
       const dpt = document.getElementById("drawerPlaybookTitle"); if (dpt) dpt.textContent = playbookLabel();
+      const dps = document.querySelector(".drawer-playbook-card span.sub"); if (dps) dps.textContent = tx("drawerSubPb");
       const labels = document.querySelectorAll(".drawer-section-label");
       if (labels[0]) labels[0].textContent = t("drawerMods");
+      if (labels[1]) labels[1].textContent = tx("drawerDispLbl");
+      if (labels[2]) labels[2].textContent = tx("drawerAppLbl");
       const mapViewLbl = { home: t("home"), module: t("course"), glossary: t("glossary"), library: t("library"), about: t("about"), playbook: playbookLabel() };
       document.querySelectorAll("#bottomTabs .btab span").forEach(sp => {
         const v = sp.closest(".btab").dataset.view;
         if (mapViewLbl[v]) sp.textContent = mapViewLbl[v];
       });
       document.querySelectorAll("[data-dgo]").forEach(b => {
-        const svg = b.querySelector("svg");
         const v = b.dataset.dgo;
+        if (v === "playbook") return;
+        const svg = b.querySelector("svg");
         if (svg && mapViewLbl[v]) b.innerHTML = svg.outerHTML + mapViewLbl[v];
       });
       ["installGuideBtn", "installGuideBtnMob"].forEach(id => { const el = document.getElementById(id); if (el) el.textContent = t("install"); });
@@ -5402,33 +5917,48 @@
       applyStaticChrome();
     };
     const LANG_CACHE = { ru: MODULES };
+    const PB_CACHE = { ru: PLAYBOOK_ITEMS };
     let RU_MODULES = MODULES;
+    let RU_PLAYBOOK = PLAYBOOK_ITEMS;
     let activeLoadedLang = "ru";
 
     async function ensureLangPack(lang) {
       const target = I18N[lang] ? lang : "ru";
       if (target === "ru") {
         MODULES = RU_MODULES;
+        PLAYBOOK_ITEMS = RU_PLAYBOOK;
         activeLoadedLang = "ru";
         return true;
       }
-      if (LANG_CACHE[target]) {
+      if (LANG_CACHE[target] && PB_CACHE[target]) {
         MODULES = LANG_CACHE[target];
+        PLAYBOOK_ITEMS = PB_CACHE[target];
         activeLoadedLang = target;
         return true;
       }
       try {
-        const res = await fetch(`./lang/${target}.json`, { cache: "no-cache" });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        const data = await res.json();
-        if (Array.isArray(data) && data.length === 6) {
-          LANG_CACHE[target] = data;
-          MODULES = data;
+        const [modRes, pbRes] = await Promise.all([
+          LANG_CACHE[target] ? Promise.resolve(null) : fetch(`./lang/${target}.json`, { cache: "no-cache" }),
+          PB_CACHE[target] ? Promise.resolve(null) : fetch(`./lang/playbook_${target}.json`, { cache: "no-cache" })
+        ]);
+        if (modRes) {
+          if (!modRes.ok) throw new Error("mod HTTP " + modRes.status);
+          const mData = await modRes.json();
+          if (Array.isArray(mData) && mData.length === 6) LANG_CACHE[target] = mData;
+        }
+        if (pbRes && pbRes.ok) {
+          const pData = await pbRes.json();
+          if (Array.isArray(pData) && pData.length === RU_PLAYBOOK.length) PB_CACHE[target] = pData;
+        }
+        if (LANG_CACHE[target]) {
+          MODULES = LANG_CACHE[target];
+          PLAYBOOK_ITEMS = PB_CACHE[target] || RU_PLAYBOOK;
           activeLoadedLang = target;
           return true;
         }
       } catch (e) {
         MODULES = RU_MODULES;
+        PLAYBOOK_ITEMS = RU_PLAYBOOK;
         activeLoadedLang = "ru";
       }
       return false;
@@ -5439,7 +5969,7 @@
       saveState();
       syncButtons();
       if (state.lang !== "ru" && !LANG_CACHE[state.lang]) {
-        showToast("Загрузка перевода...");
+        showToast(tx("loadingTr"));
       }
       await ensureLangPack(state.lang);
       renderNav();
