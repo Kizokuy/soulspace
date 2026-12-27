@@ -1,9 +1,14 @@
-const CACHE_NAME = "psykurs-pwa-v8";
+const CACHE_NAME = "psykurs-pwa-v10";
 const ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./icon.svg"
+  "./icon.svg",
+  "./lang/ru.json",
+  "./lang/uk.json",
+  "./lang/en.json",
+  "./lang/ko.json",
+  "./lang/fr.json"
 ];
 
 self.addEventListener("install", (event) => {
