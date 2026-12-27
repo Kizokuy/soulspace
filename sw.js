@@ -1,13 +1,12 @@
-const CACHE_NAME = "soulspace-pwa-v19";
+const CACHE_NAME = "soulspace-pwa-v20";
 const ASSETS = [
   "./",
   "./index.html",
-  "./manifest.webmanifest?v=320",
-  "./icon.svg?v=320",
-  "./icon-192.png?v=320",
-  "./icon-512.png?v=320",
-  "./apple-touch-icon.png?v=320",
-  "./favicon-32.png?v=320",
+  "./manifest.webmanifest?v=330",
+  "./icon-192.png?v=330",
+  "./icon-512.png?v=330",
+  "./apple-touch-icon.png?v=330",
+  "./favicon-32.png?v=330",
   "./lang/ru.json",
   "./lang/uk.json",
   "./lang/en.json",
