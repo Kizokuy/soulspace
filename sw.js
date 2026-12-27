@@ -1,4 +1,4 @@
-const CACHE_NAME = "psykurs-pwa-v13";
+const CACHE_NAME = "psykurs-pwa-v14";
 const ASSETS = [
   "./",
   "./index.html",
