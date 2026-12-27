@@ -3990,7 +3990,7 @@
         tabSubExamples: "примеры",
         tabSubCase: "кейс",
         moduleLabel: "Модуль",
-        of6: "из 6",
+        of6: "из 7",
         progressLabel: "Прогресс",
         goalLabel: "Цель",
         quickJump: "Быстрый переход по главам",
@@ -4057,7 +4057,7 @@
         tabSubExamples: "приклади",
         tabSubCase: "кейс",
         moduleLabel: "Модуль",
-        of6: "з 6",
+        of6: "з 7",
         progressLabel: "Прогрес",
         goalLabel: "Мета",
         quickJump: "Швидкий перехід по главах",
@@ -4124,7 +4124,7 @@
         tabSubExamples: "examples",
         tabSubCase: "case",
         moduleLabel: "Module",
-        of6: "of 6",
+        of6: "of 7",
         progressLabel: "Progress",
         goalLabel: "Goal",
         quickJump: "Quick jump to chapters",
@@ -4191,7 +4191,7 @@
         tabSubExamples: "예시",
         tabSubCase: "사례",
         moduleLabel: "모듈",
-        of6: "/ 6",
+        of6: "/ 7",
         progressLabel: "진행률",
         goalLabel: "학습 목표",
         quickJump: "챕터 바로가기",
@@ -4258,7 +4258,7 @@
         tabSubExamples: "exemples",
         tabSubCase: "cas",
         moduleLabel: "Module",
-        of6: "sur 6",
+        of6: "sur 7",
         progressLabel: "Progression",
         goalLabel: "Objectif",
         quickJump: "Accès rapide aux chapitres",
@@ -4910,7 +4910,7 @@
               </svg>
               <div class="ring-center"><strong>${g.pct}%</strong><span>${t("overallProgress")}</span></div>
             </div>
-            <div class="hero-gauge-meta">${g.readsDone}/${g.readsTotal} · ${g.modsComplete}/6</div>
+            <div class="hero-gauge-meta">${g.readsDone}/${g.readsTotal} · ${g.modsComplete}/${MODULES.length}</div>
           </div>
           <div class="hero-actions">
             <button type="button" class="btn hero-cta-primary" id="continueCourseBtn">
@@ -4934,7 +4934,7 @@
         <section class="stats-row fade-in">
           <div class="stat-tile"><div class="val">${g.readsDone}/${g.readsTotal}</div><div class="lbl">${t("statReads")}</div></div>
           <div class="stat-tile"><div class="val">${g.quizCorrect}/${g.quizDone || 0}</div><div class="lbl">${t("statQuiz")}</div></div>
-          <div class="stat-tile"><div class="val">${g.modsComplete}/6</div><div class="lbl">${t("statMods")}</div></div>
+          <div class="stat-tile"><div class="val">${g.modsComplete}/${MODULES.length}</div><div class="lbl">${t("statMods")}</div></div>
           <div class="stat-tile"><div class="val">🔥 ${state.streak.count || 1}</div><div class="lbl">${t("statStreak")}</div></div>
         </section>
 
@@ -8727,7 +8727,7 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.10.1)",
+        aboutLogSum: "История изменений (v3.10.2)",
         aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)",
         modBackHome: "← Главная",
         modNext: "Далее:",
@@ -8863,7 +8863,7 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.10.1)",
+        aboutLogSum: "Історія змін (v3.10.2)",
         aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)",
         modBackHome: "← Головна",
         modNext: "Далі:",
@@ -8999,7 +8999,7 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.10.1)",
+        aboutLogSum: "Changelog (v3.10.2)",
         aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)",
         modBackHome: "← Home",
         modNext: "Next:",
@@ -9135,7 +9135,7 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.10.1)",
+        aboutLogSum: "변경 이력 (v3.10.2)",
         aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)",
         modBackHome: "← 홈",
         modNext: "다음:",
@@ -9271,7 +9271,7 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.10.1)",
+        aboutLogSum: "Historique des versions (v3.10.2)",
         aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)",
         modBackHome: "← Accueil",
         modNext: "Suivant :",
@@ -10238,7 +10238,7 @@
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.10.1 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.10.2 · 27.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -10261,7 +10261,7 @@
           </div>
 
           <div class="theory-block" style="margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
-            <p style="margin:0;font-size:0.87rem;flex:1;min-width:220px;"><strong>Последнее обновление — v3.10.1:</strong> полный перевод <strong>Модуля 7 «Психодинамика и глубинная психология»</strong> и его SVG-схемы («Лестница психологических защит и фильтр переноса») на <strong>украинский, английский, корейский и французский</strong> языки.</p>
+            <p style="margin:0;font-size:0.87rem;flex:1;min-width:220px;"><strong>Последнее обновление — v3.10.2:</strong> исправлены оставшиеся счётчики <code>0/6</code> → динамические <code>/${MODULES.length}</code> (<strong>0/7</strong> на главной и <strong>из 7</strong> в заголовках модулей на всех 5 языках).</p>
             <button type="button" class="btn btn-sm" id="checkUpdateBtn">↻ Проверить</button>
           </div>
 
@@ -10269,6 +10269,7 @@
             <summary>${tx("aboutLogSum")} — прошлые обновления</summary>
             <div class="about-details-body about-history-scroll">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.10.1</strong> — полный перевод Модуля 7 и его SVG-схемы на украинский, английский, корейский и французский.</li>
                 <li><strong>v3.10.0</strong> — добавлен Модуль 7 «Психодинамика и глубинная психология» (SVG-схема защит и переноса, 4 главы, тест, кейс, алгоритм самоанализа).</li>
                 <li><strong>v3.9.0</strong> — «Самопомощь» расширена до 85 протоколов (5 языков) и добавлена постраничная навигация (8/10/15/20 на страницу).</li>
                 <li><strong>v3.8.0</strong> — «Самопомощь» расширена до 35 протоколов (5 языков), мгновенный поиск, режим Список/Карточки и Импорт JSON.</li>
