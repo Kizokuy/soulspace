@@ -872,5 +872,461 @@
     "script": "« Mon organisme évacue simplement une immense surcharge. Je peux prendre mon temps et m'accorder du repos, du sommeil et de la chaleur. Ce qui est arrivé est derrière moi — en ce moment je suis en sécurité. »",
     "trap": "N'essayez pas de « noyer » l'anxiété ou l'insomnie dans l'alcool (il détruit le sommeil paradoxal REM dont le cerveau a besoin pour traiter les souvenirs), et ne prenez pas de calmants forts ou benzodiazépines au hasard sans prescription médicale — ils peuvent entraver la récupération naturelle.",
     "flag": "Consultez un psychiatre ou un thérapeute spécialisé dans le trauma si, au bout d'environ 4 semaines, persistent des flashbacks ou cauchemars pénibles, l'évitement de tout ce qui rappelle l'événement, une impression permanente de danger, un engourdissement émotionnel ou une insomnie sévère. Ces soins sont très efficaces."
+  },
+  {
+    "id": "boundaries",
+    "cat": "life",
+    "tag": "Limites",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Limites personnelles et savoir dire « non » sans culpabiliser",
+    "summary": "Comment refuser calmement, supporter le mécontentement des autres et cesser de dire oui à votre propre détriment.",
+    "soothe": "Refuser n'est ni une agression ni une trahison. Lorsque vous dites honnêtement « non » à la demande de quelqu'un, vous dites en réalité <strong>« oui » à votre sommeil, à votre santé et au respect de vos relations</strong>. Un léger sentiment de culpabilité face à une nouvelle compétence est normal et passe vite.",
+    "why": "L'habitude de vouloir faire plaisir à tout le monde (people-pleasing) se développe souvent comme une stratégie de sécurité : on craint que la déception de l'autre ne détruise le lien. Pourtant, un « oui » chronique à contrecœur accumule une colère sourde et mène à des réactions brusques ou à une mise à distance.",
+    "steps": [
+      "<strong>Accordez-vous une pause avant de répondre :</strong> au lieu d'un « oui, bien sûr » automatique, dites <em>« Je vérifie mon emploi du temps et je te réponds dans une heure »</em>.",
+      "<strong>La formule « bref et chaleureux » :</strong> un « non » bienveillant ne nécessite pas de longues justifications (les excuses excessives sonnent comme une invitation à débattre).",
+      "<strong>Nommez votre limite plutôt que la faute de l'autre :</strong> « Je ne pourrai pas prendre cela en charge cette semaine » au lieu de « tu me refiles toujours tout ».",
+      "<strong>Supportez le premier moment de gêne :</strong> l'autre personne a le droit d'être un peu déçue ; votre rôle n'est pas de la sauver de cette émotion, mais de rester calme.",
+      "<strong>Utilisez le « disque rayé » en cas de pression :</strong> répétez la même phrase avec douceur et fermeté, sans hausser la voix."
+    ],
+    "techniques": [
+      {
+        "name": "Technique DBT DEAR MAN (refuser sans abîmer le lien)",
+        "desc": "Describe → Express → Assert → Reinforce + Mindful (garder le cap) + Appear confident + Negotiate.",
+        "src": "Marsha Linehan — DBT Skills Training"
+      },
+      {
+        "name": "Méthode du « disque rayé » (affirmation de soi)",
+        "desc": "Répéter calmement sa limite sans entrer dans le débat ni se justifier réduit la pression manipulatoire.",
+        "src": "Manuel Smith — When I Say No, I Feel Guilty"
+      },
+      {
+        "name": "Différenciation des responsabilités",
+        "desc": "Vous êtes responsable de l'honnêteté et du respect de votre ton ; l'autre personne est responsable de sa réaction à votre refus.",
+        "src": "Thérapie cognitivo-comportementale (CBT) / ACT"
+      }
+    ],
+    "script": "« C'est important pour moi de te soutenir, mais là je ne suis pas prêt(e) à prendre cela sur moi. On peut y revenir la semaine prochaine ou trouver une autre solution. »",
+    "trap": "N'inventez pas de prétextes alambiqués et ne vous excusez pas cinq fois de suite : cela fragilise votre limite et invite l'autre à insister davantage.",
+    "flag": "Si un refus entraîne régulièrement de l'intimidation, du chantage, un contrôle financier ou relationnel, ou des menaces physiques, ce n'est plus une question de limites mais une situation d'insécurité ; tournez-vous vers des professionnels ou des services d'aide."
+  },
+  {
+    "id": "burnout",
+    "cat": "life",
+    "tag": "Burn-out",
+    "mod": "m4",
+    "readMin": "5 min",
+    "title": "Épuisement professionnel (burn-out) et perte de sens au travail",
+    "summary": "Comment distinguer la fatigue du burn-out, retrouver de vrais temps de récupération et ne pas attendre que le corps « éteigne la lumière ».",
+    "soothe": "Le burn-out ne signifie pas que vous êtes devenu(e) « paresseux(se) » ou que vous avez « perdu votre caractère ». C'est le <strong>résultat logique d'un travail prolongé sans récupération suffisante</strong> et sans sentiment d'avoir prise sur le résultat. On peut en sortir, mais pas en donnant un nouveau coup d'accélérateur.",
+    "why": "Dans la CIM-11, l'épuisement professionnel (`QD85`) est défini comme un phénomène professionnel comportant trois marqueurs : un épuisement de l'énergie, une distance mentale ou un cynisme grandissant vis-à-vis du travail, et une baisse de l'efficacité professionnelle.",
+    "steps": [
+      "<strong>Colmatez les « seaux percés » :</strong> listez les 3 principales fuites d'énergie de la semaine (réunions inutiles, messages tardifs, tâches des autres) et coupez-en au moins une.",
+      "<strong>Déconnexion psychologique après le travail (Sonnentag) :</strong> instaurez un rituel clair de fin de journée (fermer l'ordinateur → changer de vêtements → sortir 10 minutes prendre l'air, sans messageries pro).",
+      "<strong>Séparez votre identité de votre poste :</strong> vous ne vous résumez pas à votre rendement du jour. Réintroduisez une activité par semaine sans KPI ni objectif d'utilité.",
+      "<strong>Vérifiez le corps et le sommeil :</strong> un manque de sommeil chronique, une carence en fer ou en vitamine D, ou une hypothyroïdie se déguisent souvent en burn-out.",
+      "<strong>Repensez la charge de manière structurelle :</strong> si les conditions sont objectivement intenables, de simples vacances ne réparent pas le système — une discussion sur les tâches, les limites ou un changement de rôle est nécessaire."
+    ],
+    "techniques": [
+      {
+        "name": "Les 4 piliers de la récupération (Sonnentag & Fritz)",
+        "desc": "Déconnexion psychologique du travail, relaxation corporelle, petit loisir de maîtrise et sentiment de contrôle sur son temps libre.",
+        "src": "Sonnentag & Fritz (2007), Recovery Experience Questionnaire"
+      },
+      {
+        "name": "Différencier burn-out et dépression",
+        "desc": "Le burn-out est généralement lié au travail et s'atténue avec un repos prolongé ; la dépression envahit toutes les sphères de la vie (sommeil, plaisir, estime de soi).",
+        "src": "WHO CIM-11 QD85 vs 6A70"
+      },
+      {
+        "name": "Recalibrage par les valeurs (ACT)",
+        "desc": "Aide à distinguer la fatigue liée à la surcharge de celle provoquée par des tâches dénuées de sens ou contraires à vos valeurs.",
+        "src": "Steven Hayes — ACT"
+      }
+    ],
+    "script": "« Je suis épuisé(e), pas cassé(e). Cette semaine, mon KPI principal est de récupérer du sommeil et de retirer une obligation superflue, pas de m'en demander encore plus. »",
+    "trap": "N'essayez pas de « tenir jusqu'aux vacances à coups de café et de boissons énergisantes » : maintenir le système nerveux sympathique sous tension mène à des effondrements somatiques et à une forte apathie dès le premier jour de repos.",
+    "flag": "Si, même après 2 à 3 semaines de repos, persistent un sentiment de vide, des réveils précoces, une perte de plaisir pour vos activités habituelles et des pensées d'absurdité, consultez un médecin ou un psychiatre pour écarter une dépression ou une cause organique."
+  },
+  {
+    "id": "jealousy",
+    "cat": "life",
+    "tag": "Jalousie",
+    "mod": "m2",
+    "readMin": "4 min",
+    "title": "Jalousie, méfiance et peur de perdre son partenaire",
+    "summary": "Comment arrêter de vérifier le téléphone, distinguer l'anxiété d'attachement des faits et parler calmement.",
+    "soothe": "La jalousie aiguë fait l'effet d'un coup physique dans le ventre, parce qu'elle ne cache pas un « mauvais caractère », mais la <strong>peur de perdre un être cher et la vulnérabilité de l'attachement</strong>. Vous pouvez traverser cette vague sans détruire la relation par un interrogatoire.",
+    "why": "Avec un style d'attachement anxieux, toute incertitude (une réponse tardive, un « j'aime » sur les réseaux) active instantanément le scénario d'abandon. Vérifier le téléphone procure un soulagement d'une seconde, mais renforce le cycle de méfiance (renforcement négatif).",
+    "steps": [
+      "<strong>Règle de la pause avant de vérifier ou d'accuser :</strong> vous sentez une montée d'angoisse ? Attendez 10 minutes sans envoyer de message ni fouiller les réseaux.",
+      "<strong>Séparez les faits des suppositions :</strong> le fait est « a répondu au bout de 3 heures » ; la supposition est « il/elle ne m'aime plus / me trompe sûrement ».",
+      "<strong>Nommez l'émotion vulnérable sous la colère :</strong> derrière la brusquerie se cachent souvent « j'ai peur d'être inutile / remplacé(e) » et « je manque de proximité ».",
+      "<strong>Demandez un geste clair plutôt que du contrôle :</strong> « Je me sens plus apaisé(e) quand on convient d'un petit message si tu as du retard ».",
+      "<strong>Laissez tomber les « rituels de réassurance » :</strong> demander dix fois par jour « tu m'aimes vraiment ? » ne soigne pas l'anxiété, cela entretient la dépendance à la vérification."
+    ],
+    "techniques": [
+      {
+        "name": "Théorie de l'attachement (comportements de protestation)",
+        "desc": "Reconnaître les réactions automatiques « interrogatoire / vérification / retrait silencieux » permet de les remplacer par une expression directe du besoin.",
+        "src": "Bowlby & Ainsworth; Amir Levine"
+      },
+      {
+        "name": "Réévaluation cognitive des faits (CBT)",
+        "desc": "Examiner des explications alternatives freine la catastrophisation et ramène dans le lien réel.",
+        "src": "Aaron & Judith Beck — CBT"
+      },
+      {
+        "name": "Message en « je » sur la peur (NVC / Gottman)",
+        "desc": "Exprimer sa propre vulnérabilité suscite l'envie de soutenir plutôt que de se défendre.",
+        "src": "Gottman; Marshall Rosenberg (NVC)"
+      }
+    ],
+    "script": "« Je sens monter la peur de te perdre en ce moment, et je n'ai pas envie de t'accuser ni de te contrôler. Ça m'aiderait simplement beaucoup d'avoir un peu de ta chaleur et qu'on parle calmement. »",
+    "trap": "Ne fouillez pas les conversations privées et n'organisez pas de « tests de fidélité » : cela détruit la confiance plus vite que la jalousie elle-même et vous enferme dans une surveillance chronique.",
+    "flag": "S'il existe des faits réels de tromperie, de mensonge, de gaslighting ou une jalousie contrôlante chronique qui vous gâche la vie depuis des mois, consulter un thérapeute de couple ou individuel peut être très utile."
+  },
+  {
+    "id": "breakup",
+    "cat": "life",
+    "tag": "Rupture",
+    "mod": "m3",
+    "readMin": "5 min",
+    "title": "Rupture amoureuse et pensées obsédantes envers un ex-partenaire",
+    "summary": "Pourquoi le cerveau réagit comme en état de manque, à quoi sert la pause numérique et comment se retrouver peu à peu.",
+    "soothe": "La douleur physique dans la poitrine, l'insomnie et l'envie d'écrire au milieu de la nuit sont une <strong>réaction neurochimique normale de sevrage après la perte d'un lien d'attachement</strong>, et non la preuve que vous « ne survivrez pas sans lui/elle ». Le pic aigu finit toujours par s'apaiser.",
+    "why": "La perte d'un partenaire active les mêmes zones cérébrales que la douleur physique et le retrait d'une récompense (chute de dopamine et d'ocytocine, pic de cortisol). Regarder sans cesse d'anciennes photos et conversations relance la boucle dopaminergique d'attente.",
+    "steps": [
+      "<strong>« Quarantaine » numérique de 30 jours minimum :</strong> masquez ou désabonnez-vous des réseaux de votre ex, archivez vos photos communes (inutile de les supprimer, mettez-les juste hors de vue).",
+      "<strong>Assurez le minimum vital physique :</strong> sommeil, eau, repas chaud et contact avec au moins une personne réelle chaque jour.",
+      "<strong>Écrivez une « lettre sans l'envoyer » :</strong> déversez toute votre colère, votre tendresse et vos questions sur le papier pour que votre esprit arrête de rejouer le même dialogue.",
+      "<strong>Liste de réalité (déconstruire l'idéalisation) :</strong> notez honnêtement 5 choses qui étaient difficiles ou douloureuses à supporter dans cette relation.",
+      "<strong>Retrouvez un repère « à vous » dans la journée :</strong> une activité, un trajet ou un loisir sans aucun lien avec votre ex."
+    ],
+    "techniques": [
+      {
+        "name": "Modèle du double processus du deuil (Stroebe & Schut)",
+        "desc": "Un deuil sain alterne des moments de tristesse avec des moments d'ancrage dans le quotidien, le travail et la récupération.",
+        "src": "Stroebe & Schut (1999), Dual Process Model"
+      },
+      {
+        "name": "Réduction des déclencheurs (contrôle de l'environnement)",
+        "desc": "Chaque story consultée prolonge le cycle « espoir → coupure → douleur ». Limiter les stimuli accélère l'adaptation.",
+        "src": "CBT / prévention comportementale des rechutes"
+      },
+      {
+        "name": "Écriture expressive (Pennebaker)",
+        "desc": "Un court écrit structuré sur ses émotions aide le cerveau à intégrer l'événement comme une histoire révolue.",
+        "src": "James Pennebaker — Expressive Writing"
+      }
+    ],
+    "script": "« J'ai mal parce que je suis capable de m'attacher sincèrement. Je ne suis pas obligé(e) d'écrire aujourd'hui pour calmer cette douleur ; je vais simplement m'accorder un jour de silence et de soin en plus. »",
+    "trap": "Ne cherchez pas la « dernière conversation parfaite » qui effacerait toute la douleur : elle ne fait généralement que rouvrir la plaie. Et n'entrez pas dans une nouvelle relation dès le premier mois uniquement pour combler le vide.",
+    "flag": "Si, après plusieurs mois, la douleur paralyse totalement votre quotidien, coupe le sommeil ou l'appétit, ou s'accompagne d'idées suicidaires, demandez sans attendre l'aide d'un psychothérapeute, d'un médecin ou d'une ligne d'écoute."
+  },
+  {
+    "id": "health_anxiety",
+    "cat": "life",
+    "tag": "Santé",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Anxiété de santé et recherche compulsive de symptômes en ligne",
+    "summary": "Comment sortir du cercle vicieux des prises de pouls, du contrôle permanent des symptômes et des diagnostics effrayants sur internet.",
+    "soothe": "L'envie de vérifier un symptôme sur un moteur de recherche est compréhensible : vous voulez simplement vous rassurer. Mais le paradoxe est que <strong>plus on surveille son corps, plus les sensations ordinaires deviennent bruyantes</strong>. L'apaisement revient par la confiance dans les faits et l'espacement des vérifications.",
+    "why": "Dans l'anxiété de santé (cybercondrie), le cerveau scrute le corps comme un radar. L'attention sélective amplifie le pouls, les picotements et les tensions ; les recherches en ligne affichent toujours le pire scénario ; et les vérifications répétées ancrent la croyance « je suis gravement malade ».",
+    "steps": [
+      "<strong>Règle du « stop-Google » :</strong> décidez de ne plus chercher vos symptômes en ligne ; si un signe vous inquiète vraiment, notez la question pour un vrai médecin.",
+      "<strong>Limitez les vérifications corporelles :</strong> au lieu de prendre votre pouls ou votre température 15 fois par jour, limitez-vous à 1 fois maximum (sauf prescription médicale).",
+      "<strong>Distinguez le « bruit normal du corps » de la maladie :</strong> un système nerveux fatigué provoque facilement boule dans la gorge, acouphènes, gêne respiratoire passagère et tressautements musculaires.",
+      "<strong>Reportez l'inquiétude de 15 minutes (ou au lendemain) :</strong> « Si cela me fait encore peur demain à 14 h, je déciderai alors de prendre rendez-vous ».",
+      "<strong>Appuyez-vous sur un seul médecin :</strong> faites un bilan de base adapté une seule fois plutôt que d'enchaîner cinq examens identiques pour un soulagement temporaire."
+    ],
+    "techniques": [
+      {
+        "name": "Exposition avec prévention des vérifications (ERP / CBT)",
+        "desc": "Renoncer progressivement aux recherches répétées et à l'auto-palpation apprend au cerveau à tolérer l'incertitude corporelle normale.",
+        "src": "Salkovskis & Warwick — CBT for Health Anxiety"
+      },
+      {
+        "name": "Modèle de l'attention sélective",
+        "desc": "Plus vous écoutez votre cœur ou votre ventre de près, plus vous percevez nettement leur fonctionnement physiologique ordinaire.",
+        "src": "CBT de l'anxiété de santé (NICE / StatPearls)"
+      },
+      {
+        "name": "Tolérance à l'incertitude",
+        "desc": "Aucun examen ne garantit 100 % de risque zéro à vie : la sérénité repose sur des soins raisonnables et l'acceptation d'une part d'incertitude.",
+        "src": "ACT / CBT"
+      }
+    ],
+    "script": "« Mon radar d'anxiété vient de se rallumer. Cette sensation physique est désagréable, mais pas forcément dangereuse. Je ferme les recherches et je m'accorde de vivre cette heure dans le réel. »",
+    "trap": "Ne demandez pas dix fois par jour à vos proches « tu es sûr(e) que ce n'est pas un infarctus ? » : le soulagement ne dure que quelques minutes et entretient le cycle anxieux.",
+    "flag": "Les vrais « drapeaux rouges » nouveaux (douleur thoracique intense, essoufflement au repos, fièvre élevée persistante, saignement, faiblesse brutale d'un membre ou de la parole) nécessitent toujours un examen médical en personne : ne mettez pas tout sur le compte de l'anxiété."
+  },
+  {
+    "id": "social_anxiety",
+    "cat": "life",
+    "tag": "Relations sociales",
+    "mod": "m1",
+    "readMin": "4 min",
+    "title": "Anxiété sociale, gêne et peur du jugement",
+    "summary": "Comment moins se demander « ce qu'on va penser de moi », tourner son attention vers l'extérieur et être plus à l'aise avec les autres.",
+    "soothe": "Vous vous jugez presque certainement dix fois plus sévèrement que votre entourage. La plupart des gens sont occupés par eux-mêmes, leur liste de tâches et l'image <em>qu'eux-mêmes</em> renvoient : <strong>presque personne ne remarque ni ne retient vos hésitations ou une légère rougeur</strong>.",
+    "why": "En situation sociale, une personne anxieuse allume une « caméra interne » (attention focalisée sur soi) et surveille constamment son visage ou sa voix. Cela surcharge la mémoire de travail et crée une sensation de malaise, même sans aucun échec réel.",
+    "steps": [
+      "<strong>Tournez la caméra vers l'extérieur :</strong> pendant une conversation, observez la couleur des yeux de votre interlocuteur, son intonation et son propos plutôt que « comment je tiens mes mains ».",
+      "<strong>Lâchez les « comportements de sécurité » :</strong> ne vous réfugiez pas sans cesse sur votre téléphone et ne répétez pas chaque phrase avant d'entrer — cela maintient la peur.",
+      "<strong>Règle du projecteur (Gilovich) :</strong> rappelez-vous que les autres remarquent environ 2 à 3 fois moins vos petits détails que vous ne l'imaginez.",
+      "<strong>Posez une question ouverte simple :</strong> le meilleur moyen de dissiper la gêne est une curiosité sincère (« comment s'est passée ta semaine ? », « qu'est-ce qui t'a plu ? »).",
+      "<strong>Une progression douce de contacts :</strong> un sourire à la caisse → un mot au voisin → un message dans un groupe → une rencontre de 40 minutes."
+    ],
+    "techniques": [
+      {
+        "name": "Modèle de Clark et Wells (bascule de l'attention)",
+        "desc": "Passer de l'auto-observation au monde extérieur diminue nettement la tension corporelle et rend la parole plus naturelle.",
+        "src": "Clark & Wells (1995), Cognitive Model of Social Phobia"
+      },
+      {
+        "name": "L'effet projecteur (Gilovich et al., 2000)",
+        "desc": "Des expériences classiques ont montré que nous surestimons fortement l'attention que les autres portent à nos erreurs et à notre apparence.",
+        "src": "Gilovich, Medvec & Savitsky (2000), JPSP"
+      },
+      {
+        "name": "Expérience comportementale",
+        "desc": "Introduire volontairement une petite « imperfection » (faire répéter, marquer une pause) pour constater que le monde ne s'effondre pas.",
+        "src": "CBT de l'anxiété sociale"
+      }
+    ],
+    "script": "« Je n'ai pas besoin d'être l'âme de la soirée ni d'être brillant(e). Il suffit d'être une personne calme et présente, sincèrement intéressée par ce que dit l'autre. »",
+    "trap": "Ne disséquez pas vos conversations mot par mot avant de dormir (« pourquoi j'ai fait cette blague à 18 h 14 ? ») : ce « post-mortem » nocturne transforme un échange ordinaire en souvenir effrayant.",
+    "flag": "Si la peur du regard des autres conduit à un isolement complet, à l'abandon du travail ou des études, ou à la panique dès que vous sortez de chez vous, un suivi en CBT spécialisé pour l'anxiété sociale est la prise en charge la plus efficace."
+  },
+  {
+    "id": "perfectionism",
+    "cat": "life",
+    "tag": "Perfectionnisme",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Perfectionnisme et blocage du « parfait ou rien »",
+    "summary": "Comment s'autoriser le « suffisamment bien », terminer ce qu'on entreprend et cesser de reporter sa vie au jour idéal.",
+    "soothe": "Derrière le perfectionnisme se cache rarement de l'arrogance, mais plutôt la <strong>peur qu'un travail imparfait — et nous-mêmes avec — soit rejeté</strong>. Pourtant, une étape « suffisamment bonne » et achevée vaut toujours plus qu'un brouillon génial qui reste dans la tête.",
+    "why": "Le perfectionnisme inadapté repose sur une pensée dichotomique (« 100 % ou 0 % »). La barre est placée si haut que même commencer déclenche anxiété et procrastination, et chaque réussite semble « insuffisante ».",
+    "steps": [
+      "<strong>Règle des 70 % (version MVP) :</strong> rendez ou terminez volontairement un brouillon à 70 % — bien souvent, cela suffit déjà à répondre au besoin.",
+      "<strong>Limitez le temps de peaufinage :</strong> réglez un minuteur : « 25 minutes de retouches, puis j'envoie ».",
+      "<strong>Interrogez le prix de la perfection :</strong> qu'est-ce que passer de 90 % à 100 % apportera concrètement, et combien de sommeil ou d'énergie cela va-t-il coûter ?",
+      "<strong>Séparez le résultat de votre valeur :</strong> une présentation imparfaite signifie seulement « on peut améliorer ce graphique », et non « je suis un(e) raté(e) ».",
+      "<strong>Petit entraînement à l'imperfection :</strong> envoyez un message légèrement informel, partagez une ébauche de travail, accordez-vous du repos même si la liste de tâches n'est pas finie."
+    ],
+    "techniques": [
+      {
+        "name": "Restructuration cognitive du « tout ou rien »",
+        "desc": "Passer du binaire « parfait / échec » à une échelle de 0 à 100 % redonne du réalisme et le plaisir du travail accompli.",
+        "src": "Shafran, Egan & Wade — Overcoming Perfectionism (CBT)"
+      },
+      {
+        "name": "Principe du « suffisamment bien » (satisficing)",
+        "desc": "Les travaux de Schwartz montrent que les personnes qui visent une option « suffisamment bonne » sont plus sereines et satisfaites que les maximalistes.",
+        "src": "Barry Schwartz — The Paradox of Choice"
+      },
+      {
+        "name": "Expérience comportementale (time-boxing)",
+        "desc": "Vérifier dans la réalité : quelqu'un va-t-il vraiment vous sanctionner pour un travail réalisé à 80 % ?",
+        "src": "CBT du perfectionnisme"
+      }
+    ],
+    "script": "« Fait à 75 % et bien réel vaut mieux que parfait dans ma tête et jamais livré. Cette version est déjà suffisamment bonne pour avancer. »",
+    "trap": "Ne présentez pas le perfectionnisme comme « un défaut utile » : cliniquement, un perfectionnisme rigide augmente nettement le risque de burn-out, d'anxiété et de dépression.",
+    "flag": "Si la quête de perfection vous prive de sommeil, abîme votre santé (y compris par des restrictions alimentaires ou sportives rigides) ou paralyse totalement votre travail, un accompagnement thérapeutique (CBT/ACT) est recommandé."
+  },
+  {
+    "id": "body_image",
+    "cat": "life",
+    "tag": "Image du corps",
+    "mod": "m5",
+    "readMin": "4 min",
+    "title": "Rejet de son corps et fatigue du jugement esthétique",
+    "summary": "Passer de la guerre contre le miroir à un respect neutre de son corps et à des soins bienveillants.",
+    "soothe": "Vous n'avez pas à « adorer follement chaque pli » chaque matin : ce grand écart sonne souvent faux. Il est beaucoup plus honnête et apaisant de commencer par la <strong>neutralité corporelle : voici mon corps vivant, qui me porte à travers la vie, et il n'a pas l'obligation d'être un décor</strong>.",
+    "why": "Les réseaux sociaux et leurs algorithmes comparent sans cesse un corps vivant ordinaire à des images figées et filtrées. Les vérifications incessantes dans le miroir (body checking) et les régimes stricts ne font qu'accentuer la fixation et la honte.",
+    "steps": [
+      "<strong>Faites le tri dans vos fils d'actualité :</strong> désabonnez-vous pendant un mois des comptes qui déclenchent de la honte ou l'envie urgente de vous « transformer ».",
+      "<strong>Stoppez le « scan » permanent du corps :</strong> cessez de vous peser et d'examiner vos défauts plusieurs fois par jour.",
+      "<strong>Remplacez le jugement par la fonction :</strong> au lieu de « mes jambes / mon ventre sont horribles », essayez « mes jambes m'ont ramené(e) chez moi, mon corps sait respirer, serrer dans ses bras et sentir la chaleur ».",
+      "<strong>Habillez-vous pour votre corps actuel :</strong> les vêtements trop serrés « pour quand j'aurai maigri » dans l'armoire agissent comme un rappel quotidien de honte.",
+      "<strong>Le soin plutôt que la punition :</strong> choisissez le mouvement et l'alimentation pour le tonus et le plaisir, pas pour « compenser » ce que vous avez mangé."
+    ],
+    "techniques": [
+      {
+        "name": "Neutralité corporelle",
+        "desc": "Alternative durable à la positivité toxique : l'attention se déplace de *l'apparence* du corps vers *ce qu'il vous permet de vivre*.",
+        "src": "Revues sur la psychologie de l'image corporelle (Tylka & Wood-Barcalow)"
+      },
+      {
+        "name": "Réduction des vérifications corporelles (body checking)",
+        "desc": "Passer moins de temps devant le miroir et réduire les comparaisons photo diminue nettement la focalisation anxieuse sur l'apparence.",
+        "src": "CBT-E (Fairburn)"
+      },
+      {
+        "name": "Autocompassion envers le corps (Neff)",
+        "desc": "La bienveillance envers l'imperfection réduit le risque de craquages alimentaires et de honte chronique.",
+        "src": "Kristin Neff; revues sur l'image corporelle positive"
+      }
+    ],
+    "script": "« Mon corps n'est ni un examen ni une vitrine. Je n'ai pas besoin de le changer aujourd'hui pour mériter le respect, de beaux vêtements et le droit de profiter de la vie. »",
+    "trap": "Ne reportez pas la joie, les vacances, les photos et l'intimité à « quand j'aurai perdu 5 kg / corrigé ça » : votre vie se passe dans votre corps dès aujourd'hui.",
+    "flag": "Si les pensées sur le poids ou la silhouette occupent des heures chaque jour, ou s'accompagnent de restrictions sévères, de comportements de purge, de crises d'hyperphagie ou de panique devant le miroir, consultez un spécialiste des troubles des conduites alimentaires (CBT-E) ou un psychiatre."
+  },
+  {
+    "id": "consent_talk",
+    "cat": "sex",
+    "tag": "Dialogue dans le couple",
+    "mod": "m6",
+    "readMin": "4 min",
+    "title": "Comment parler de ses désirs, fantasmes et limites au lit",
+    "summary": "Une conversation douce en dehors de la chambre, le principe du « feu tricolore » et comment dépasser la peur de blesser son partenaire.",
+    "soothe": "Même les partenaires qui s'aiment ne savent pas lire dans les pensées. Parler de ses préférences et de ses « non » n'est <strong>pas une exigence gênante, mais le chemin le plus court vers un plaisir et une sécurité réels pour vous deux</strong>.",
+    "why": "Le silence au lit naît souvent de la peur de paraître « bizarre » ou « maladroit ». Résultat : chacun agit à l'aveugle, la déception s'accumule et le désir baisse. Une conversation tranquille en journée et habillés réduit considérablement la vulnérabilité.",
+    "steps": [
+      "<strong>Parlez-en en dehors d'une dispute ou du moment intime :</strong> le meilleur moment est une promenade ou une soirée calme, sans tension ni attente de mise en pratique immédiate.",
+      "<strong>Commencez par ce qui vous plaît déjà :</strong> « J'aime vraiment quand tu… » — la valorisation désamorce les réflexes défensifs.",
+      "<strong>Utilisez une liste « Oui / Peut-être / Non » :</strong> chacun coche tranquillement de son côté pour repérer facilement les envies communes, sans pression.",
+      "<strong>Soyez précis(e) plutôt que d'utiliser des sous-entendus :</strong> « un peu plus lentement et plus doucement » ou « j'aime quand tu commences par m'embrasser le cou » fonctionne bien mieux que « fais comme il faut ».",
+      "<strong>Garantissez le droit à la « pause » :</strong> savoir que « chacun peut arrêter à tout moment sans rancune » augmente étonnamment la détente et le désir."
+    ],
+    "techniques": [
+      {
+        "name": "Grille « Oui / Peut-être / Non » (Yes/No/Maybe)",
+        "desc": "Un outil ludique et structuré pour explorer ses limites et désirs sans peur du rejet ni improvisation gênante.",
+        "src": "Sexothérapie clinique / modèle PLISSIT"
+      },
+      {
+        "name": "Rétroaction positive (Sensate Focus)",
+        "desc": "Au lieu de « tu ne fais pas bien », réorientez calmement la main, le rythme ou la pression en disant « et si on essayait comme ça ? ».",
+        "src": "Weiner & Avery-Clark (2014/2017)"
+      },
+      {
+        "name": "Consentement actif (enthousiasme et confort)",
+        "desc": "Un consentement sain peut être retiré à tout moment : c'est la base de la sécurité émotionnelle et de la confiance dans le couple.",
+        "src": "WHO (standards de santé sexuelle)"
+      }
+    ],
+    "script": "« J'aime beaucoup notre intimité et j'ai envie qu'on se sente encore mieux tous les deux. Ça te dirait qu'on prenne un moment calme pour parler de ce qui nous fait le plus plaisir et de ce qu'on préfère éviter ? »",
+    "trap": "Ne gardez pas le silence et ne simulez pas le plaisir « pour ne pas décevoir » : votre partenaire continuera à répéter ce qui ne vous convient pas, et la distance grandira.",
+    "flag": "Si l'un des partenaires ignore un « stop », culpabilise, humilie ou force le consentement par la colère ou le chantage, il s'agit d'une atteinte à la sécurité et aux limites : tournez-vous vers un professionnel ou un service spécialisé."
+  },
+  {
+    "id": "body_shame_sex",
+    "cat": "sex",
+    "tag": "Honte du corps au lit",
+    "mod": "m6",
+    "readMin": "4 min",
+    "title": "Honte de son corps pendant l'intimité (le phénomène de spectateur)",
+    "summary": "Comment cesser de s'observer « depuis le plafond » et quitter ses pensées sur son ventre ou ses angles pour revenir aux sensations réelles.",
+    "soothe": "Pendant l'intimité, votre partenaire ne vous note presque jamais comme un jury de concours : il ou elle est absorbé(e) par <strong>la chaleur, votre odeur, le toucher et le plaisir d'être avec vous</strong>. L'anxiété liée à l'apparence vole avant tout vos propres sensations.",
+    "why": "Le phénomène de <em>spectatoring</em> (Masters et Johnson) : on sort mentalement de son corps pour s'observer d'un regard critique extérieur. Les ressources cognitives partent dans l'évaluation esthétique — l'excitation et l'orgasme chutent aussitôt (SIS1 élevé).",
+    "steps": [
+      "<strong>Allégez l'environnement au départ :</strong> lumière douce et chaude, température agréable, musique — autorisez-vous des conditions qui facilitent la détente.",
+      "<strong>Interrompez l'auto-observation :</strong> dès que survient la pensée « à quoi est-ce que je ressemble là ? », ramenez doucement l'attention vers une sensation concrète (la chaleur d'une main, un tissu, la respiration de l'autre).",
+      "<strong>Une transition douce plutôt que la nudité totale d'emblée :</strong> garder un t-shirt ou une pénombre n'est pas un « échec », c'est un pont vers le confort.",
+      "<strong>Revenez au toucher (Sensate Focus 1) :</strong> fermer les yeux pendant 5 minutes aide le cerveau à passer de la « caméra au plafond » à la peau et aux sensations.",
+      "<strong>Partagez des mots chaleureux :</strong> un sincère « ça me fait du bien de te sentir près de moi » ancre davantage que des compliments généraux."
+    ],
+    "techniques": [
+      {
+        "name": "Décentration du spectatoring (Masters & Johnson)",
+        "desc": "Ramener l'attention de l'image externe (« comment je parais ») vers l'expérience sensorielle (« ce que je ressens maintenant ») abaisse le frein SIS1.",
+        "src": "Masters & Johnson; Weiner & Avery-Clark"
+      },
+      {
+        "name": "Ancrage respiratoire et sensoriel (pleine conscience)",
+        "desc": "Revenir brièvement à la température, aux textures et au rythme de la respiration reconnecte au corps en quelques secondes.",
+        "src": "Lori Brotto — Mindfulness-Based Sex Therapy"
+      },
+      {
+        "name": "Réduction progressive de l'évitement",
+        "desc": "De petits pas confortables (lumière douce → étreintes prolongées → plus d'ouverture) apaisent la honte corporelle plus durablement que de se forcer brutalement.",
+        "src": "CBT / sexothérapie"
+      }
+    ],
+    "script": "« Il m'arrive de me sentir gêné(e) par mon corps et de sortir du moment. La lumière douce et simplement sentir tes mains et ta respiration m'aident beaucoup. »",
+    "trap": "N'évitez pas l'intimité pendant des années en attendant un « corps parfait » : la honte disparaît rarement avec une perte de poids, elle s'estompe grâce à des expériences sûres et bienveillantes.",
+    "flag": "Si la honte du corps est si forte qu'elle déclenche des crises de panique, du dégoût, de la dissociation ou un blocage total face au toucher, un accompagnement doux avec un psychothérapeute (CBT/ACT/sexothérapie) est très efficace."
+  },
+  {
+    "id": "crisis_blackout",
+    "cat": "crisis",
+    "tag": "Coupure de courant",
+    "mod": "m2",
+    "readMin": "4 min",
+    "title": "Coupure de courant, absence de réseau, d'eau ou de chauffage",
+    "summary": "Des repères pratiques et psychologiques lorsque le confort habituel disparaît soudainement et que l'anxiété monte.",
+    "soothe": "Quand la lumière s'éteint, qu'internet coupe ou que le froid arrive, l'anxiété grimpe d'un coup parce que <strong>nos repères habituels de stabilité disparaissent</strong>. L'essentiel n'est pas de garder votre rythme habituel, mais de passer calmement le foyer en mode autonome.",
+    "why": "L'obscurité, le froid et la coupure de communication amplifient le sentiment d'isolement et d'impuissance (se sentir « coupé du monde »). Une liste claire d'actions concrètes réduit l'incertitude et redonne immédiatement de la prise.",
+    "steps": [
+      "<strong>Priorité à la sécurité matérielle :</strong> débranchez les appareils sensibles (contre les surtensions au retour du courant), privilégiez les lampes et batteries externes aux bougies (ne les laissez jamais sans surveillance) et aménagez un coin chaud.",
+      "<strong>Informations hors ligne :</strong> gardez une batterie externe chargée, un peu d'eau, les médicaments essentiels et les numéros/adresses importants notés <em>sur papier</em>.",
+      "<strong>Un point de lumière chaude et de son :</strong> une lampe douce + un podcast hors ligne, de la musique connue ou un livre papier allègent fortement le poids de l'obscurité.",
+      "<strong>Préservez la chaleur corporelle :</strong> superposition de couches (sous-vêtement thermique → polaire → couverture), bouillotte ou bouteille d'eau chaude, et fermez les portes inutiles pour chauffer une seule petite pièce.",
+      "<strong>Des nouvelles régulières sans vérifier le réseau en boucle :</strong> convenez d'une règle simple avec vos proches (« un message toutes les 4 heures quand il y a du réseau ») pour ne pas vous alarmer."
+    ],
+    "techniques": [
+      {
+        "name": "S'appuyer sur une action concrète (Hobfoll — Efficacy)",
+        "desc": "Préparer un thermos, sortir une lampe et des chaussettes : ces gestes simples réduisent nettement le sentiment d'impuissance.",
+        "src": "Hobfoll et al. (2007), Five Essential Elements"
+      },
+      {
+        "name": "Mode économie d'énergie (WHO PFA)",
+        "desc": "En cas de pénurie de ressources, réduisez les exigences domestiques superflues et protégez le sommeil, la chaleur et la batterie.",
+        "src": "WHO (2011), Psychological First Aid"
+      },
+      {
+        "name": "Un rituel de prévisibilité",
+        "desc": "Répéter un petit rituel du soir (thé en thermos, lampe de poche, jeu de société ou lecture) recrée un sentiment de foyer même sans électricité.",
+        "src": "Pratiques de résilience en situation de crise / IASC"
+      }
+    ],
+    "script": "« Il n'y a plus d'électricité, c'est fatigant, mais on est prêts pour les prochaines heures. On garde de la chaleur, de l'eau et de la lumière dans un seul coin ; le reste attendra le retour du courant. »",
+    "trap": "Ne dépensez pas les derniers 20 % de batterie de votre téléphone à rafraîchir les groupes « quand le courant va-t-il revenir ? » : gardez cette réserve pour les urgences.",
+    "flag": "En cas d'hypothermie dangereuse, de suspicion d'intoxication au monoxyde de carbone (maux de tête, nausées, somnolence près d'un groupe électrogène ou d'un poêle), de manque aigu d'eau ou de médicaments vitaux, contactez immédiatement les services d'urgence (112 ou secours locaux) ou les points d'aide officiels."
+  },
+  {
+    "id": "crisis_news",
+    "cat": "crisis",
+    "tag": "Actualités / stress",
+    "mod": "m4",
+    "readMin": "4 min",
+    "title": "Traumatisme informationnel, doomscrolling et surcharge de chagrin",
+    "summary": "Comment ne pas se noyer dans le flux continu de mauvaises nouvelles, sans perdre son humanité ni le lien avec la réalité.",
+    "soothe": "Avoir le cœur serré face à des images dures et au récit de drames est le signe d'une empathie vivante. Mais <strong>regarder sans fin des tragédies ne sauve personne et ne fait pas de vous une meilleure personne : cela épuise simplement le système nerveux dont vous avez besoin dans la vraie vie</strong>.",
+    "why": "Des recherches (Holman et al., PNAS) montrent que l'exposition répétée à des images graphiques de catastrophes ou de guerres peut provoquer des symptômes de stress aigu comparables à une présence directe : le cerveau peine à distinguer une vidéo sur écran d'une menace dans la pièce.",
+    "steps": [
+      "<strong>2 ou 3 créneaux courts au lieu du flux continu :</strong> consultez des résumés écrits fiables (par exemple à 10 h et 18 h pendant 10 minutes), plutôt que toutes les 5 minutes.",
+      "<strong>Coupez les vidéos et photos choquantes :</strong> le texte donne les faits sans infliger un choc sensoriel répété au système nerveux.",
+      "<strong>Désactivez les notifications push d'actualités :</strong> ne gardez que les alertes officielles d'urgence.",
+      "<strong>Aucune nouvelle une heure avant de dormir :</strong> le flux anxiogène fragmente le sommeil profond, ce qui réduit votre résilience dès le lendemain matin.",
+      "<strong>Remplacez la lecture impuissante par une petite action :</strong> soutenir un proche, participer à une aide à votre échelle, ranger votre espace."
+    ],
+    "techniques": [
+      {
+        "name": "Limiter le traumatisme médiatique secondaire (Holman et al.)",
+        "desc": "Réduire le temps quotidien d'exposition aux actualités diminue directement les niveaux de stress aigu et d'anxiété.",
+        "src": "Holman, Garfin & Silver (2014), PNAS"
+      },
+      {
+        "name": "Hygiène de l'attention (friction environnementale)",
+        "desc": "Retirer les chaînes anxiogènes de l'écran d'accueil du téléphone est plus efficace que de compter sur sa seule volonté le soir.",
+        "src": "James Clear / CBT contrôle des stimuli"
+      },
+      {
+        "name": "Agir plutôt que subir la compassion impuissante",
+        "desc": "Transformer une douleur empathique excessive en geste concret et réaliste protège de la fatigue de compassion.",
+        "src": "Revues sur la compassion fatigue / Hobfoll et al. (2007)"
+      }
+    ],
+    "script": "« Je reste informé(e) juste ce qu'il faut pour décider et aider, mais je ne suis pas obligé(e) de regarder chaque image insoutenable pour rester une personne empathique. »",
+    "trap": "Ne culpabilisez pas de fermer le fil d'actualité pour aller dormir : rester épuisé(e) et angoissé(e) 24 h sur 24 ne sauve personne.",
+    "flag": "Si des images d'actualité vous hantent pendant votre sommeil, déclenchent des crises de panique, un engourdissement émotionnel ou un désespoir durable pendant des semaines, faites une coupure stricte avec les médias et consultez un psychothérapeute."
   }
 ]
