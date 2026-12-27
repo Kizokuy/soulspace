@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#1d4e89" />
+  <meta name="theme-color" content="#0f172a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -123,7 +123,7 @@
       height: 34px;
       border-radius: 10px;
       flex-shrink: 0;
-      box-shadow: 0 4px 12px rgba(29, 78, 137, 0.28);
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.34), 0 0 0 1px rgba(255,255,255,0.14) inset;
     }
     .brand-title {
       font-size: 1.02rem;
@@ -533,40 +533,163 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* === Dashboard (Home) === */
+    /* === Dashboard (Home) — Modern Bento Hero === */
     .hero-banner {
+      position: relative;
+      overflow: hidden;
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 150px;
-      gap: 20px;
+      grid-template-columns: minmax(0, 1fr) 176px;
+      grid-template-areas:
+        "main gauge"
+        "actions gauge";
+      gap: 16px 24px;
       align-items: center;
-      background: linear-gradient(135deg, rgba(37,99,235,0.16), rgba(16,185,129,0.13));
-      border: 1px solid var(--border);
+      padding: 24px 26px;
+      background:
+        radial-gradient(ellipse 65% 90% at 8% 0%, rgba(56, 189, 248, 0.22), transparent 62%),
+        radial-gradient(ellipse 58% 82% at 96% 100%, rgba(16, 185, 129, 0.20), transparent 60%),
+        radial-gradient(ellipse 46% 60% at 72% 10%, rgba(99, 102, 241, 0.16), transparent 65%),
+        var(--surface-solid);
+      border: 1px solid rgba(59, 130, 246, 0.20);
+      box-shadow:
+        0 18px 40px rgba(15, 23, 42, 0.08),
+        0 1px 0 rgba(255, 255, 255, 0.75) inset;
       color: var(--text);
     }
+    body.dark .hero-banner {
+      background:
+        radial-gradient(ellipse 65% 90% at 8% 0%, rgba(56, 189, 248, 0.18), transparent 62%),
+        radial-gradient(ellipse 58% 82% at 96% 100%, rgba(52, 211, 153, 0.16), transparent 60%),
+        radial-gradient(ellipse 48% 60% at 72% 8%, rgba(129, 140, 248, 0.18), transparent 65%),
+        rgba(15, 23, 42, 0.88);
+      border-color: rgba(148, 163, 184, 0.18);
+      box-shadow:
+        0 20px 44px rgba(0, 0, 0, 0.36),
+        0 1px 0 rgba(255, 255, 255, 0.08) inset;
+    }
+    .hero-main { grid-area: main; min-width: 0; }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.71rem;
+      font-weight: 740;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      margin-bottom: 11px;
+    }
+    .hero-eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
     .hero-banner h2 {
-      margin: 0 0 6px;
-      font-size: 1.5rem;
-      letter-spacing: -0.02em;
-      line-height: 1.22;
+      margin: 0 0 7px;
+      font-size: 1.62rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
       color: var(--text);
     }
     .hero-banner p {
-      margin: 0 0 14px;
-      font-size: 0.93rem;
-      color: var(--text);
-      opacity: 0.86;
+      margin: 0 0 13px;
+      font-size: 0.92rem;
+      line-height: 1.5;
+      color: var(--text-muted);
     }
-    .hero-banner .btn:not(.btn-primary) {
-      background: var(--surface-solid);
-      color: var(--text);
-      border-color: var(--border);
+    .hero-banner p strong { color: var(--text); font-weight: 680; }
+    .hero-mod-track {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 440px;
     }
-    .ring-center strong { font-size: 1.55rem; line-height: 1; color: var(--text); }
-    .ring-center span { font-size: 0.72rem; color: var(--text-muted); margin-top: 3px; }
+    .hero-track-bar {
+      flex: 1;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.24);
+      overflow: hidden;
+    }
+    .hero-track-bar > div {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hero-track-pct {
+      font-size: 0.76rem;
+      font-weight: 740;
+      font-variant-numeric: tabular-nums;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .hero-actions {
+      grid-area: actions;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .hero-cta-primary {
+      background: linear-gradient(135deg, #2563eb, #0f766e);
+      color: #ffffff;
+      border: 1px solid rgba(255,255,255,0.18);
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28);
+      padding: 10px 18px;
+      font-weight: 700;
+      border-radius: 12px;
+      gap: 7px;
+    }
+    .hero-cta-primary:hover {
+      background: linear-gradient(135deg, #1d4ed8, #0d9488);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+    .hero-cta-ghost {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 9px 13px;
+      border-radius: 12px;
+      font-weight: 640;
+      gap: 6px;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .hero-cta-ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .hero-gauge {
+      grid-area: gauge;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 16px 14px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06) inset, 0 1px 0 rgba(255,255,255,0.5) inset;
+    }
+    body.dark .hero-gauge {
+      background: rgba(30, 41, 59, 0.56);
+      border-color: rgba(148, 163, 184, 0.16);
+      box-shadow: 0 1px 0 rgba(255,255,255,0.06) inset;
+    }
     .ring-wrap {
       position: relative;
-      width: 132px;
-      height: 132px;
+      width: 118px;
+      height: 118px;
       margin: 0 auto;
     }
     .ring-center {
@@ -578,8 +701,33 @@
       justify-content: center;
       text-align: center;
     }
-    .ring-center strong { font-size: 1.55rem; line-height: 1; }
-    .ring-center span { font-size: 0.72rem; color: var(--text-muted); margin-top: 3px; }
+    .ring-center strong {
+      font-size: 1.62rem;
+      font-weight: 820;
+      letter-spacing: -0.04em;
+      font-variant-numeric: tabular-nums;
+      line-height: 1;
+      color: var(--text);
+    }
+    .ring-center span {
+      font-size: 0.65rem;
+      font-weight: 680;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+    .hero-gauge-meta {
+      font-size: 0.72rem;
+      font-weight: 660;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
 
     .stats-row {
       display: grid;
@@ -1070,7 +1218,26 @@
       .mini-bar { width: 46px; }
       main.content { padding-bottom: 12px; }
       .card { padding: 16px; border-radius: 16px; }
-      .hero-banner { grid-template-columns: 1fr; text-align: left; }
+      .hero-banner {
+        grid-template-columns: minmax(0, 1fr) 92px;
+        grid-template-areas:
+          "main gauge"
+          "actions actions";
+        padding: 18px 16px;
+        gap: 14px 12px;
+        text-align: left;
+      }
+      .hero-banner h2 { font-size: 1.32rem; }
+      .hero-banner p { font-size: 0.85rem; margin-bottom: 10px; }
+      .hero-gauge { padding: 8px 6px; border-radius: 14px; gap: 5px; }
+      .ring-wrap { width: 76px; height: 76px; }
+      .ring-wrap svg { width: 76px; height: 76px; }
+      .ring-center strong { font-size: 1.12rem; }
+      .ring-center span { font-size: 0.56rem; margin-top: 1px; }
+      .hero-gauge-meta { font-size: 0.64rem; padding: 2px 6px; }
+      .hero-actions { width: 100%; }
+      .hero-cta-primary { flex: 1 1 100%; justify-content: center; }
+      .hero-cta-ghost { flex: 1 1 calc(50% - 4px); justify-content: center; }
       .stats-row { grid-template-columns: 1fr 1fr; }
       .ses-sim { grid-template-columns: 1fr; }
       .sf-steps { grid-template-columns: 1fr; }
@@ -1278,6 +1445,33 @@
     }
     .pb-tech-card strong { color: var(--accent); display: block; margin-bottom: 3px; font-size: 0.93rem; }
     .pb-tech-card small { color: var(--text-muted); font-size: 0.78rem; display: block; margin-top: 4px; }
+    .seg-tab.crisis-tab.active {
+      background: var(--err-soft);
+      color: var(--err);
+      box-shadow: 0 0 0 1px rgba(225, 29, 72, 0.25) inset;
+    }
+    .pb-card.pb-crisis {
+      border-color: rgba(225, 29, 72, 0.22);
+      background: linear-gradient(180deg, rgba(225, 29, 72, 0.04), var(--surface));
+    }
+    .pb-card.pb-crisis:hover { border-color: var(--err); }
+    .pb-safety-first {
+      border-left: 4px solid var(--err);
+      background: var(--err-soft);
+      border-radius: 0 12px 12px 0;
+      padding: 13px 16px;
+      font-size: 0.89rem;
+      line-height: 1.62;
+    }
+    .pb-avoid-box {
+      border: 1px dashed rgba(225, 29, 72, 0.35);
+      background: rgba(225, 29, 72, 0.05);
+      border-radius: 11px;
+      padding: 11px 14px;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      margin-top: 9px;
+    }
   </style>
 </head>
 <body>
@@ -1339,7 +1533,7 @@
         <button class="drawer-playbook-card" type="button" data-dgo="playbook">
           <span style="display:flex;align-items:center;gap:9px;text-align:left;">
             <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-            <span><strong id="drawerPlaybookTitle">Самопомощь</strong><span class="sub">18 протоколов · дыхание 4–6 · ABCDE</span></span>
+            <span><strong id="drawerPlaybookTitle">Самопомощь</strong><span class="sub">23 протокола · ЧС · дыхание · ABCDE</span></span>
           </span>
           <span>→</span>
         </button>
@@ -3573,27 +3767,56 @@
     function renderHome(container) {
       const g = getGlobalStats();
       const curMod = MODULES.find(m => m.id === state.activeModule) || MODULES[0];
-      const circ = 2 * Math.PI * 52;
+      const curIdx = MODULES.indexOf(curMod);
+      const curStats = getModuleStats(curMod);
+      const curCol = MOD_COLORS[curMod.id] || "var(--accent)";
+      const circ = 2 * Math.PI * 50;
       const offset = circ * (1 - g.pct / 100);
       container.innerHTML = `
         <section class="card hero-banner">
-          <div>
+          <div class="hero-main">
+            <div class="hero-eyebrow">
+              <span class="hero-eyebrow-dot" style="background:${curCol};box-shadow:0 0 0 3px ${curCol}2c;"></span>
+              <span>${t("moduleLabel")} ${curIdx + 1} / ${MODULES.length} · ${curMod.duration}</span>
+            </div>
             <h2>${t("heroTitle")}</h2>
-            <p>${t("heroDescPrefix")} <strong>${t("moduleLabel")} ${MODULES.indexOf(curMod)+1} — ${modTitle(curMod)}</strong>. ${t("heroDescSuffix")}</p>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <button type="button" class="btn btn-primary" id="continueCourseBtn">${t("continueBtn")}</button>
-              <button type="button" class="btn" id="openGlossaryBtn">${t("quickGlossaryBtn")}</button>
-              <button type="button" class="btn" id="openPlaybookBtn">${playbookLabel()}</button>
+            <p>${t("heroDescPrefix")} <strong>${modTitle(curMod)}</strong>. ${t("heroDescSuffix")}</p>
+            <div class="hero-mod-track">
+              <div class="hero-track-bar"><div style="width:${curStats.pct}%;background:linear-gradient(90deg,${curCol},var(--ok));"></div></div>
+              <span class="hero-track-pct">${curStats.pct}%</span>
             </div>
           </div>
-          <div class="ring-wrap">
-            <svg viewBox="0 0 120 120" width="132" height="132">
-              <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(148,163,184,0.34)" stroke-width="11"/>
-              <circle cx="60" cy="60" r="52" fill="none" stroke="var(--ok)" stroke-width="10"
-                stroke-linecap="round" stroke-dasharray="${circ}" stroke-dashoffset="${offset}"
-                transform="rotate(-90 60 60)"/>
-            </svg>
-            <div class="ring-center"><strong>${g.pct}%</strong><span>${t("overallProgress")}</span></div>
+          <div class="hero-gauge">
+            <div class="ring-wrap">
+              <svg viewBox="0 0 120 120" width="118" height="118">
+                <defs>
+                  <linearGradient id="heroRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#38bdf8"/>
+                    <stop offset="55%" stop-color="#3b82f6"/>
+                    <stop offset="100%" stop-color="#10b981"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="10"/>
+                <circle cx="60" cy="60" r="50" fill="none" stroke="url(#heroRingGrad)" stroke-width="10"
+                  stroke-linecap="round" stroke-dasharray="${circ}" stroke-dashoffset="${offset}"
+                  transform="rotate(-90 60 60)"/>
+              </svg>
+              <div class="ring-center"><strong>${g.pct}%</strong><span>${t("overallProgress")}</span></div>
+            </div>
+            <div class="hero-gauge-meta">${g.readsDone}/${g.readsTotal} · ${g.modsComplete}/6</div>
+          </div>
+          <div class="hero-actions">
+            <button type="button" class="btn hero-cta-primary" id="continueCourseBtn">
+              <span>${t("continueBtn")}</span>
+            </button>
+            <button type="button" class="btn hero-cta-ghost" id="openPlaybookBtn">
+              <svg class="ui-ico" style="width:15px;height:15px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              <span>${playbookLabel()}</span>
+            </button>
+            <button type="button" class="btn hero-cta-ghost" id="openGlossaryBtn">
+              <svg class="ui-ico" style="width:15px;height:15px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <span>${t("quickGlossaryBtn")}</span>
+            </button>
           </div>
         </section>
 
@@ -4582,6 +4805,196 @@
         "script": "«Сейчас мне просто скучно / тревожно / одиноко, и мозг ищет самый быстрый обезболиватель. Я могу переждать эту 15-минутную волну и выбрать способ, после которого я буду чувствовать себя лучше, а не хуже».",
         "trap": "Не ставьте жёсткий перфекционистский счётчик «сорвался на 12-й день — всё обнулилось, гуляем до утра» (эффект нарушения воздержания!). Важно общее снижение частоты и возврат контроля, а не ноль с первой попытки.",
         "flag": "Если компульсивное сексуальное поведение серьёзно разрушает работу, отношения, бюджет или сопровождается риском и невозможностью остановиться месяцами — в МКБ-11 это самостоятельная клиническая тема; лучше обратиться к психотерапевту (КПТ/ACT) или психиатру."
+      },
+      {
+        "id": "crisis_shelter",
+        "cat": "crisis",
+        "tag": "Острая опасность",
+        "mod": "m2",
+        "readMin": "4 мин",
+        "title": "Обстрел, воздушная тревога или угроза жизни прямо сейчас",
+        "summary": "Сначала физическая безопасность и укрытие, затем — короткие шаги, чтобы сбить панику и не впасть в ступор.",
+        "soothe": "Если вы сейчас в опасности: <strong>первый приоритет — ваше тело и укрытие, а не дыхательные упражнения</strong>. Пройдите в безопасное место, следуя официальным указаниям служб ГО/ЧС. Страх, дрожь и учащённый пульс в такой момент — это не слабость и не «срыв», а нормальная биологическая система выживания.",
+        "why": "При реальной угрозе жизни (сирена, взрывы, эвакуация) миндалевидное тело мгновенно перехватывает управление у префронтальной коры: кровь приливает к мышцам, внимание сужается в «туннель», появляется дрожь или временное оцепенение. Короткие, конкретные физические действия возвращают ясность головы быстрее долгих размышлений.",
+        "steps": [
+          "<strong>Шаг 0 — физическая безопасность (до всего остального):</strong> отойдите от окон, стеклянных фасадов и наружных стен. Пройдите в укрытие / бомбоубежище или воспользуйтесь правилом «двух стен» (как минимум две несущие стены между вами и улицей, лучше без окон). Следуйте официальным сигналам тревоги и службам спасения.",
+          "<strong>Если начинается дрожь или паника — длинный выдох в укрытии:</strong> уже оказавшись в безопасности, сделайте 3–5 «циклических вздохов» (Balban et al., 2023): вдох носом → короткий до-вдох → очень медленный выдох ртом. Не пытайтесь «успокоиться полностью» — цель снизить накал с 10/10 до рабочих 6/10.",
+          "<strong>Опора на тело (якорь):</strong> плотно поставьте стопы на пол, сядьте спиной к устойчивой стене, возьмите в руки твёрдый предмет (бутылка воды, ключи, ремень сумки) и отметьте его температуру и вес.",
+          "<strong>Правило одного микрошага:</strong> не прокручивайте в голове сценарий всей недели. Сформулируйте только <em>следующее 1 действие</em>: «взять воду и документы» → «дойти до угла» → «посидеть 5 минут в тишине» → «написать коротко: я в укрытии».",
+          "<strong>Экономия ресурса:</strong> приглушите яркость экрана и закройте ленту новостей во время тревоги — бесконечный скролл видео взрывов держит кортизол на пике и сажает батарею. Оставьте только официальные оповещения."
+        ],
+        "techniques": [
+          {
+            "name": "Принцип LOOK из Первой психологической помощи (ВОЗ PFA, 2011)",
+            "desc": "Перед любой психологической поддержкой проверьте три пункта: физическая безопасность вокруг, срочные базовые потребности (вода, тепло, помощь раненым) и люди с острой реакцией дистресса.",
+            "src": "WHO (2011), Psychological First Aid: Guide for Field Workers"
+          },
+          {
+            "name": "Циклический вздох (Physiological Sigh)",
+            "desc": "Двойной вдох носом + медленный выдох ртом механически замедляет сердцебиение через блуждающий нерв даже в шумной, напряжённой обстановке.",
+            "src": "Balban et al. (2023), Cell Reports Medicine (Stanford)"
+          },
+          {
+            "name": "Короткое самоинструктирование (действие вместо ступора)",
+            "desc": "Короткие фразы в настоящем времени («встань, возьми рюкзак, иди в коридор») помогают префронтальной коре снова взять управление и снижают ощущение беспомощности.",
+            "src": "Hobfoll et al. (2007), Five Essential Elements of Mass Trauma Intervention"
+          }
+        ],
+        "script": "«Сейчас страшно — это нормально. Моя единственная задача на эту минуту: оставаться в безопасном месте, медленно выдыхать и делать одно простое действие за раз».",
+        "trap": "Не оставайтесь на открытой местности или у окна ради «сделать фото» или «дочитать новость», и не требуйте от себя абсолютного спокойствия — во время угрозы достаточно быть достаточно собранным для защиты себя и близких.",
+        "flag": "Если вы или кто-то рядом получили травму, попали под взрывную волну (тошнота, шум/звон в ушах, дезориентация, сильная головная боль, рвота) — немедленно обращайтесь в экстренные службы (103/112 или локальный номер), как только это станет безопасно."
+      },
+      {
+        "id": "crisis_shock",
+        "cat": "crisis",
+        "tag": "Психопомощь (PFA)",
+        "mod": "m2",
+        "readMin": "5 мин",
+        "title": "Острый шок, ступор или истерика (у себя или близкого)",
+        "summary": "Пошаговая Первая психологическая помощь (ВОЗ PFA: Смотри — Слушай — Связывай) и 5 опор Hobfoll.",
+        "soothe": "Сильный крик, слёзы, дрожь или полное «замирание» (ступор) — это <strong>острые автоматические реакции перегруженной нервной системы</strong>, а не сумасшествие и не «плохое поведение». Мягкое присутствие другого человека и простая понятная задача часто возвращают опору за считанные минуты.",
+        "why": "При экстремальном стрессе организм переходит в один из трёх режимов: мобилизация (агрессия, бегство, хаотичная паника), крик/разрядка (истерика) или защитное торможение (ступор/оцепенение). В эти минуты длинные логические объяснения плохо воспринимаются корой мозга — работают голос, тепло, короткие слова и простое физическое действие.",
+        "steps": [
+          "<strong>Смотри (Look — безопасность):</strong> убедитесь, что вы оба в безопасном месте; проверьте, нет ли физических травм, кровотечения или необходимости в срочной медпомощи.",
+          "<strong>Слушай (Listen — спокойный контакт):</strong> подойдите на уровне глаз, назовите себя и говорите медленным, ровным, негромким голосом: <em>«Я рядом. Мы сейчас в укрытии / в безопасном месте. Ты меня слышишь?»</em> Не давите вопросами.",
+          "<strong>Выведите из ступора одной простой задачей:</strong> дайте конкретное физическое поручение (без выбора из десяти вариантов): <em>«Возьми эту бутылку воды»</em>, <em>«Сядь на этот стул»</em>, <em>«Посмотри на меня и сожми мои ладони»</em>. Мелкое движение возвращает связь с телом.",
+          "<strong>При истерике / панике — уберите «зрителей» и дышите вместе:</strong> по возможности перейдите в более тихий угол, предложите стакан воды небольшими глотками и мягко синхронизируйте дыхание: <em>«Выдохни вместе со мной… медленно»</em>.",
+          "<strong>Связывай (Link — опора и следующий шаг):</strong> помогите закрыть базовую потребность (плед, вода, зарядка, звонок родным) и передайте человеку понятную информацию о том, что будет происходить дальше."
+        ],
+        "techniques": [
+          {
+            "name": "ВОЗ PFA: Смотри — Слушай — Связывай (Look, Listen, Link)",
+            "desc": "Международный стандарт немедленной гуманитарной поддержки без навязывания «терапевтических» допросов и повторного травмирования.",
+            "src": "WHO (2011), Psychological First Aid: Guide for Field Workers"
+          },
+          {
+            "name": "5 научно обоснованных опор при массовой травме (Hobfoll et al., 2007)",
+            "desc": "Все кризисные действия должны усиливать: 1) ощущение безопасности, 2) успокоение, 3) веру в способность действовать (самоэффективность), 4) связь с близкими, 5) реалистичную надежду.",
+            "src": "Hobfoll et al. (2007), Psychiatry (Five Essential Elements)"
+          },
+          {
+            "name": "Что НЕ говорить человеку в остром шоке",
+            "desc": "Избегайте фраз: «успокойся», «не бойся», «возьми себя в руки», «другим ещё хуже», «тебе всё приснилось» или требований «расскажи прямо сейчас все подробности».",
+            "src": "WHO PFA / IASC Guidelines on MHPSS in Emergency Settings"
+          }
+        ],
+        "script": "«Я здесь, с тобой. Ты в безопасности прямо сейчас. Не нужно ничего объяснять или держать себя в руках — просто сядь, сделай глоток воды и медленно выдохни вместе со мной».",
+        "trap": "Не трясите за плечи, не бейте по щекам и не кричите на человека в ступоре — физическая агрессия усиливает реакцию ужаса и диссоциации. Также не обещайте того, чего вы не можете гарантировать («точно всё закончится завтра»).",
+        "flag": "Если человек теряет сознание, долго не ориентируется во времени и месте, проявляет неконтролируемую агрессию, угрожает себе/другим или не может двигаться/говорить часами — немедленно обратитесь к медикам и экстренным службам."
+      },
+      {
+        "id": "crisis_children",
+        "cat": "crisis",
+        "tag": "Поддержка детей",
+        "mod": "m2",
+        "readMin": "5 мин",
+        "title": "Как поддержать детей в укрытии или при сильной угрозе",
+        "summary": "Спокойное тело взрослого как главный якорь, честные короткие ответы по возрасту и игровое дыхание.",
+        "soothe": "Вам не нужно быть идеальным, бесстрашным супергероем. Детям не требуется, чтобы вы совсем не боялись — им нужно видеть, что <strong>рядом есть надёжный взрослый, который знает следующий шаг</strong>. Сначала коротко выдохните сами — и только потом говорите с ребёнком.",
+        "why": "Нервная система ребёнка (особенно дошкольного и младшего школьного возраста) опирается на <em>сорегуляцию</em>: он считывает безопасность по вашему темпу речи, выражению лица, позе и сердцебиению. Хаос, скрывание правды или взрослые панические споры рядом пугают ребёнка сильнее самой сирены.",
+        "steps": [
+          "<strong>20 секунд для себя:</strong> перед разговором опустите плечи, расслабьте челюсть и сделайте 2 длинных выдоха. Ваше ровное тело — главный инструмент успокоения ребёнка.",
+          "<strong>Короткая правда по возрасту:</strong> говорите честно, но без страшных деталей и политических споров: <em>«Сейчас звучит тревога, и мы идём в безопасное место, как договорились. Взрослые делают всё, чтобы нас защитить»</em>.",
+          "<strong>Физический контакт и предсказуемость:</strong> обнимите, посадите рядом или держите за руку (если ребёнок этого хочет). Повторите знакомый порядок: «сидим здесь → пьём воду → читаем сказку или играем → ждём отбоя».",
+          "<strong>Игровое дыхание и руки:</strong> с малышами превратите выдох в игру («подуй на горячий чай», «задуй свечку», «надуй огромный невидимый шар»), дайте лепить, рисовать, раскрашивать или сжимать любимую мягкую игрушку.",
+          "<strong>Верните маленький выбор (ощущение контроля):</strong> <em>«Какую книгу возьмём — про кота или космос?», «Ты понесёшь фонарик или плед?»</em> Выбор снижает чувство полной беспомощности."
+        ],
+        "techniques": [
+          {
+            "name": "Сорегуляция (теория привязанности)",
+            "desc": "Тёплый, предсказуемый контакт со значимым взрослым снижает уровень стресс-гормонов у ребёнка и предотвращает ощущение «я один перед огромной бедой».",
+            "src": "Bowlby & Ainsworth; обзоры IASC / WHO PFA for Children"
+          },
+          {
+            "name": "Ограничение экранной экспозиции",
+            "desc": "Дети крайне чувствительны к повторяющимся кадрам разрушений и криков в новостях: держите телевизор и громкие новостные видео выключенными в присутствии ребёнка.",
+            "src": "WHO (2011) PFA / рекомендации по защите детей в кризисах"
+          },
+          {
+            "name": "Защита базовой рутины (сон, вода, еда, игра)",
+            "desc": "Даже в укрытии или новом городе маленькие повторяющиеся ритуалы (сказка перед сном, знакомое одеяло, перекус) посылают мозгу ребёнка сигнал стабильности.",
+            "src": "Hobfoll et al. (2007); UNICEF MHPSS"
+          }
+        ],
+        "script": "«Слышишь, громко — это страшно, я понимаю. Ты можешь бояться и злиться, я тоже немного волнуюсь. Но я рядом, мы в самом защищённом месте, которое у нас есть. Хочешь обняться или посветить фонариком в книгу?»",
+        "trap": "Не обещайте «ничего никогда не случится» (если тревога повторится, ребёнок потеряет доверие к словам взрослого), и не стыдите за слёзы/капризы/регресс («ты же большой, не ной») — при стрессе временное возвращение к более «малышовому» поведению абсолютно естественно.",
+        "flag": "Если после угрозы у ребёнка неделями сохраняется полный отказ от еды/сна, длительное молчание (мутизм), тяжёлые ночные кошмары, сильный регресс или оцепенение — обратитесь к детскому психологу или травмоинформированному специалисту."
+      },
+      {
+        "id": "crisis_chronic",
+        "cat": "crisis",
+        "tag": "Выживание / переезд",
+        "mod": "m4",
+        "readMin": "6 мин",
+        "title": "Долгая жизнь под угрозой, потеря дома и вынужденный переезд",
+        "summary": "Энергосберегающий режим, информационная гигиена, микрорутина и бережная работа с виной выжившего.",
+        "soothe": "Когда опасность и неопределённость тянутся месяцами, психика <strong>переходит в режим экономии батареи</strong>: тупеют эмоции, падает память, появляется раздражительность или вина («другим хуже, я не имею права уставать»). Это не деградация и не чёрствость — это защитная броня организма в ненормальных условиях.",
+        "why": "Длительная угроза держит ось стресса (гипоталамус–гипофиз–надпочечники) постоянно включённой. Хронический кортизол ухудшает сон, концентрацию и иммунитет, а неопределённость выматывает мозг быстрее самой работы. Выход — не требовать от себя довоенной продуктивности, а построить устойчивый «энергосберегающий каркас».",
+        "steps": [
+          "<strong>Снизьте планку до «режима выживания»:</strong> разделите дела на «критично для безопасности и еды сегодня» и «всё остальное может подождать». Одной выполненной опоры за день уже достаточно.",
+          "<strong>Жёсткая информационная гигиена:</strong> проверяйте проверенные официальные каналы 2–3 раза в день по 10 минут (например, утром, днём и за 2 часа до сна). Уберите пуш-уведомления со всех эмоциональных пабликов.",
+          "<strong>Соберите «коробку ясности» один раз:</strong> документы, копии в облаке, запас воды, базовые лекарства, зарядка/пауэрбанк, тёплый слой, список важных контактов на бумаге. Когда готовность оформлена материально, тревога перестаёт крутиться по кругу.",
+          "<strong>3 якоря микрорутины:</strong> в любом городе или временном жилье удерживайте три простых повтора: 1) подъём/сон примерно в одно время, 2) горячая еда и вода, 3) 10 минут дневного света или спокойной ходьбы.",
+          "<strong>Нормализуйте вину выжившего и переведите её в действие:</strong> если вы в безопасности, а близкие нет — страдание само по себе никому не помогает. Выберите один реальный посильный вклад (звонок, помощь с документами, донат, поддержка другого человека) и разрешите себе восстанавливать силы."
+        ],
+        "techniques": [
+          {
+            "name": "Самоэффективность и связь (Hobfoll et al., 2007)",
+            "desc": "Чувство «я влияю хотя бы на маленький участок своей жизни» и регулярный контакт хотя бы с 1–2 тёплыми людьми резко снижают риск тяжёлого выгорания и депрессии.",
+            "src": "Hobfoll et al. (2007), Psychiatry"
+          },
+          {
+            "name": "Поведенческая стабилизация (микроякоря BA)",
+            "desc": "При потере дома и привычной среды структура дня возвращается через маленькие предсказуемые телесные действия, а не через ожидание «вдохновения».",
+            "src": "Martell — Behavioral Activation"
+          },
+          {
+            "name": "Самосострадание вместо вины выжившего",
+            "desc": "Сохранённый ресурс — не предательство. Человек с восстановленным сном и опорой способен помочь близким в разы больше, чем истощённый до срыва.",
+            "src": "Kristin Neff — Self-Compassion; обзоры по моральной травме и вине выжившего"
+          }
+        ],
+        "script": "«Я живу в тяжёлой ненормальной реальности, и я имею право уставать. Моя задача не тащить весь мир на себе, а беречь свои силы, оставаться на связи с людьми и делать следующий реальный шаг».",
+        "trap": "Не запрещайте себе короткую радость, смех, прогулку или хороший сон из чувства вины — полное отключение от жизни ведёт не к солидарности, а к глубокому истощению. Также не пытайтесь заглушать тревогу алкоголем.",
+        "flag": "Если безнадёжность, чувство пустоты, неспособность вставать и заботиться о себе или мысли о нежелании жить держатся дольше 2 недель — обязательно свяжитесь с кризисной линией поддержки вашей страны, врачом или психотерапевтом."
+      },
+      {
+        "id": "crisis_after",
+        "cat": "crisis",
+        "tag": "Восстановление",
+        "mod": "m3",
+        "readMin": "5 мин",
+        "title": "После опасной ситуации: острая реакция на стресс и профилактика ПТСР",
+        "summary": "Что нормально в первые недели после угрозы, как помочь телу «закрыть тревогу» и когда обращаться к специалисту.",
+        "soothe": "Когда физическая угроза уже миновала, а вас всё равно накрывает дрожью, бессонницей, вздрагиванием от громких звуков или навязчивыми картинками — <strong>с вами не происходит «поломка навсегда»</strong>. В первые дни и недели психика просто переваривает произошедшее, и у большинства людей острота постепенно снижается при базовой заботе и поддержке.",
+        "why": "После сильного стресса мозг ещё некоторое время остаётся в режиме повышенной готовности (hypervigilance). В МКБ-11 <em>острая реакция на стресс</em> в первые дни — нормальный процесс адаптации; диагноз <strong>ПТСР (6B40)</strong> рассматривается только если триада симптомов (навязчивые переживания/флешбэки, стойкое избегание, ощущение текущей угрозы) держится <strong>несколько недель</strong> и мешает жить.",
+        "steps": [
+          "<strong>4 биологические опоры в первые 72 часа:</strong> тепло, вода, простая регулярная еда и защищённый сон (беруши, маска, знакомый тихий угол). Недосып многократно усиливает навязчивые воспоминания.",
+          "<strong>Не заставляйте себя пересказывать детали:</strong> если хочется помолчать — молчите; если хочется поговорить о чувствах — выбирайте безопасного слушателя, но не прокручивайте травматичные подробности снова и снова.",
+          "<strong>Мягкое движение для сброса адреналина:</strong> спокойная прогулка, растяжка, тёплый душ, уборка на столе. Физическая разрядка помогает телу понять, что эпизод «бежать/бороться» завершился.",
+          "<strong>Якоря «здесь и сейчас» при флешбэке или вздрагивании:</strong> откройте глаза, назовите сегодняшнюю дату, город и 3 безопасных предмета вокруг: <em>«Сейчас 2026 год, это был просто хлопок двери, я не там — я в своей комнате»</em>.",
+          "<strong>Бережное наблюдение за собой (без самодиагноза в первую неделю):</strong> отмечайте, становится ли сон и спокойствие хоть немного лучше через 2–4 недели. Если нет — это важный сигнал позвать профильного специалиста, а не «терпеть»."
+        ],
+        "techniques": [
+          {
+            "name": "Отказ от принудительного дебрифинга (ВОЗ / NICE)",
+            "desc": "Доказано: принудительное детальное пересказывание травмы в первые часы/дни не снижает, а иногда повышает риск ПТСР. Помогают поддержка, безопасность и бережное время.",
+            "src": "WHO Guidelines on Conditions Specifically Related to Stress; NICE PTSD Guidelines"
+          },
+          {
+            "name": "Дискриминация «тогда vs сейчас»",
+            "desc": "Короткое переключение внимания на дату, комнату, запахи и ощущения настоящего времени помогает мозгу отделить воспоминание от текущей реальности.",
+            "src": "Ehlers & Clark — Cognitive Therapy for PTSD; МКБ-11 6B40"
+          },
+          {
+            "name": "Проверенные подходы при затяжных симптомах",
+            "desc": "Если симптомы сохраняются дольше ~4 недель, золотой стандарт помощи — травмофокусированная КПТ (TF-CBT), CPT, PE или EMDR у обученного психотерапевта.",
+            "src": "WHO / NICE / APA Clinical Practice Guideline for PTSD"
+          }
+        ],
+        "script": "«Мой организм сейчас просто сбрасывает огромную перегрузку. Я могу не спешить и дать себе время, сон и тепло. То, что произошло, уже позади — сейчас я в безопасности».",
+        "trap": "Не «заливайте» тревогу и бессонницу алкоголем (он разрушает фазу REM-сна, которая нужна мозгу для переработки памяти), и не принимайте случайные сильные успокоительные/бензодиазепины без назначения врача — они могут мешать естественному восстановлению.",
+        "flag": "Обратитесь к психиатру или травмотерапевту, если спустя ~4 недели сохраняются мучительные флешбэки/кошмары, избегание всего, что напоминает о событии, постоянное ощущение опасности, эмоциональное онемение или сильная бессонница. Помощь в таких случаях работает очень эффективно."
       }
     ];
 
@@ -4613,6 +5026,7 @@
 
         <section class="card fade-in">
           <h2 style="margin:0 0 12px;font-size:1.38rem;line-height:1.28;">${it.title}</h2>
+          ${it.cat === "crisis" ? `<div class="pb-safety-first" style="margin-bottom:12px;"><strong>Безопасность прежде всего:</strong> в ситуации угрозы жизни всегда следуйте официальным сигналам тревоги, указаниям служб ГО/ЧС и экстренной помощи (103 / 112 или локальный номер). Психологические техники выполняются только в защищённом месте.</div>` : ""}
           <div class="pb-soothe">${it.soothe}</div>
         </section>
 
@@ -4683,17 +5097,20 @@
           </div>
         </section>
 
-        <div class="segmented-tabs" style="grid-template-columns:repeat(3,1fr);">
+        <div class="segmented-tabs" style="grid-template-columns:repeat(4,1fr);">
           <button type="button" class="seg-tab ${cat==="all"?"active":""}" data-pcat="all"><span>Все</span><span class="sub">${PLAYBOOK_ITEMS.length}</span></button>
           <button type="button" class="seg-tab ${cat==="life"?"active":""}" data-pcat="life"><span>Обычные</span><span class="sub">${PLAYBOOK_ITEMS.filter(x=>x.cat==="life").length}</span></button>
-          <button type="button" class="seg-tab ${cat==="sex"?"active":""}" data-pcat="sex"><span>Сексуальные</span><span class="sub">${PLAYBOOK_ITEMS.filter(x=>x.cat==="sex").length}</span></button>
+          <button type="button" class="seg-tab ${cat==="sex"?"active":""}" data-pcat="sex"><span>Секс</span><span class="sub">${PLAYBOOK_ITEMS.filter(x=>x.cat==="sex").length}</span></button>
+          <button type="button" class="seg-tab crisis-tab ${cat==="crisis"?"active":""}" data-pcat="crisis"><span>ЧС</span><span class="sub">${PLAYBOOK_ITEMS.filter(x=>x.cat==="crisis").length}</span></button>
         </div>
+
+        ${cat === "crisis" ? `<div class="pb-safety-first fade-in"><strong>Важно при реальной опасности / войне / ЧС:</strong> физическая безопасность, укрытие и официальные указания экстренных служб всегда важнее любых упражнений. Эти протоколы опираются на <em>Первую психологическую помощь ВОЗ (PFA, 2011)</em> и <em>5 опор Hobfoll et al. (2007)</em> — они предназначены для мягкой самостабилизации и поддержки близких в защищённом месте.</div>` : ""}
 
         <section class="playbook-grid fade-in">
           ${filtered.map(it => `
-            <button type="button" class="card pb-card" data-open-pb="${it.id}">
+            <button type="button" class="card pb-card ${it.cat==="crisis"?"pb-crisis":""}" data-open-pb="${it.id}">
               <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;">
-                <span class="badge" style="background:${MOD_COLORS[it.mod]}22;color:${MOD_COLORS[it.mod]}">${it.tag}</span>
+                <span class="badge" style="background:${it.cat==="crisis"?"var(--err-soft)":MOD_COLORS[it.mod]+"22"};color:${it.cat==="crisis"?"var(--err)":MOD_COLORS[it.mod]}">${it.tag}</span>
                 <span style="font-size:0.74rem;color:var(--text-muted);">~${it.readMin}</span>
               </div>
               <strong style="font-size:0.97rem;line-height:1.3;">${it.title}</strong>
@@ -4829,7 +5246,7 @@
             </div>
             <div class="theory-block">
               <h4>Отказ от ответственности</h4>
-              <p>Курс подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации профильного врача/психотерапевта. Версия приложения: <strong>v2.1.0</strong> · Последнее обновление: <strong>27.12.2026</strong>.</p>
+              <p>Курс подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации профильного врача/психотерапевта. Версия приложения: <strong>v2.2.0</strong> · Последнее обновление: <strong>27.12.2026</strong>.</p>
             </div>
             <div class="theory-block">
               <h4>Схема версионирования (MAJOR.MINOR.PATCH)</h4>
@@ -4838,7 +5255,7 @@
                 <li><strong>MINOR (v2.1.x):</strong> новые разделы и серьёзное расширение контента (например, отдельные страницы «Самопомощи»).</li>
                 <li><strong>PATCH (v2.1.1):</strong> мелкие правки меню, отступов, формулировок и исправления.</li>
               </ul>
-              <p style="margin-top:8px;font-size:0.84rem;color:var(--text-muted);"><strong>История последних изменений:</strong><br/>• <strong>v2.1.0</strong> — 18 отдельных подробных страниц «Самопомощи» (12 обычных + 6 сексуальных) с явным дисклеймером о специалистах (спокойный тон, доказательные техники Balban 2023 / Brooks 2014 / DBT / ACT / CBT-I / Gottman / NVC / Basson / Sensate Focus) + режим «Циклический вздох» в дыхательном тренажёре.<br/>• <strong>v2.0.0</strong> — разделение меню на «Главы» и «Настройки», полный перевод 6 модулей на 5 языков (RU/UK/EN/KO/FR), переезд на GitHub Pages, network-first Service Worker.
+              <p style="margin-top:8px;font-size:0.84rem;color:var(--text-muted);"><strong>История последних изменений:</strong><br/>• <strong>v2.2.0</strong> — добавлен раздел <strong>ЧС / Опасность</strong> в «Самопомощи» (5 подробных страниц по ВОЗ PFA 2011 и 5 опорам Hobfoll 2007: обстрел и укрытие, острый шок/ступор, поддержка детей, долгая жизнь под угрозой/переезд, восстановление и профилактика ПТСР — итого <strong>23 протокола</strong>); обновлённая современная иконка приложения и переработанный Bento-блок «Продолжить обучение / Общий прогресс».<br/>• <strong>v2.1.0</strong> — 18 отдельных подробных страниц «Самопомощи» (12 обычных + 6 сексуальных) с явным дисклеймером о специалистах (спокойный тон, доказательные техники Balban 2023 / Brooks 2014 / DBT / ACT / CBT-I / Gottman / NVC / Basson / Sensate Focus) + режим «Циклический вздох» в дыхательном тренажёре.<br/>• <strong>v2.0.0</strong> — разделение меню на «Главы» и «Настройки», полный перевод 6 модулей на 5 языков (RU/UK/EN/KO/FR), переезд на GitHub Pages, network-first Service Worker.
             </div>
           </div>
         </section>
