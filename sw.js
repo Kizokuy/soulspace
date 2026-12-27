@@ -1,13 +1,13 @@
-const CACHE_NAME = "psyatlas-pwa-v16";
+const CACHE_NAME = "soulspace-pwa-v17";
 const ASSETS = [
   "./",
   "./index.html",
-  "./manifest.webmanifest",
-  "./icon.svg?v=240",
-  "./icon-192.png?v=240",
-  "./icon-512.png?v=240",
-  "./apple-touch-icon.png?v=240",
-  "./favicon-32.png?v=240",
+  "./manifest.webmanifest?v=300",
+  "./icon.svg?v=300",
+  "./icon-192.png?v=300",
+  "./icon-512.png?v=300",
+  "./apple-touch-icon.png?v=300",
+  "./favicon-32.png?v=300",
   "./lang/ru.json",
   "./lang/uk.json",
   "./lang/en.json",
