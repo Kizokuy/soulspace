@@ -851,11 +851,7 @@
       box-shadow: var(--shadow);
     }
     .mod-card::before {
-      content: "";
-      position: absolute;
-      left: 0; top: 0; right: 0;
-      height: 4px;
-      background: var(--mod-accent, var(--accent));
+      display: none;
     }
     .mod-card-top {
       display: flex;
@@ -888,11 +884,7 @@
       padding-top: 22px;
     }
     .mod-hero-card::before {
-      content: "";
-      position: absolute;
-      left: 0; top: 0; right: 0;
-      height: 5px;
-      background: var(--mod-accent, var(--accent));
+      display: none;
     }
     .badge-row {
       display: flex;
@@ -1567,7 +1559,7 @@
       inset: 0;
       z-index: 0;
       pointer-events: none;
-      opacity: 0.22;
+      opacity: 0.42;
       background-image: url("./grain.png?v=332");
       background-repeat: repeat;
       background-size: 165px 165px;
@@ -1582,20 +1574,36 @@
       background-attachment: fixed;
     }
     body.dark::after {
-      opacity: 0.20;
+      opacity: 0.36;
     }
     header.app-header {
-      background: rgba(24, 54, 41, 0.94);
+      background:
+        url("./grain_soft.png?v=334"),
+        radial-gradient(ellipse 46% 120% at 92% 18%, rgba(226, 178, 76, 0.34), transparent 62%),
+        radial-gradient(ellipse 48% 120% at 8% 0%, rgba(68, 148, 102, 0.28), transparent 60%),
+        linear-gradient(125deg, #163729 0%, #244f3b 58%, #586030 100%);
+      background-size: 165px 165px, auto, auto, auto;
       backdrop-filter: blur(22px) saturate(155%);
       -webkit-backdrop-filter: blur(22px) saturate(155%);
-      border-bottom: 1px solid rgba(223, 176, 87, 0.24);
-      box-shadow: 0 6px 22px rgba(10, 22, 16, 0.24);
+      border-bottom: 1px solid rgba(223, 176, 87, 0.30);
+      box-shadow: 0 6px 22px rgba(10, 22, 16, 0.26);
       color: #edf3ec;
     }
+    header.app-header::before {
+      background: linear-gradient(125deg, #163729 0%, #244f3b 58%, #586030 100%);
+    }
     body.dark header.app-header {
-      background: rgba(9, 16, 12, 0.95);
-      border-bottom: 1px solid rgba(182, 210, 188, 0.12);
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.44);
+      background:
+        url("./grain_soft.png?v=334"),
+        radial-gradient(ellipse 46% 120% at 92% 18%, rgba(214, 168, 72, 0.22), transparent 62%),
+        radial-gradient(ellipse 48% 120% at 8% 0%, rgba(46, 110, 78, 0.24), transparent 60%),
+        linear-gradient(125deg, #091510 0%, #142b20 60%, #3a401f 100%);
+      background-size: 165px 165px, auto, auto, auto;
+      border-bottom: 1px solid rgba(223, 176, 87, 0.20);
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.48);
+    }
+    body.dark header.app-header::before {
+      background: linear-gradient(125deg, #091510 0%, #142b20 60%, #3a401f 100%);
     }
     header.app-header .brand-title { color: #f2f6ef; }
     header.app-header .brand-sub { color: rgba(220, 232, 220, 0.78); }
@@ -1635,7 +1643,9 @@
     }
     .card, nav.sidebar {
       border-radius: 22px;
-      background: rgba(202, 214, 198, 0.86);
+      background-color: rgba(202, 214, 198, 0.86);
+      background-image: url("./grain_soft.png?v=334");
+      background-size: 165px 165px;
       backdrop-filter: blur(20px) saturate(145%);
       -webkit-backdrop-filter: blur(20px) saturate(145%);
       border: 1px solid rgba(232, 240, 228, 0.56);
@@ -1644,7 +1654,9 @@
         0 1px 0 rgba(238, 245, 234, 0.55) inset;
     }
     body.dark .card, body.dark nav.sidebar {
-      background: rgba(18, 28, 22, 0.86);
+      background-color: rgba(18, 28, 22, 0.88);
+      background-image: url("./grain_soft.png?v=334");
+      background-size: 165px 165px;
       border: 1px solid rgba(182, 210, 188, 0.10);
       box-shadow:
         0 14px 36px rgba(0, 0, 0, 0.42),
@@ -1652,16 +1664,20 @@
     }
     .hero-banner {
       background:
+        url("./grain_soft.png?v=334"),
         radial-gradient(ellipse 68% 92% at 6% 0%, rgba(56, 124, 86, 0.28), transparent 62%),
-        radial-gradient(ellipse 58% 82% at 96% 8%, rgba(208, 162, 66, 0.26), transparent 60%),
+        radial-gradient(ellipse 58% 82% at 96% 8%, rgba(208, 162, 66, 0.28), transparent 60%),
         rgba(204, 216, 200, 0.90);
+      background-size: 165px 165px, auto, auto, auto;
       border: 1px solid rgba(36, 99, 70, 0.24);
     }
     body.dark .hero-banner {
       background:
+        url("./grain_soft.png?v=334"),
         radial-gradient(ellipse 68% 92% at 6% 0%, rgba(46, 108, 76, 0.30), transparent 62%),
-        radial-gradient(ellipse 58% 82% at 96% 8%, rgba(192, 148, 56, 0.20), transparent 60%),
+        radial-gradient(ellipse 58% 82% at 96% 8%, rgba(192, 148, 56, 0.22), transparent 60%),
         rgba(20, 32, 26, 0.92);
+      background-size: 165px 165px, auto, auto, auto;
       border-color: rgba(140, 186, 152, 0.18);
     }
     .hero-cta-ghost {
@@ -1687,19 +1703,36 @@
     }
     .stat-tile, .mod-card, .pb-section, .glossary-card {
       border-radius: 18px;
-      background: rgba(198, 211, 194, 0.88);
-      border: 1px solid rgba(28, 52, 38, 0.13);
+      background-color: rgba(198, 211, 194, 0.88);
+      background-image: url("./grain_soft.png?v=334");
+      background-size: 165px 165px;
+      border: 1px solid rgba(28, 52, 38, 0.14);
       box-shadow:
         0 4px 14px rgba(16, 32, 22, 0.07),
         0 1px 0 rgba(232, 240, 228, 0.48) inset;
     }
     body.dark .stat-tile, body.dark .mod-card, body.dark .pb-section, body.dark .glossary-card {
-      background: rgba(24, 36, 29, 0.84);
+      background-color: rgba(24, 36, 29, 0.86);
+      background-image: url("./grain_soft.png?v=334");
+      background-size: 165px 165px;
       border-color: rgba(182, 210, 188, 0.10);
       box-shadow:
         0 8px 20px rgba(0, 0, 0, 0.32),
         0 1px 0 rgba(212, 232, 216, 0.05) inset;
     }
+    /* Distinct soft organic tinted module cards (no flat top stripe!) */
+    .mod-card[data-open-mod="m1"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(44, 108, 76, 0.17), rgba(198, 211, 194, 0.88) 72%); background-size: 165px 165px, auto; border-color: rgba(39, 103, 73, 0.26); }
+    .mod-card[data-open-mod="m2"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(72, 128, 92, 0.17), rgba(198, 211, 194, 0.88) 72%); background-size: 165px 165px, auto; border-color: rgba(78, 124, 89, 0.26); }
+    .mod-card[data-open-mod="m3"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(186, 140, 48, 0.20), rgba(198, 211, 194, 0.88) 72%); background-size: 165px 165px, auto; border-color: rgba(166, 128, 51, 0.28); }
+    .mod-card[data-open-mod="m4"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(114, 138, 68, 0.19), rgba(198, 211, 194, 0.88) 72%); background-size: 165px 165px, auto; border-color: rgba(108, 135, 67, 0.28); }
+    .mod-card[data-open-mod="m5"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(154, 106, 72, 0.18), rgba(198, 211, 194, 0.88) 72%); background-size: 165px 165px, auto; border-color: rgba(141, 99, 70, 0.26); }
+    .mod-card[data-open-mod="m6"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(56, 114, 106, 0.18), rgba(198, 211, 194, 0.88) 72%); background-size: 165px 165px, auto; border-color: rgba(56, 107, 100, 0.26); }
+    body.dark .mod-card[data-open-mod="m1"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(46, 116, 80, 0.26), rgba(20, 32, 25, 0.90) 72%); background-size: 165px 165px, auto; border-color: rgba(109, 190, 141, 0.22); }
+    body.dark .mod-card[data-open-mod="m2"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(64, 126, 98, 0.24), rgba(20, 32, 25, 0.90) 72%); background-size: 165px 165px, auto; border-color: rgba(116, 178, 142, 0.22); }
+    body.dark .mod-card[data-open-mod="m3"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(186, 140, 48, 0.22), rgba(24, 30, 22, 0.90) 72%); background-size: 165px 165px, auto; border-color: rgba(223, 176, 87, 0.24); }
+    body.dark .mod-card[data-open-mod="m4"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(114, 144, 66, 0.24), rgba(22, 32, 22, 0.90) 72%); background-size: 165px 165px, auto; border-color: rgba(154, 184, 102, 0.22); }
+    body.dark .mod-card[data-open-mod="m5"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(158, 104, 68, 0.22), rgba(26, 28, 23, 0.90) 72%); background-size: 165px 165px, auto; border-color: rgba(206, 148, 108, 0.22); }
+    body.dark .mod-card[data-open-mod="m6"] { background: url("./grain_soft.png?v=334"), linear-gradient(145deg, rgba(52, 118, 110, 0.24), rgba(18, 30, 28, 0.90) 72%); background-size: 165px 165px, auto; border-color: rgba(102, 178, 168, 0.22); }
     .theory-block, .reader-item, .pb-tech-card, .abcde-entry, .source-card, .script-box, .plain-card, .drawer-mod-box, .drawer-settings-group {
       background: rgba(204, 216, 200, 0.85);
     }
@@ -5363,7 +5396,7 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.3.3)",
+        aboutLogSum: "История изменений (v3.3.4)",
         aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)"
       },
       uk: {
@@ -5447,7 +5480,7 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.3.3)",
+        aboutLogSum: "Історія змін (v3.3.4)",
         aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)"
       },
       en: {
@@ -5531,7 +5564,7 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.3.3)",
+        aboutLogSum: "Changelog (v3.3.4)",
         aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)"
       },
       ko: {
@@ -5615,7 +5648,7 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.3.3)",
+        aboutLogSum: "변경 이력 (v3.3.4)",
         aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)"
       },
       fr: {
@@ -5699,7 +5732,7 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.3.3)",
+        aboutLogSum: "Historique des versions (v3.3.4)",
         aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)"
       }
     };
@@ -5922,7 +5955,7 @@
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.3.3 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.3.4 · 27.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -5945,13 +5978,14 @@
           </div>
 
           <div class="theory-block" style="margin-top:12px;">
-            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.3.3:</strong> плёночный шум перенесён под карточки и текст (текст снова идеально чистый и чёткий), а его плотность снижена до деликатных <code>0.22 / 0.20</code>.</p>
+            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.3.4:</strong> шапка получила глубокий зелёно-оливково-золотой градиент и тонкую зернистость; убраны цветные полоски над модулями — теперь у каждого раздела собственный мягкий тонированный градиент и лёгкая фактура бумаги (<code>grain_soft.png</code>) под текстом.</p>
           </div>
 
           <details class="about-details">
             <summary>${tx("aboutLogSum")} — прошлые обновления</summary>
             <div class="about-details-body about-history-scroll">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.3.3</strong> — шум перенесён под карточки и смягчён.</li>
                 <li><strong>v3.3.2</strong> — добавлен настоящий монохромный плёночный шум (<code>grain.png</code>), затемнён фон в обеих темах.</li>
                 <li><strong>v3.3.1</strong> — затемнена шапка, исправлено смещение фиксированной шапки на iPhone (flush + safe-area), прошлые обновления вынесены в прокручиваемый блок.</li>
                 <li><strong>v3.3.0</strong> — новый благородный мифический маскот <strong>лесной дух-олень</strong> с золотистыми рогами и полумесяцем (в стиле книжной гравюры) во всех иконках, ярлыке и главном блоке; текущая глубокая зелёно-золотая палитра и зернистость сохранены без изменений.</li>
