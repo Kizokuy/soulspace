@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4e89"/>
+      <stop offset="55%" stop-color="#3b6fb6"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <rect x="28" y="28" width="456" height="456" rx="96" fill="url(#glow)" stroke="rgba(255,255,255,0.28)" stroke-width="4"/>
+  <!-- Stylized Psi / Balance Compass -->
+  <path d="M256 118 V388" stroke="#ffffff" stroke-width="28" stroke-linecap="round"/>
+  <path d="M148 164 C148 258 196 292 256 292 C316 292 364 258 364 164" fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="148" cy="156" r="18" fill="#a7f3d0"/>
+  <circle cx="364" cy="156" r="18" fill="#bae6fd"/>
+  <circle cx="256" cy="390" r="16" fill="#ffffff"/>
+</svg>
