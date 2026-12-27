@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "m1",
+    "num": "Module 1",
+    "shortTitle": "Introduction & General Psychology",
+    "title": "Introduction to Scientific Psychology and General Psychology",
+    "duration": "14–18 hours",
+    "languages": "EN / UA / RU",
+    "goal": "Master the methodology of psychological research (correlation vs. causation, operationalization, reproducibility), the neurobiological basis of mental processes, and core principles of perception, learning, memory, and cognition.",
+    "sources": [
+      {
+        "title": "OpenStax: Psychology 2e (Spielman, Jenkins, Lovett)",
+        "format": "Open-access online textbook + direct PDF (CC BY-NC-SA)",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "note": "Open-access alternative to Gerrig & Zimbardo (Ch. 1–2, 4–8) and the foundational Maksymenko textbook — includes Ch. 4 (Sleep and Consciousness)."
+      },
+      {
+        "title": "Gerrig & Zimbardo — Psychology and Life",
+        "format": "Open Library catalog / lending (copyrighted)",
+        "url": "https://openlibrary.org/works/OL15598581W/Psychology_and_Life",
+        "note": "Reference guide: Ch. 1–2 (methodology, biology), Ch. 4–8 (perception, consciousness, learning, memory, cognition)."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m1_1",
+        "text": "OpenStax Psychology 2e → Ch. 1 (Introduction to Psychology)",
+        "detail": "History of psychological schools, subject matter of psychology, biopsychosocial framework (equivalent to Maksymenko Ch. 1)."
+      },
+      {
+        "id": "m1_2",
+        "text": "OpenStax Psychology 2e → Ch. 2 (Psychological Research)",
+        "detail": "Experiments, randomization, blinding, placebo effect, statistical vs. clinical significance."
+      },
+      {
+        "id": "m1_3",
+        "text": "OpenStax Psychology 2e → Ch. 5 (Sensation and Perception)",
+        "detail": "Absolute and difference thresholds, signal detection theory, top-down and bottom-up processing."
+      },
+      {
+        "id": "m1_4",
+        "text": "OpenStax Psychology 2e → Ch. 6 (Learning)",
+        "detail": "Classical (Pavlov) and operant (Skinner) conditioning, reinforcement schedules, extinction."
+      },
+      {
+        "id": "m1_5",
+        "text": "OpenStax Psychology 2e → Ch. 7–8 (Thinking, Intelligence & Memory)",
+        "detail": "Working, episodic, and procedural memory; consolidation; heuristics and cognitive biases."
+      },
+      {
+        "id": "m1_6",
+        "text": "Applied Workshop: Sleep, Circadian Rhythms, and CBT-I (OpenStax Ch. 4)",
+        "detail": "Two-process model, 20-minute rule, consistent wake time, and effects of caffeine/alcohol."
+      },
+      {
+        "id": "m1_7",
+        "text": "Applied Workshop: Habits, Procrastination, and Burnout",
+        "detail": "Negative reinforcement of avoidance, implementation intentions (\"if–then\"), SDT, and genuine recovery."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. Methodological Rigor and Causal Inference",
+        "body": "Scientific psychology rests on falsifiability of hypotheses and operationalization of constructs (translating an abstract concept like \"anxiety\" into a measurable variable). Correlational designs establish the strength and direction of an association (coefficient r), but cannot prove causation due to the third-variable problem and reverse causality. Causal inference is possible only in an experimental design involving manipulation of an independent variable, a control group, and random assignment (randomization).",
+        "bullets": [
+          "<strong>Internal validity:</strong> confidence that changes in the dependent variable were genuinely caused by the experimental manipulation.",
+          "<strong>External validity:</strong> generalizability of findings to real-world populations and settings.",
+          "<strong>Signal Detection Theory (SDT):</strong> detecting a faint stimulus depends not only on sensory sensitivity (d'), but also on the decision criterion (willingness to tolerate a false alarm)."
+        ]
+      },
+      {
+        "heading": "2. Associative and Operant Learning as Clinical Foundations",
+        "body": "Learning mechanisms directly explain how symptoms develop and persist (e.g., phobias, panic avoidance, and compulsions).",
+        "bullets": [
+          "<strong>Classical conditioning:</strong> a neutral stimulus (CS) paired with an unconditioned stimulus (US) begins to elicit a conditioned response (CR). Extinction does not erase the original trace; rather, it establishes new inhibitory learning.",
+          "<strong>Operant conditioning:</strong> behavior is maintained by its consequences. <em>Negative reinforcement</em> (reducing anxiety through avoidance) is the primary driver behind the chronicity of anxiety disorders.",
+          "<strong>Reinforcement schedules:</strong> variable-interval and variable-ratio schedules produce the most persistent, extinction-resistant habits and addictions."
+        ]
+      },
+      {
+        "heading": "3. Memory Architecture and Cognitive Biases",
+        "body": "Memory is not a video archive, but a reconstructive process. Working memory has limited capacity and holds information for active processing; long-term memory divides into declarative (episodic and semantic) and non-declarative (procedural, priming). With each retrieval, a memory trace undergoes reconsolidation and can be distorted by current emotional state and leading questions.",
+        "bullets": [
+          "<strong>Availability heuristic:</strong> overestimating the likelihood of events that come to mind most easily.",
+          "<strong>Confirmation bias:</strong> selectively seeking out evidence that supports a pre-existing belief."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Why does avoiding crowded places intensify rather than reduce fear in a patient with agoraphobia?",
+        "options": [
+          "Because sensory adaptation in the vestibular system weakens",
+          "Because of negative reinforcement: the rapid drop in anxiety after avoidance strengthens avoidant behavior and prevents inhibitory extinction learning",
+          "Because classical conditioning cannot occur without positive reinforcement",
+          "Because semantic memory of safe places is lost"
+        ],
+        "correct": 1,
+        "explanation": "Avoidance delivers immediate relief from discomfort (negative reinforcement), so the brain never gets the corrective experience (expectancy violation) required for fear extinction."
+      },
+      {
+        "q": "A study finds a correlation of r = 0.62 between stress levels and insomnia. Which conclusion is methodologically valid?",
+        "options": [
+          "Stress is the sole cause of insomnia",
+          "Insomnia directly causes stress",
+          "The variables are statistically associated, but without an experiment or longitudinal design, reverse causality and third variables cannot be ruled out",
+          "A placebo effect is occurring"
+        ],
+        "correct": 2,
+        "explanation": "Correlation captures covariation, not causal direction (e.g., an underlying medical condition or caffeine use could affect both variables)."
+      },
+      {
+        "q": "How does Signal Detection Theory explain why an anxious person more frequently \"notices\" threatening changes in bodily sensations?",
+        "options": [
+          "Their sensory receptors are physically damaged",
+          "Their decision criterion shifts toward threat sensitivity (increasing the false-alarm rate)",
+          "Their absolute sensory threshold increases",
+          "Top-down cognitive processing disappears"
+        ],
+        "correct": 1,
+        "explanation": "Anxiety lowers the threshold for reacting: the cost of a \"miss\" feels catastrophic, so the decision criterion shifts and ordinary bodily noise is interpreted as a danger signal."
+      }
+    ],
+    "reflection": {
+      "title": "Practical Exercise: Operationalization and Reinforcement Log",
+      "prompt": "Choose one persistent habit of your own (desired or unwanted). Operationalize it (measure frequency, duration, context), then record the antecedent trigger, the behavior itself, and the immediate consequence. Identify whether positive or negative reinforcement is at work, and design one experimental change to your environment."
+    },
+    "clinicalCase": {
+      "scenario": "A 29-year-old client complains of \"memory lapses\" and is convinced he is developing dementia. History reveals he sleeps 5 hours a night, constantly switches between messaging apps while working, and reads alarming forums about neurodegeneration. Objective cognitive screening is within normal limits.",
+      "question": "Which mechanisms from general psychology explain both the subjective sense of \"memory lapses\" and the client's conviction that he has a serious illness?",
+      "answer": "<strong>Model Answer:</strong> (1) <em>Attention and working-memory deficits:</em> multitasking and sleep deprivation disrupt the <strong>encoding</strong> stage, so information never reaches long-term memory — this is not dementia, but an attentional failure. (2) <em>Availability heuristic and confirmation bias:</em> reading illness forums makes disease-related information hyper-accessible, and every ordinary slip is selectively interpreted as \"proof.\" (3) <em>Intervention:</em> psychoeducation on encoding vs. forgetting, sleep hygiene, single-tasking, and a behavioral experiment reducing symptom-checking."
+    },
+    "readings": [
+      {
+        "title": "Psychological Research Methods, Causality, and Ethics",
+        "source": "OpenStax Psychology 2e — Ch. 2 (CC BY-NC-SA)",
+        "readTime": "5 min",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "content": "\n<h5>From Everyday Observation to Scientific Hypothesis</h5>\n<p>Intuitive observation is vulnerable to systematic biases: people notice vivid coincidences, ignore base rates, and tend to explain outcomes in hindsight (<em>hindsight bias</em>). Scientific psychology rests on <strong>empiricism</strong> and <strong>falsifiability</strong>: a hypothesis has scientific value only when observable data that could refute it are specified in advance.</p>\n<p>The pivotal step is <strong>operationalization</strong>: translating an abstract construct (\"stress,\" \"burnout,\" \"memory\") into concrete, measurable indicators (a score on a validated scale, cortisol level, number of words accurately recalled after a delay).</p>\n<h5>Three Core Research Designs</h5>\n<ul>\n  <li><strong>Descriptive methods</strong> (case studies, naturalistic observation, surveys): help generate hypotheses and estimate prevalence, but cannot establish cause-and-effect relationships. Surveys are vulnerable to sampling bias and social desirability bias.</li>\n  <li><strong>Correlational studies:</strong> measure the strength and direction of association between variables (coefficient <em>r</em> from −1 to +1). Yet a strong correlation does not prove causation because of the <em>third-variable problem</em> (confounding variables) and the inability to determine causal direction.</li>\n  <li><strong>Experiments:</strong> the only design permitting causal inference. The researcher actively manipulates the <em>independent variable</em>, measures the <em>dependent variable</em>, includes a control group, and uses <em>random assignment</em> (randomization) to equalize hidden differences between participants.</li>\n</ul>\n<h5>Blinding and Reproducibility</h5>\n<p>In clinical trials, expectancy alone can alter a participant's state (the placebo effect) and a clinician's interpretation (experimenter bias). That is why the gold standard is the <strong>double-blind placebo-controlled trial</strong>, in which neither participants nor assessors know who receives the active intervention. Reliability of findings also depends on sample size, statistical power, distinguishing statistical significance (<em>p</em>-value) from clinical significance (effect size), and independent replication.</p>\n<blockquote>Study summary based on the open-access textbook OpenStax Psychology 2e (Chapter 2, \"Psychological Research\"). For the full text and original figures, use the \"Primary Source\" link.</blockquote>\n"
+      },
+      {
+        "title": "Learning (Pavlov, Skinner) and the Reconstructive Nature of Memory",
+        "source": "OpenStax Psychology 2e — Ch. 6 & 8 (CC BY-NC-SA)",
+        "readTime": "6 min",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "content": "\n<h5>Classical Conditioning and Inhibitory Extinction</h5>\n<p>In classical conditioning, a neutral stimulus (CS) repeatedly paired with an unconditioned stimulus (US) begins to trigger a conditioned response (CR). In clinical psychology, this model explains conditioned fear, panic triggers, and psychosomatic reactivity: for instance, a racing heart after exercise can become a CS that triggers a panic attack even in a completely safe room.</p>\n<p>Crucially, understand how <strong>extinction</strong> works: repeated presentation of the CS without the US does not \"erase\" the original trace in the amygdala, but instead builds a new inhibitory pathway in the ventromedial prefrontal cortex. This is precisely why spontaneous recovery after a pause and return of fear in a new context (the renewal effect) occur.</p>\n<h5>Operant Conditioning and Reinforcement Schedules</h5>\n<ul>\n  <li><strong>Positive reinforcement:</strong> adding a desirable stimulus after an action increases the frequency of that behavior.</li>\n  <li><strong>Negative reinforcement:</strong> removing an aversive stimulus (such as anxiety or pain) sharply strengthens the behavior that brought relief. Note: this is not punishment — it is one of the most powerful mechanisms locking in avoidance, compulsions, and procrastination.</li>\n  <li><strong>Punishment</strong> (positive or negative) suppresses a behavior's frequency, but does not teach an adaptive alternative and often breeds covert anxiety or avoidance of the punishing agent itself.</li>\n  <li><strong>Partial (intermittent) reinforcement:</strong> a variable-ratio schedule (as in gambling or unpredictable relationships) produces behavior that is exceptionally resistant to extinction.</li>\n</ul>\n<h5>Memory as Three Stages and Reconstruction</h5>\n<p>The Atkinson–Shiffrin model and modern neurocognitive research distinguish three interlocking stages: <strong>encoding</strong> (dependent on attention and depth of processing), <strong>storage</strong> (consolidation, enhanced during sleep), and <strong>retrieval</strong>. Long-term memory divides into <em>explicit</em> (episodic events and semantic facts) and <em>implicit</em> (motor skills, priming, conditioned reflexes).</p>\n<p>Each time a memory is recalled, the trace enters a labile state (<em>reconsolidation</em>). Leading questions, current mood, and pre-existing beliefs can subtly insert details that never occurred (the misinformation effect, false memories). Clinically, a person's subjective confidence in a memory correlates weakly with its actual accuracy.</p>\n<blockquote>Study summary based on OpenStax Psychology 2e (Chapter 6, \"Learning,\" and Chapter 8, \"Memory\").</blockquote>\n"
+      },
+      {
+        "title": "History of Psychological Schools, Biopsychosocial Framework, Perceptual Thresholds, and Intelligence",
+        "source": "OpenStax Psychology 2e — Ch. 1, 5 & 7 (CC BY-NC-SA)",
+        "readTime": "5 min",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "content": "\n<h5>History of Psychological Schools and the Biopsychosocial Model</h5>\n<p>Psychology emerged as a science through successive paradigms: from <strong>structuralism</strong> (Wundt, Titchener — analyzing elements of consciousness) and <strong>functionalism</strong> (James — adaptive role of mind) to <strong>psychoanalysis</strong> (Freud — unconscious conflicts), <strong>Gestalt psychology</strong> (holistic perception), <strong>behaviorism</strong> (Watson, Skinner — observable behavior), <strong>humanism</strong> (Maslow, Rogers — subjective experience and growth), and the <strong>cognitive revolution</strong> (information processing). Modern clinical practice integrates these levels within the <strong>biopsychosocial framework</strong> (neurobiology + cognitions/emotions + social context).</p>\n<h5>Sensation and Perception: Thresholds and Processing Direction</h5>\n<ul>\n  <li><strong>Absolute threshold:</strong> the minimum stimulus intensity detectable on 50% of trials (e.g., a faint sound or flash of light).</li>\n  <li><strong>Difference threshold (Weber's law):</strong> the smallest detectable difference between two stimuli; it represents a constant <em>proportion</em> of the original intensity, not a fixed amount.</li>\n  <li><strong>Bottom-up and top-down processing:</strong> perception is simultaneously constructed from sensory receptors up to the cortex and steered by prior experience, expectations, and mental sets.</li>\n</ul>\n<h5>Cognition, Intelligence, and Heuristics</h5>\n<p>OpenStax Chapter 7 examines concepts, prototypes, algorithms, and problem-solving heuristics, alongside models of intelligence (Spearman's <em>g</em> factor, Cattell's fluid and crystallized intelligence, Gardner's multiple intelligences, and Sternberg's triarchic theory). It highlights the distinction between a test's reliability (consistency/reproducibility of scores) and its validity (whether it actually measures the construct it claims to measure).</p>\n<blockquote>Study summary based on Chapters 1, 5, and 7 of the open-access textbook OpenStax Psychology 2e.</blockquote>\n"
+      },
+      {
+        "title": "Applied Workshop: Sleep, Circadian Rhythms, and Core Principles of CBT-I",
+        "source": "OpenStax Psychology 2e — Ch. 4 (States of Consciousness) & CBT-I principles",
+        "readTime": "7 min",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "content": "\n<h5>Why Sleep Is the First Biological Lever of Mental Health</h5>\n<p>Chronic sleep restriction (fewer than 7 hours for most adults) directly weakens prefrontal inhibitory control over the amygdala, impairs memory consolidation, elevates cortisol, and reduces libido. Trying to treat anxiety or burnout without normalizing sleep is like calibrating precision instruments on a flickering power grid.</p>\n<h5>Two Engines of Sleep Onset (Borbély's Two-Process Model)</h5>\n<ul>\n  <li><strong>Homeostatic sleep drive (adenosine):</strong> builds up with every waking minute and \"clears\" during sleep. Caffeine blocks adenosine receptors (half-life ~5–7 hours; a cup of coffee at 4:00 PM leaves roughly half the dose in your system at 10:00 PM).</li>\n  <li><strong>Circadian rhythm (suprachiasmatic nucleus of the hypothalamus):</strong> calibrated primarily by bright morning daylight (10–20 minutes outdoors within the first hour after waking) and evening darkness (melatonin production is suppressed by short-wavelength blue light from screens).</li>\n</ul>\n<h5>Four Pillars of Evidence-Based CBT-I (Cognitive Behavioral Therapy for Insomnia)</h5>\n<ol>\n  <li><strong>Consistent wake time:</strong> anchor your wake time even after a rough night (and within ±30–45 min on weekends). This rapidly aligns homeostatic sleep drive and circadian timing.</li>\n  <li><strong>Stimulus control (the 20-minute rule):</strong> the bed should be associated only with sleep and intimacy. If you are still awake after roughly 20 minutes and growing frustrated, get up, move to a dimly lit room, read a calm paper book, and return to bed only when genuinely sleepy.</li>\n  <li><strong>Limit daytime naps and substances:</strong> during insomnia, skip naps (or cap them at 20 minutes before 3:00 PM), stop caffeine 8–10 hours before bed, and do not use alcohol as a \"sleep aid\" (it speeds sleep onset, but fragments the second half of the night and suppresses REM sleep).</li>\n  <li><strong>Cognitive offloading from the clock:</strong> turn the clock face away and replace the catastrophic thought <em>\"If I don't fall asleep right now, tomorrow is ruined\"</em> with a realistic alternative: <em>\"Even quiet rest in the dark restores energy; my body can handle one short night just fine.\"</em></li>\n</ol>\n<blockquote>Workshop based on OpenStax Psychology 2e Chapter 4 (States of Consciousness) and core behavioral CBT-I protocols. Loud snoring with breathing pauses (apnea), restless legs syndrome, or insomnia lasting longer than 3 months warrants evaluation by a sleep specialist or physician.</blockquote>\n"
+      },
+      {
+        "title": "Applied Workshop: Habits, Procrastination, and Recovery from Burnout",
+        "source": "Operant learning, Self-Determination Theory (SDT), and burnout prevention",
+        "readTime": "6 min",
+        "url": "https://openstax.org/details/books/psychology-2e",
+        "content": "\n<h5>Procrastination Isn't Laziness — It's Emotion Regulation</h5>\n<p>From a behavioral science perspective, procrastination is short-term <strong>negative reinforcement</strong>: a task triggers discomfort (boredom, fear of failure, ambiguity, self-criticism), the person switches to a quick dopamine hit (social media, news, tidying up), and gets instant relief. The brain logs avoidance as an effective way to dissolve tension.</p>\n<h5>Step-by-Step Action-Launch Algorithm</h5>\n<ul>\n  <li><strong>Lower the entry threshold (\"5-minute rule\"):</strong> define the first step so small that it generates minimal resistance (not \"write the report,\" but \"open the file and sketch 3 bullet points\").</li>\n  <li><strong>Implementation intentions (\"if–then\"):</strong> pre-link action to a specific cue: <em>\"If I finish breakfast at 9:00 AM, then I set a 25-minute timer and close my messaging apps.\"</em></li>\n  <li><strong>Environment design over willpower:</strong> add friction to distractions (phone in another room, logged out of social feeds) and remove friction from the target action (document already open, running shoes by the door).</li>\n</ul>\n<h5>Self-Determination Theory (Deci & Ryan) and Burnout</h5>\n<p>Sustainable intrinsic motivation rests on three basic psychological needs: <strong>autonomy</strong> (a sense of choice), <strong>competence</strong> (visible progress and manageable challenge), and <strong>relatedness</strong> (meaningful connection and support). Occupational burnout (ICD-11: an occupational phenomenon, not a medical condition) comprises three dimensions: <em>exhaustion</em>, <em>cynicism/depersonalization</em>, and <em>reduced professional efficacy</em>.</p>\n<p><strong>Passive pause vs. genuine recovery:</strong> scrolling a feed does not restore the prefrontal cortex — it keeps attention trapped in fragmented tension. True recovery requires: (1) psychological detachment from work after hours, (2) physical movement, (3) sleep, and (4) activities offering mastery or genuine connection unrelated to productivity.</p>\n<blockquote>Applied protocol grounded in operant conditioning (OpenStax Ch. 6), Self-Determination Theory, and the WHO burnout framework (ICD-11).</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Operationalization",
+          "simple": "Translating a fuzzy label like \"I'm burned out\" or \"I'm anxious\" into something you can actually count and check.",
+          "humor": "(\"I feel awful\" is a feeling; \"I slept 5 hours and stared blankly at a wall three times\" is data.)"
+        },
+        {
+          "term": "Correlation vs. Causation",
+          "simple": "Two things move together (correlation), which does not prove one causes the other (causation). There may be a third culprit.",
+          "humor": "(The classic: ice-cream sales and sunburns both spike in July — vanilla cones aren't burning anyone; the sun is.)"
+        },
+        {
+          "term": "Negative Reinforcement",
+          "simple": "Not punishment! It's when you avoid something, feel instant relief, and your brain permanently bookmarks it: \"Running away works — let's do that again!\"",
+          "humor": "(Which is exactly how \"I'll think about it and text back\" morphs into a month of silence and three days of shame.)"
+        },
+        {
+          "term": "Signal Detection Theory (SDT)",
+          "simple": "Whether you notice a faint signal depends not just on your eyes or ears, but on how terrified you are of missing it.",
+          "humor": "(When you're waiting for a delivery, every elevator creak on the ground floor sounds like the courier personally announcing his arrival.)"
+        },
+        {
+          "term": "Memory Reconsolidation",
+          "simple": "Every time you recall a memory, your brain lightly \"re-saves\" the file — and can quietly write today's mood into it.",
+          "humor": "(Which is why the fish in the photo is always noticeably smaller than the fish in the kitchen story two years later.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Example 1: Why Phone-Call Anxiety Doesn't Fade on Its Own",
+          "text": "You put off an important call (anxiety 7/10) and tell yourself, \"I'll call tomorrow.\" Instantly, anxiety drops to 2/10 — sweet relief! That is negative reinforcement: your brain just got a bonus check for avoiding. Tomorrow, the fear is 8/10. The way out: take a micro-step without fleeing (dial the number and read your first sentence off a sticky note) so your brain can observe that the \"predator\" didn't attack."
+        },
+        {
+          "title": "Example 2: The 20-Minute Rule for Insomnia (CBT-I) in Plain English",
+          "text": "It's 2:30 AM and you're calculating how many hours remain until your alarm. A mini-apocalypse kicks off in your head, and your bed becomes a branch office of the anxiety room. Instead of fighting it, get up, go to a dimly lit room with a paper book (no screens), and return only when your eyelids actually get heavy. <span class=\"aside-humor\">(No, lying there with your eyes squeezed shut mentally auditing your 2017 mistakes does not count as rest — that's the night shift.)</span>"
+        }
+      ],
+      "footnotes": [
+        "Common Mix-Up #1: \"Extinction\" does not erase an old fear with a giant eraser — it writes a new rule on top: \"under these conditions, it's safe.\" So under heavy stress, old habits occasionally drop by to visit, and that does not mean you're back at square one.",
+        "Common Mix-Up #2: Procrastination is not a character flaw or \"laziness.\" It is your brain's emergency exit from boredom, ambiguity, or the fear of doing something imperfectly."
+      ]
+    },
+    "script": "[SCRIPT FOR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 1, ~4 MIN.]\n\nTopic: How the brain constructs reality, learns to avoid, and rewrites memory.\n\n[Intro — 0:00–0:40]\nToday we cover the foundation of scientific psychology: why our own everyday experience so often misleads us, and why clinicians need to understand experimental methodology, learning laws, and memory architecture.\n\n[Block 1. Correlation and Validity — 0:40–1:40]\nThe primary filter of scientific thinking is separating association from causation. If stress correlates with insomnia, that doesn't mean stress alone causes it — reverse causality or a third variable may be at play. Clinical practice faces the exact same trap: improvement after a procedure without a control group can simply be regression to the mean or a placebo effect.\n\n[Block 2. Why Fear Doesn't Fade on Its Own — 1:40–2:50]\nThe key to understanding anxiety disorders lies in pairing classical and operant conditioning. First, a neutral situation gets linked to anxiety. Then the person avoids it and feels instant relief. That's negative reinforcement: the brain learns that safety comes from escaping. Fear extinction doesn't erase the old memory — it builds a new inhibitory pathway, and that pathway only forms when we face the situation without avoiding.\n\n[Block 3. Memory as Reconstruction — 2:50–4:00]\nWe don't record life on a video camera. Sleep deprivation and multitasking disrupt encoding, and every time we recall a memory, the trace is rewritten under the influence of current emotions. The availability heuristic and confirmation bias fill in the rest: the brain actively hunts for proof of what it already believes. That is precisely why evidence-based psychology relies not on intuition, but on testable hypotheses."
+  },
+  {
+    "id": "m2",
+    "num": "Module 2",
+    "shortTitle": "Neuroscience, Development & Social Psych",
+    "title": "Biological Bases of Behavior, Lifespan Development, and Social Psychology",
+    "duration": "18–22 hours",
+    "languages": "EN",
+    "goal": "Connect cellular and systems neurobiology (synaptic plasticity, limbic and autonomic regulation) with developmental trajectories (attachment, cognitive maturation, identity crises) and mechanisms of social influence.",
+    "sources": [
+      {
+        "title": "UTHealth Houston: Neuroscience Online",
+        "format": "Open university web textbook",
+        "url": "https://nba.uth.tmc.edu/neuroscience/",
+        "note": "Open-access academic alternative to Kandel (Principles of Neural Science, Parts I, IX)."
+      },
+      {
+        "title": "Kandel et al. — Principles of Neural Science",
+        "format": "Internet Archive / Open Library lending search",
+        "url": "https://archive.org/search.php?query=Principles%20of%20neural%20science%20Kandel",
+        "note": "Reference guide: Part I (neurobiology of behavior), Part IX (emotion, memory, higher functions)."
+      },
+      {
+        "title": "OpenStax: Lifespan Development",
+        "format": "Open-access online textbook",
+        "url": "https://openstax.org/books/lifespan-development/pages/1-what-does-psychology-say",
+        "note": "Open-access alternative to Craig & Baucum. Also a concise chapter in Psychology 2e: https://openstax.org/books/psychology-2e/pages/9-1-what-is-lifespan-development"
+      },
+      {
+        "title": "BCcampus: Principles of Social Psychology",
+        "format": "Open-access online textbook (Pressbooks, CC BY-NC-SA)",
+        "url": "https://opentextbc.ca/socialpsychology/",
+        "note": "Open-access alternative to Aronson (The Social Animal, Ch. 1–4): attribution, dissonance, conformity."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m2_1",
+        "text": "Neuroscience Online → Cellular & Molecular Neurobiology",
+        "detail": "Membrane potential, action potential, synaptic transmission, major neurotransmitters."
+      },
+      {
+        "id": "m2_2",
+        "text": "Neuroscience Online → Homeostasis & Higher Brain Functions",
+        "detail": "Hypothalamus, autonomic nervous system (sympathetic/parasympathetic), limbic system, and memory."
+      },
+      {
+        "id": "m2_3",
+        "text": "OpenStax Lifespan Development → Early Childhood Through Adulthood",
+        "detail": "Attachment styles (Bowlby/Ainsworth), Piaget's stages, and Erikson's psychosocial crises."
+      },
+      {
+        "id": "m2_4",
+        "text": "Principles of Social Psychology → Social Cognition & Attitudes",
+        "detail": "Fundamental attribution error, cognitive dissonance (Festinger), attitude change."
+      },
+      {
+        "id": "m2_5",
+        "text": "Principles of Social Psychology → Social Influence & Conformity",
+        "detail": "Normative and informational influence, Asch and Milgram experiments, groupthink."
+      },
+      {
+        "id": "m2_6",
+        "text": "Applied Workshop: Couple Communication and Constructive Conflict",
+        "detail": "Four destructive patterns and their antidotes (Gottman), 4-step request (NVC), boundaries."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. Neurobiology of Regulation and Plasticity",
+        "body": "Mental processes emerge from distributed neural networks. Synaptic plasticity (long-term potentiation and depression, LTP/LTD) is the cellular correlate of learning and memory. Emotional and stress regulation hinges on the interplay between the prefrontal cortex (inhibitory control, weighing consequences), the amygdala (salience and threat detection), and the hypothalamic-pituitary-adrenal (HPA) axis.",
+        "bullets": [
+          "<strong>Autonomic nervous system (ANS):</strong> the sympathetic branch mobilizes energy (\"fight-or-flight\"); the parasympathetic branch (primarily the vagus nerve, <em>n. vagus</em>) governs recovery, digestion, and physiological sexual arousal.",
+          "<strong>Key neurotransmitters:</strong> glutamate (primary excitatory), GABA (primary inhibitory), dopamine (reward-prediction-error learning and motivation), serotonin (mood and sleep regulation, and inhibition of sexual response when serotonergic transmission is boosted by SSRIs — primarily via 5-HT₂A/2C receptors dampening dopaminergic drive), norepinephrine (arousal, vigilance, and threat focus)."
+        ]
+      },
+      {
+        "heading": "2. Lifespan Development",
+        "body": "Development is nonlinear and shaped by continuous interaction among genetics, environment, and critical/sensitive periods.",
+        "bullets": [
+          "<strong>Attachment theory (Bowlby, Ainsworth; Main & Solomon):</strong> early interactions with a primary caregiver build \"internal working models\" of self and others. Ainsworth identified 3 core styles (secure, anxious-ambivalent, avoidant); a fourth — <em>disorganized attachment</em> — was later described by Mary Main and Judith Solomon (1986).",
+          "<strong>Cognitive development (Piaget) and Vygotsky:</strong> progression from sensorimotor schemas to formal operational logic; zone of proximal development (internalization of social functions).",
+          "<strong>Adolescence:</strong> asynchronous maturation of the limbic system (heightened sensitivity to reward and social approval) and prefrontal cortex (cognitive control) explains elevated risk-taking."
+        ]
+      },
+      {
+        "heading": "3. Social Cognition and Influence",
+        "body": "People systematically underestimate situational forces and overestimate personality traits (fundamental attribution error). Cognitive dissonance arises when attitudes and actions clash, driving rationalization. Social influence operates through two channels: informational (trusting group knowledge under uncertainty) and normative (fear of rejection).",
+        "bullets": [
+          "<strong>Bystander effect:</strong> diffusion of responsibility reduces the likelihood of helping in a crowd.",
+          "<strong>Social facilitation and inhibition:</strong> the presence of others improves performance on simple or well-rehearsed tasks, and impairs performance on complex, novel ones."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How does asynchronous brain maturation explain heightened risk-taking among adolescents around peers?",
+        "options": [
+          "Adolescents completely lack an amygdala",
+          "The limbic reward system matures earlier than prefrontal inhibitory control, heightening sensitivity to social approval",
+          "Dopamine drops across the entire CNS",
+          "Hippocampal long-term potentiation breaks down"
+        ],
+        "correct": 1,
+        "explanation": "Dual-systems models show that high reactivity of the ventral striatum/limbic circuitry outpaces myelination and functional maturity of the prefrontal cortex."
+      },
+      {
+        "q": "Why do people who make a difficult, irreversible decision tend to subsequently overestimate the advantages of the option they chose?",
+        "options": [
+          "Because parasympathetic tone weakens",
+          "To reduce cognitive dissonance: rationalization eases the discomfort caused by conflict between a choice and lingering doubts",
+          "Because of the fundamental attribution error",
+          "Because of informational conformity"
+        ],
+        "correct": 1,
+        "explanation": "According to Festinger, post-decisional dissonance follows hard choices; re-evaluating alternatives is a quick way to restore internal consistency."
+      },
+      {
+        "q": "Which physiological shift is critical for understanding how anxiety interferes with somatic and sexual functioning?",
+        "options": [
+          "Increased GABA and parasympathetic tone",
+          "Dominance of sympathetic activation and the HPA axis, suppressing parasympathetically mediated recovery and arousal processes",
+          "Decreased amygdala activity",
+          "Increased melatonin secretion"
+        ],
+        "correct": 1,
+        "explanation": "Sympathetic hypertonus (cortisol, catecholamines) puts the body in defense mode, physiologically competing with parasympathetic rest and arousal responses."
+      }
+    ],
+    "reflection": {
+      "title": "Practical Exercise: Attribution and ANS Trigger Map",
+      "prompt": "Recall a conflict from the past week. (1) Write down your first automatic attribution for the other person's behavior (dispositional vs. situational). (2) Generate at least 3 plausible situational factors you initially overlooked. (3) Note bodily markers of sympathetic activation you experienced in that moment (pulse, breathing, tension) and name one action that helped shift you back toward parasympathetic regulation."
+    },
+    "clinicalCase": {
+      "scenario": "A 31-year-old woman repeatedly enters relationships with emotionally unavailable partners and panics over the slightest delay in text replies. Her history includes an unpredictable caregiver in childhood. She is convinced she is \"just too needy by nature.\"",
+      "question": "How would you integrate attachment theory, threat neurobiology, and attribution in formulating this case?",
+      "answer": "<strong>Model Answer:</strong> Caregiver unpredictability fostered an <em>anxious-ambivalent internal working model of attachment</em> and a hypersensitive threat-detection system (amygdala/ANS). Partner silence registers as an abandonment signal, triggering sympathetic panic and protest behaviors. The belief \"I'm just too needy\" is an <em>internal dispositional attribution</em> that overlooks learning history and context. Intervention focuses on ANS regulation, reality-testing, and gradual corrective experiences with predictable, reliable communication."
+    },
+    "readings": [
+      {
+        "title": "Synaptic Plasticity, the ANS, and Stress Neurobiology",
+        "source": "UTHealth Houston: Neuroscience Online",
+        "readTime": "6 min",
+        "url": "https://nba.uth.tmc.edu/neuroscience/",
+        "content": "\n<h5>From Action Potential to Neural Network</h5>\n<p>A neuron transmits information as an <strong>action potential</strong> — a brief, all-or-none membrane depolarization triggered once threshold is crossed. At a chemical synapse, the impulse releases neurotransmitters into the synaptic cleft, where they bind postsynaptic receptors and generate either an excitatory (EPSP) or inhibitory (IPSP) postsynaptic potential.</p>\n<p>Lasting learning depends on <strong>synaptic plasticity</strong>: sustained, coordinated firing strengthens connections between neurons (<em>long-term potentiation, LTP</em>), while chronic mismatch weakens them (<em>LTD</em>). This same molecular mechanism underpins both memory formation and therapeutic change in psychotherapy.</p>\n<h5>Autonomic Regulation: Balancing Sympathetic and Parasympathetic Drives</h5>\n<p>The <strong>hypothalamus</strong> integrates cortical, limbic, and internal physiological signals to coordinate both branches of the autonomic nervous system:</p>\n<ul>\n  <li><strong>Sympathetic branch:</strong> mobilizes resources (epinephrine/norepinephrine release, elevated heart rate and blood pressure, bronchodilation, inhibition of digestion and sexual vasocongestion). Adaptive during acute threat, but draining under chronic activation.</li>\n  <li><strong>Parasympathetic branch:</strong> primarily via the vagus nerve (<em>n. vagus</em>), supports energy restoration, slowed heart rate, digestion, and the physiological foundation of sexual arousal (specifically erection and lubrication).</li>\n</ul>\n<h5>The HPA Axis and Amygdala–Prefrontal Interplay</h5>\n<p>Upon detecting threat, the amygdala rapidly fires an alarm and activates the hypothalamic-pituitary-adrenal (<em>HPA</em>) axis, culminating in cortisol release. The prefrontal cortex (especially ventromedial and dorsolateral regions) evaluates context and can inhibit the amygdala. Under chronic stress and sleep deprivation, prefrontal regulatory control weakens, reactivity to neutral cues rises, and hippocampal function (episodic memory) suffers.</p>\n<blockquote>Study summary based on the open university course Neuroscience Online (UTHealth McGovern Medical School).</blockquote>\n"
+      },
+      {
+        "title": "Attachment, Cognitive Development, and Social Influence",
+        "source": "OpenStax Lifespan Development & BCcampus Social Psychology",
+        "readTime": "6 min",
+        "url": "https://opentextbc.ca/socialpsychology/",
+        "content": "\n<h5>Formation of Attachment Styles and Working Models</h5>\n<p>John Bowlby demonstrated that early exchanges between child and primary caregiver build enduring expectations about caregiver availability and personal worth (<em>internal working models</em>). In the Strange Situation procedure, Mary Ainsworth identified secure attachment (caregiver serves as a \"secure base\"), anxious-ambivalent attachment (hypervigilance to separation under inconsistent responsiveness), and avoidant attachment (suppressing bids for comfort under emotional unavailability). In adulthood these models remain modifiable, yet continue shaping intimacy regulation and fear of rejection.</p>\n<h5>Lifespan Trajectory: Piaget, Vygotsky, and Erikson</h5>\n<p>Jean Piaget mapped qualitative shifts in cognition — from sensorimotor experience to concrete and then formal operational reasoning (via <em>assimilation</em> and <em>accommodation</em>). Lev Vygotsky added the social dimension: higher mental functions first emerge through shared activity with an adult inside the <strong>zone of proximal development</strong> before being internalized. Erik Erikson extended development across the entire lifespan through eight psychosocial crises — from basic trust in infancy to identity in adolescence, generativity in midlife, and integrity in older age.</p>\n<h5>Social Cognition, Attribution, and Dissonance</h5>\n<ul>\n  <li><strong>Fundamental attribution error:</strong> observers systematically over-credit personality traits and under-credit situational forces, whereas people explain their own slip-ups via external circumstances (the actor–observer asymmetry).</li>\n  <li><strong>Cognitive dissonance (Festinger):</strong> tension between a belief and one's own behavior motivates relief not only through changing behavior, but often through rationalization or devaluing rejected alternatives.</li>\n  <li><strong>Normative and informational influence:</strong> people conform either to avoid rejection (as in Asch's experiments) or because under ambiguity they treat majority consensus as valid information.</li>\n</ul>\n<blockquote>Study summary based on OpenStax Lifespan Development and the open textbook Principles of Social Psychology (BCcampus, CC BY-NC-SA).</blockquote>\n"
+      },
+      {
+        "title": "Membrane Potential, the Milgram Experiment, and Groupthink",
+        "source": "UTHealth Neuroscience Online & BCcampus Social Psychology",
+        "readTime": "4 min",
+        "url": "https://opentextbc.ca/socialpsychology/",
+        "content": "\n<h5>Resting Potential and Membrane Potential</h5>\n<p>At rest, the inside of a neuron's membrane is negatively charged relative to the outside (roughly <strong>−70 mV</strong>). This <strong>resting membrane potential</strong> is maintained by uneven distributions of Na⁺ (higher outside) and K⁺ (higher inside), selective ion-channel permeability, and the <em>Na⁺/K⁺-ATPase pump</em> (which pumps 3 Na⁺ ions out for every 2 K⁺ ions pumped in). When net excitatory input depolarizes the membrane to threshold (around −55 mV), voltage-gated sodium channels open and an action potential fires.</p>\n<h5>Obedience to Authority and Groupthink</h5>\n<ul>\n  <li><strong>Milgram experiment (1963):</strong> revealed how legitimate authority, gradual escalation of demands, and shifting responsibility onto an \"experimenter\" led a large share of ordinary people to perform actions violating their personal conscience.</li>\n  <li><strong>Groupthink (I. Janis):</strong> emerges in cohesive groups facing a strong leader and time pressure — the drive for consensus suppresses critical scrutiny, doubts stay unspoken, and risks are systematically underestimated. Prevention includes rewarding dissent (\"devil's advocate\" roles) and seeking independent external review.</li>\n</ul>\n<blockquote>Study summary based on UTHealth Neuroscience Online and Principles of Social Psychology (BCcampus).</blockquote>\n"
+      },
+      {
+        "title": "Applied Workshop: Couple Communication, Boundaries, and Exiting Destructive Fights",
+        "source": "Couples research (J. Gottman) & Nonviolent Communication (NVC)",
+        "readTime": "7 min",
+        "url": "https://opentextbc.ca/socialpsychology/",
+        "content": "\n<h5>Four Destructive Conflict Patterns and Their Antidotes (J. Gottman)</h5>\n<p>Decades of longitudinal observation of couples identified four communication habits that systematically erode trust — along with evidence-based alternatives for each:</p>\n<table class=\"diff-table\">\n  <thead>\n    <tr>\n      <th>Destructive Pattern</th>\n      <th>What It Sounds Like</th>\n      <th>Constructive Antidote</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td><strong>Criticism</strong> (attacking character)</td>\n      <td>\"You're always so selfish and never think about anyone!\"</td>\n      <td><strong>Gentle start-up:</strong> \"I feel exhausted when the dishes are left overnight. It matters to me that we share this. Can we work out a plan?\"</td>\n    </tr>\n    <tr>\n      <td><strong>Contempt</strong> (sarcasm, eye-rolling, superiority)</td>\n      <td>\"Well of course — what else could anyone expect from you…\"</td>\n      <td><strong>Respect and appreciation:</strong> build a habit of expressing gratitude for specific small things; drop demeaning generalizations.</td>\n    </tr>\n    <tr>\n      <td><strong>Defensiveness / counterattack</strong></td>\n      <td>\"That's not my fault — you're the one who always…\"</td>\n      <td><strong>Accepting partial responsibility:</strong> \"You're right, I ran late and didn't text. Next time I'll let you know ahead of time.\"</td>\n    </tr>\n    <tr>\n      <td><strong>Stonewalling</strong></td>\n      <td>Shutting down and disengaging during physiological flooding (HR &gt; 100 bpm).</td>\n      <td><strong>Agreed 20–30 min timeout:</strong> \"I'm having a hard time listening calmly right now. I need a 30-minute break to cool down, and I'll come right back to this at 8:00 PM.\"</td>\n    </tr>\n  </tbody>\n</table>\n<h5>Four-Step Clear Request Formula (NVC Model)</h5>\n<ol>\n  <li><strong>Observation (fact, no judgment):</strong> \"Over the last three evenings, we've eaten dinner on our phones…\"</li>\n  <li><strong>Feeling (about yourself):</strong> \"…and I feel lonely and disconnected…\"</li>\n  <li><strong>Need:</strong> \"…because real presence and attention at the end of the day matter to me.\"</li>\n  <li><strong>Concrete, doable request:</strong> \"Would you be willing to put phones away for 25 minutes during weeknight dinners?\"</li>\n</ol>\n<h5>The Golden Rule of Boundaries</h5>\n<p>A boundary is not an order telling someone else what to do; it is a clear statement of <em>your own action</em> in response to an unacceptable situation (not \"you're not allowed to yell at me,\" but \"if this conversation turns to yelling, I'm stepping away and will return once we can talk calmly\").</p>\n<blockquote>Workshop grounded in the social psychology of relationships (BCcampus) and empirical couple-communication models.</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Sympathetic vs. Parasympathetic",
+          "simple": "Two branches of your body's automatic wiring: the first is \"gas pedal, danger, run!\" and the second is \"exhale, digest lunch, recover.\"",
+          "humor": "(Evolutionarily, your brain can't tell a saber-toothed tiger from a \"quick sync?\" email — so it gives both the exact same heart rate.)"
+        },
+        {
+          "term": "Synaptic Plasticity (LTP)",
+          "simple": "Your brain's cellular way of remembering new things: the more often neurons fire together, the easier the signal travels between them.",
+          "humor": "(Like wearing a path through tall grass: trip one is bushwhacking, trip one hundred is a highway. Same exact deal for new habits.)"
+        },
+        {
+          "term": "Fundamental Attribution Error",
+          "simple": "We blame someone else's mistake on their character (\"what a jerk!\"), and our identical mistake on circumstances (\"I barely slept and traffic was awful!\").",
+          "humor": "(Anyone driving slower than me is a menace; anyone driving faster is a lunatic with a death wish.)"
+        },
+        {
+          "term": "Cognitive Dissonance",
+          "simple": "That uncomfortable mental itch when your actions don't match how smart and consistent you believe you are.",
+          "humor": "(To stop feeling silly after buying an overpriced exercise machine, your brain solemnly rebrands it as a designer coat rack.)"
+        },
+        {
+          "term": "Stonewalling (Gottman)",
+          "simple": "When someone literally hits \"mute\" mid-argument and shuts down — usually not out of malice, but because their pulse spiked and their brain overheated.",
+          "humor": "(Demanding to \"finish this talk RIGHT NOW\" in that moment is like hammering refresh forty times on a frozen laptop.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Example 1: Delayed Text Replies and Attachment Style",
+          "text": "Your partner hasn't texted back in 2 hours. Someone with secure attachment thinks: \"Probably busy, they'll reply later.\" Someone with an anxious working model hits an instant sympathetic storm: \"I annoyed them, they're about to leave me!\" Knowing your wiring lets you interrupt the spiral not by refreshing the chat every 3 minutes, but with three situational guesses (dead battery, meeting, driving) and one long exhale."
+        },
+        {
+          "title": "Example 2: Conflict Antidote — \"Criticism → Gentle Start-Up\"",
+          "text": "Instead of \"You literally never listen to a word I say!\", try the NVC formula: \"When I asked three times for a heads-up if you'd be late and waited until 9 PM (observation), I felt upset and angry (feeling), because predictability matters to me (need). Could you send a quick text by 7 PM next time? (request).\" <span class=\"aside-humor\">(Yes, at first it reads a bit like IKEA assembly instructions — except the cabinet actually stands up, and nobody ends up sleeping on the couch.)</span>"
+        }
+      ],
+      "footnotes": [
+        "Common Mix-Up #1: Attachment styles are not tattooed onto your passport for life. They are plastic: inside steady, predictable relationships and with deliberate self-work, anxious or avoidant patterns soften noticeably.",
+        "Common Mix-Up #2: The \"negative\" effect of SSRIs on libido isn't an \"overdose\" — it's their ordinary mechanism at work: boosted serotonin (5-HT₂A/2C receptors) slightly dampens dopaminergic arousal."
+      ]
+    },
+    "script": "[SCRIPT FOR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 2, ~4 MIN.]\n\nTopic: Brain, development, and social context — three axes of human behavior.\n\n[Intro — 0:00–0:40]\nIn Module 2 we connect biology, lifespan development, and social environment. The mind never runs in a vacuum: it is shaped by neural circuits, attachment history, and situational pressures.\n\n[Block 1. Brake and Gas in the Brain — 0:40–1:45]\nBehavior depends on the balance between the limbic system, which tracks threat and reward, and the prefrontal cortex, which inhibits impulses. Autonomically, the sympathetic branch prepares the body for defense, while the parasympathetic branch drives recovery, digestion, and physiological arousal. Chronic stress tilts that balance toward defense — and core vital functions pay the price.\n\n[Block 2. Development and Attachment — 1:45–2:50]\nIn childhood, experiences with caregivers solidify into internal working models: \"Is the world safe?\" and \"Am I worthy of care?\" Those schemas aren't destiny, yet they set our baseline sensitivity to rejection in adulthood. Adolescence layers on biological asynchrony: the reward system is already roaring while prefrontal control is still maturing.\n\n[Block 3. The Power of the Situation — 2:50–4:00]\nSocial psychology's classic blunder is blaming behavior solely on personality while forgetting context. Cognitive dissonance pushes us to justify choices we already made, and normative influence nudges us toward the group. Keeping all three levels in view protects clinicians from simplistic labels."
+  },
+  {
+    "id": "m3",
+    "num": "Module 3",
+    "shortTitle": "Personality, Clinical Psych & Psychiatry",
+    "title": "Personality Psychology, Clinical Psychology, and Diagnostics (ICD-11)",
+    "duration": "20–24 hours",
+    "languages": "EN / UA / RU",
+    "goal": "Compare major personality theories, master the two-axis principle of psychodynamic diagnosis (level of personality organization and character type), and navigate the modern ICD-11 nosological classification (Chapter 06, CDDR).",
+    "sources": [
+      {
+        "title": "WHO: ICD-11 Browser (Chapter 06 — Mental disorders)",
+        "format": "Official WHO web reference",
+        "url": "https://icd.who.int/browse11",
+        "note": "Current international classification of mental, behavioral, and neurodevelopmental disorders."
+      },
+      {
+        "title": "WHO: ICD-11 Clinical Descriptions and Diagnostic Requirements (CDDR)",
+        "format": "Official WHO publication / PDF",
+        "url": "https://www.who.int/publications/i/item/9789240077263",
+        "note": "Clinical descriptions and diagnostic requirements — evidence-based replacement for Tiganov (1999)."
+      },
+      {
+        "title": "O. O. Filts / K. V. Sedykh — Osnovy psykhoterapii (Foundations of Psychotherapy, 2016)",
+        "format": "Open MEGU repository (DSpace, direct PDF)",
+        "url": "https://library.megu.edu.ua:9443/jspui/handle/123456789/6618",
+        "note": "Verified Ukrainian university textbook (192 pp., PDF)."
+      },
+      {
+        "title": "Hall & Lindzey — Theories of Personality (3rd/4th ed.)",
+        "format": "Internet Archive lending (copyrighted)",
+        "url": "https://archive.org/details/theoriesofperson0004hall",
+        "note": "Open-access alternative: LibreTexts (https://socialsci.libretexts.org/) — Kelland, Personality Theory in a Cultural Context."
+      },
+      {
+        "title": "Nancy McWilliams — Psychoanalytic Diagnosis",
+        "format": "Open Library catalog / lending (copyrighted)",
+        "url": "https://openlibrary.org/works/OL3466019W/Psychoanalytic_diagnosis",
+        "note": "Reference guide: Part I (levels of personality organization and psychological defenses)."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m3_1",
+        "text": "Hall & Lindzey (or LibreTexts) → Psychodynamic, Trait (Big Five), and Humanistic Theories",
+        "detail": "Compare views on motivation, self-structure, and the role of the unconscious."
+      },
+      {
+        "id": "m3_2",
+        "text": "McWilliams → Part I (Levels of Personality Organization)",
+        "detail": "Neurotic, borderline, and psychotic levels across reality testing, identity integration, and defenses."
+      },
+      {
+        "id": "m3_3",
+        "text": "WHO ICD-11 Browser → Chapter 06 (Major Disorder Groupings)",
+        "detail": "Mood, anxiety, OCD, stress-related disorders (PTSD / Complex PTSD), personality disorders (dimensional model)."
+      },
+      {
+        "id": "m3_4",
+        "text": "WHO ICD-11 CDDR → Diagnostic Threshold and Differential Diagnosis",
+        "detail": "Boundaries between norm and pathology, clinically significant distress, and functional impairment."
+      },
+      {
+        "id": "m3_5",
+        "text": "Filts / Sedykh → Osnovy psykhoterapii (MEGU PDF)",
+        "detail": "Clinical context of the therapeutic relationship and ethical boundaries."
+      },
+      {
+        "id": "m3_6",
+        "text": "Applied Workshop: \"Red Flags\" and Medical Referral Pathways",
+        "detail": "When to refer to a psychiatrist, endocrinologist, urologist/gynecologist, or emergency services."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. The Dimensional Model of Personality in ICD-11",
+        "body": "Unlike the categorical ICD-10 (rigid personality disorder types), ICD-11 shifted to a dimensional assessment. Clinicians first rate overall severity of personality dysfunction (mild, moderate, severe), and then optionally specify prominent trait domains (negative affectivity, detachment, dissociality, disinhibition, anankastia) plus the \"borderline pattern\" qualifier.",
+        "bullets": [
+          "<strong>Advantage:</strong> less artificial comorbidity and a far more accurate reflection of the real clinical spectrum.",
+          "<strong>Chapter 06 also defines Complex PTSD (CPTSD):</strong> the core PTSD triad (re-experiencing, avoidance, persistent sense of current threat) plus disturbances in self-organization (emotion dysregulation, negative self-concept, and interpersonal difficulties)."
+        ]
+      },
+      {
+        "heading": "2. Levels of Personality Organization (McWilliams)",
+        "body": "Structural diagnosis evaluates <em>how stably the ego is organized</em>, independent of character style.",
+        "bullets": [
+          "<strong>Neurotic level:</strong> reality testing is intact; integrated, continuous identity; mature and secondary defenses predominate (repression, rationalization, intellectualization, sublimation).",
+          "<strong>Borderline level:</strong> reality testing is broadly intact but may transiently constrict under acute stress; <em>identity diffusion</em>; primitive defenses dominate (splitting into \"all good/all bad,\" projective identification, devaluation/idealization).",
+          "<strong>Psychotic level:</strong> severely impaired reality testing (delusions, hallucinations), fragmented identity, primitive defenses (denial, primitive withdrawal, distortion)."
+        ]
+      },
+      {
+        "heading": "3. Five Core Principles of Clinical Screening",
+        "body": "No psychological symptom should be interpreted in isolation from medical and medication status: hypothyroidism mimics depression, hyperthyroidism and arrhythmias mimic panic attacks, and B12/iron deficiency mimics fatigue and cognitive slowing. ICD-11 always checks the rule-out criterion: \"not better accounted for by another medical condition, substance use, or a normal response to stress.\""
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the main difference between the ICD-11 approach to personality disorders and ICD-10?",
+        "options": [
+          "Personality disorders were removed entirely from the classification",
+          "A dimensional model was introduced: clinicians first assess overall severity of functional impairment, then trait domains",
+          "Diagnosis is made solely from brain MRI scans",
+          "A minimum diagnostic age of 40 was established"
+        ],
+        "correct": 1,
+        "explanation": "ICD-11 rates a severity continuum (mild, moderate, severe) alongside trait profiles (negative affectivity, detachment, etc.), eliminating excessive categorical fragmentation."
+      },
+      {
+        "q": "Which set of criteria distinguishes the borderline level of personality organization from the psychotic level?",
+        "options": [
+          "Presence of anxiety alone",
+          "Intact baseline reality testing alongside identity diffusion and splitting (versus severely impaired reality testing in psychosis)",
+          "Age of symptom onset alone",
+          "Complete absence of defense mechanisms"
+        ],
+        "correct": 1,
+        "explanation": "Both borderline and psychotic levels involve impaired identity integration and immature defenses, but the defining differentiator is capacity for reality testing."
+      },
+      {
+        "q": "Which three additional features (disturbances in self-organization) distinguish Complex PTSD from classic PTSD in ICD-11?",
+        "options": [
+          "Delusions, hallucinations, catatonia",
+          "Severe emotion dysregulation, persistently negative self-concept, and enduring difficulties sustaining relationships",
+          "Hypomania, flight of ideas, decreased need for sleep",
+          "Compulsive counting, lock-checking, perfectionism"
+        ],
+        "correct": 1,
+        "explanation": "CPTSD combines the core PTSD triad with three DSO (Disturbances in Self-Organization) domains."
+      }
+    ],
+    "reflection": {
+      "title": "Practical Exercise: Mapping Defense Mechanisms",
+      "prompt": "Describe 3 recent stressful situations and identify the defense mechanism you used (e.g., rationalization, intellectualization, avoidance, humor, sublimation, devaluation, projection). For each defense, note: (a) which unpleasant emotion it reduced, (b) whether it was adaptive in the moment, and (c) whether frequent reliance on it carries a long-term cost."
+    },
+    "clinicalCase": {
+      "scenario": "A 26-year-old man presents after a string of workplace conflicts with sharp mood swings within a single day (from admiring his manager to fury), a chronic sense of \"inner emptiness,\" fear of rejection, and impulsive spending. He has no hallucinations, delusions, or sustained multi-day manic/hypomanic episodes.",
+      "question": "Which diagnostic hypotheses and assessment levels should you consider using ICD-11 and structural diagnosis?",
+      "answer": "<strong>Model Answer:</strong> Under ICD-11, differentiate <em>personality disorder with a borderline pattern</em> from <em>bipolar disorder</em> (key clue: here the mood shifts are reactive and last hours in response to interpersonal triggers, rather than autonomous multi-day episodes) and from <em>CPTSD</em> (screen for trauma history). Structurally (McWilliams), the presentation fits <em>borderline organization</em>: intact reality testing, identity diffusion (\"emptiness\"), and primitive defenses (splitting, idealization/devaluation). Substance use and medical causes must also be ruled out."
+    },
+    "readings": [
+      {
+        "title": "Modern Diagnostics: ICD-11 (CDDR), Disorder Thresholds, and Complex PTSD",
+        "source": "WHO ICD-11 Browser & CDDR (2024)",
+        "readTime": "6 min",
+        "url": "https://www.who.int/publications/i/item/9789240077263",
+        "content": "\n<h5>The Logic of Clinical Descriptions and Diagnostic Requirements (CDDR)</h5>\n<p>WHO's <strong>ICD-11 CDDR</strong> is designed for reliable, reproducible clinical diagnosis across cultures. For each disorder, it specifies: (1) <em>essential required features</em>, (2) the <em>boundary with normality</em> (duration, frequency, clinically significant distress, or impairment in social/occupational functioning), (3) <em>differential diagnosis</em>, and (4) cultural and developmental variations.</p>\n<p>Its most crucial safeguard against overdiagnosis is ruling out presentations fully accounted for by a normal reaction to acute stress (such as grief), a medical condition (endocrine, neurological, nutritional deficiencies), or the effects of psychoactive substances and medications.</p>\n<h5>The Dimensional Model of Personality Disorders</h5>\n<p>ICD-11 retired rigid categorical \"types\" (paranoid, schizoid, histrionic, etc.) in favor of a two-step evaluation:</p>\n<ol>\n  <li><strong>Overall severity of personality dysfunction:</strong> mild, moderate, or severe — judged by coherence of self-image, self-esteem, emotion regulation, and capacity for sustained mutual relationships.</li>\n  <li><strong>Trait domain profile (optional):</strong> negative affectivity, detachment, dissociality, disinhibition, anankastia — plus a separate <em>borderline pattern</em> qualifier (fear of abandonment, identity instability, impulsivity, affective surges).</li>\n</ol>\n<h5>PTSD and Complex PTSD (CPTSD)</h5>\n<p>Classic PTSD comprises exposure to a traumatic event, re-experiencing in the present (flashbacks, nightmares), avoidance of reminders, and a persistent sense of current threat. <strong>Complex PTSD</strong> typically develops after prolonged or repeated trauma from which escape is difficult or impossible (abuse, captivity, chronic childhood neglect), adding three <em>disturbances in self-organization (DSO)</em> to core PTSD: severe emotion dysregulation, persistently negative self-concept steeped in shame or worthlessness, and enduring difficulties sustaining closeness.</p>\n<blockquote>Study summary based on the official WHO ICD-11 CDDR manual and ICD-11 Browser (Chapter 06).</blockquote>\n"
+      },
+      {
+        "title": "The Structural Approach: Levels of Personality Organization and Defenses",
+        "source": "LibreTexts Personality Theory & McWilliams (reference)",
+        "readTime": "5 min",
+        "url": "https://socialsci.libretexts.org/",
+        "content": "\n<h5>Why Structural Diagnosis Complements ICD-11</h5>\n<p>Nosological diagnosis answers <em>\"what symptoms does the patient have?\"</em>, whereas structural assessment (developed in the psychodynamic tradition by N. McWilliams and O. Kernberg) answers <em>\"what are this person's ego resources, and how stably is their personality organized?\"</em> Two people with the exact same anxiety symptom may require fundamentally different therapeutic depth and pacing.</p>\n<h5>Three Axes of Structural Assessment</h5>\n<ul>\n  <li><strong>Reality testing:</strong> capacity to distinguish internal fantasies and impulses from external reality and share a consensual grasp of basic social laws.</li>\n  <li><strong>Identity integration:</strong> experiencing self and others as whole people carrying both strengths and flaws (as opposed to fragmented swings between \"genius\" and \"worthless\").</li>\n  <li><strong>Maturity of defenses:</strong> whether <em>primary/primitive</em> defenses (denial, splitting, omnipotent control, projective identification, dissociation) blur the boundary between self and world, or <em>secondary/mature</em> defenses (repression, intellectualization, rationalization, humor, sublimation) operate mainly within ego boundaries.</li>\n</ul>\n<h5>Treatment Implications</h5>\n<p>At the <strong>neurotic level</strong> (intact reality testing, cohesive identity, mature defenses), both structured CBT and exploratory analytic therapy work well. At the <strong>borderline level</strong>, clear frame boundaries, emotion validation, therapist steadiness under affective swings, and regulation skills (e.g., DBT) are essential. At the <strong>psychotic level</strong> (impaired reality testing), priorities shift to supportive therapy, safety, anchoring in reality, and mandatory psychiatric management.</p>\n<blockquote>Conceptual digest based on LibreTexts (Personality Theory in a Cultural Context) and the classic structural diagnostic framework (reference: McWilliams, Psychoanalytic Diagnosis, Part I).</blockquote>\n"
+      },
+      {
+        "title": "Comparing Personality Theories (Big Five, Psychodynamic, Humanistic) and Ethical Boundaries",
+        "source": "LibreTexts Personality Theory & Filts / Sedykh \"Osnovy psykhoterapii\" (2016)",
+        "readTime": "5 min",
+        "url": "https://library.megu.edu.ua:9443/jspui/handle/123456789/6618",
+        "content": "\n<h5>Three Classic Approaches to Personality Structure</h5>\n<ul>\n  <li><strong>Psychodynamic theories (Freud, Jung, Adler):</strong> emphasize unconscious conflict and early experience. <em>Freud</em> mapped id/ego/superego and psychosexual stages; <em>Jung</em> introduced the collective unconscious, archetypes, and individuation; <em>Adler</em> highlighted inferiority feelings, compensation, and social interest.</li>\n  <li><strong>Trait model — Big Five (OCEAN):</strong> an empirical taxonomy of stable traits — Openness to Experience, Conscientiousness, Extraversion, Agreeableness, and Neuroticism. Maps directly onto ICD-11 clinical domains (e.g., high Neuroticism ↔ Negative Affectivity).</li>\n  <li><strong>Humanistic approach (Rogers, Maslow):</strong> views people as agents driven toward self-actualization; psychological distress arises from incongruence between the real self and externally imposed conditions of worth.</li>\n</ul>\n<h5>Therapeutic Contact and Ethical Boundaries (Filts / Sedykh)</h5>\n<p>The Ukrainian academic textbook <em>Osnovy psykhoterapii</em> (ed. K. V. Sedykh &amp; O. O. Filts, MEGU) underscores that safe psychotherapy rests on four pillars: <strong>confidentiality</strong> (with clearly stated exceptions for imminent harm), <strong>informed consent</strong>, a <strong>clear therapeutic frame</strong> (time, frequency, fee, ban on dual relationships), and <strong>scope of competence</strong> (mandatory supervision and medical referral whenever psychiatric or somatic indications arise).</p>\n<blockquote>Study summary based on LibreTexts (Kelland) and the open-access textbook by O. O. Filts / K. V. Sedykh (MEGU DSpace, PDF).</blockquote>\n"
+      },
+      {
+        "title": "Applied Workshop: \"Red Flags\" and Triage — When Self-Help Isn't Enough",
+        "source": "WHO ICD-11 CDDR & clinical safety triage",
+        "readTime": "6 min",
+        "url": "https://www.who.int/publications/i/item/9789240077263",
+        "content": "\n<h5>Why Knowing the Limits of Self-Help Matters</h5>\n<p>Psychological literacy includes knowing when to pause and bring in a specialist. Delaying care during biological or acute psychiatric conditions doesn't just prolong suffering — it can be unsafe.</p>\n<h5>Clinical Referral Matrix</h5>\n<table class=\"diff-table\">\n  <thead>\n    <tr>\n      <th>Signs / \"Red Flags\"</th>\n      <th>Who to See First</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td><strong>Suicidal thoughts with plan or intent</strong>, acute psychosis (voices, delusions, loss of contact with reality), imminent risk to self or others.</td>\n      <td><strong>Emergency care / psychiatrist immediately</strong> (emergency psychiatric services or your local crisis line).</td>\n    </tr>\n    <tr>\n      <td>Persistently low mood, loss of pleasure, sleep/appetite changes, and hopelessness for <strong>≥ 2 weeks</strong>; mania/hypomania (multi-day surge in energy with little need for sleep); severe anxiety or OCD disrupting work/daily life.</td>\n      <td><strong>Psychiatrist + evidence-based psychotherapist</strong> (combined pharmacotherapy and psychotherapy is often optimal).</td>\n    </tr>\n    <tr>\n      <td>Fatigue, sleepiness, abrupt weight gain/loss, palpitations, tremor, heat/cold intolerance, hair loss, irregular cycles, or sudden drop in libido.</td>\n      <td><strong>Primary care physician / endocrinologist</strong> (baseline labs: TSH/thyroid panel, CBC, ferritin/iron, B12, vitamin D, glucose/HbA1c; sex hormones and prolactin if indicated).</td>\n    </tr>\n    <tr>\n      <td>Erectile dysfunction with loss of morning erections, pain during sex, burning, spasm, abnormal discharge, or bleeding.</td>\n      <td><strong>Urologist-andrologist / gynecologist</strong> (exam, vascular/endocrine risk assessment, ruling out infections and dermatoses) + sex therapist as needed.</td>\n    </tr>\n    <tr>\n      <td>Alcohol or substance use with loss of control, withdrawal symptoms, or \"self-medicating\" anxiety with substances.</td>\n      <td><strong>Addiction medicine physician / addiction psychiatrist</strong> (abrupt unsupervised withdrawal from alcohol or benzodiazepines can be life-threatening).</td>\n    </tr>\n    <tr>\n      <td>Relationship difficulties, procrastination, self-esteem concerns, mild-to-moderate anxiety, meaning questions with intact daily functioning.</td>\n      <td><strong>Psychologist / psychotherapist</strong> with verifiable training and regular supervision (paired with skills from this course).</td>\n    </tr>\n  </tbody>\n</table>\n<h5>How to Vet a Therapist in One Session</h5>\n<ul>\n  <li>Clearly names their modality and its limits — never promises a \"100% cure in 1 session.\"</li>\n  <li>Establishes the frame, confidentiality, rough treatment plan, and how you will measure whether therapy is working.</li>\n  <li>Calmly recommends a medical workup when somatic or severe symptoms appear, rather than discouraging it.</li>\n</ul>\n<blockquote>Clinical safety reference guide grounded in WHO differential diagnostic principles (ICD-11 CDDR).</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Dimensional Model (ICD-11)",
+          "simple": "Instead of rigid boxes like \"Type A\" or \"Type B,\" clinicians assess how hard daily life has become overall and which traits are turned up loudest.",
+          "humor": "(Not \"you're a blue square,\" but \"your brightness is at 70% today and contrast is cranked toward anxiety.\")"
+        },
+        {
+          "term": "Reality Testing",
+          "simple": "The steady ability to tell what's happening out in the real world versus what's a fantasy, fear, or hallucination in your head.",
+          "humor": "(Fearing \"what if I get fired?\" is ordinary anxiety; hearing your toaster order you to quit your job means calling a psychiatrist immediately.)"
+        },
+        {
+          "term": "Identity Diffusion",
+          "simple": "A shaky sense of who you are: \"I'm brilliant\" one hour, \"I'm total garbage\" the next — hard to pin down your values without someone else acting as a mirror.",
+          "humor": "(Like having no main playlist in your head — just permanent shuffle through other people's songs.)"
+        },
+        {
+          "term": "Splitting",
+          "simple": "An \"all-perfect / all-awful\" defensive filter that makes it nearly impossible to hold two truths at once — that the same person can be kind and also annoying.",
+          "humor": "(At breakfast your partner is a living saint; at dinner they forgot the trash and suddenly \"we are complete strangers.\")"
+        },
+        {
+          "term": "Comorbidity",
+          "simple": "When two conditions show up together in the same person (like anxiety + depression, or insomnia + migraines).",
+          "humor": "(Misfortune sadly loves a buddy system — so you treat the biggest driver first instead of chasing ten tiny fires separately.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Example 1: Reactive Mood Swings vs. a Bipolar Episode",
+          "text": "Your boss praises you at lunch and you're soaring; a friend sends a dry text at 7 PM and the whole world collapses. Those are <em>reactive</em> swings (hours long, tethered to external triggers) — closer to emotion dysregulation / a borderline pattern. In bipolar disorder, episodes unfold over <em>days and weeks</em> largely on their own, with sharp shifts in energy and need for sleep."
+        },
+        {
+          "title": "Example 2: When \"Psychology\" Turns Out to Be a Thyroid",
+          "text": "Someone spends six months digging through childhood trauma for apathy, exhaustion, and weight gain — until lab work pops up with sky-high TSH (hypothyroidism) and rock-bottom ferritin. <span class=\"aside-humor\">(Psychoanalysis is lovely, yet sadly it cannot synthesize iron or thyroxine.)</span> Baseline medical checkup first, deep archaeological digs second."
+        }
+      ],
+      "footnotes": [
+        "Common Mix-Up #1: An ICD-11 diagnosis is not a life sentence or a \"character curse.\" It is a working map built for one job: matching you with help that actually works.",
+        "Common Mix-Up #2: Complex PTSD doesn't require a single catastrophic event (like a car crash) — it often grows out of prolonged, inescapable pressure you had no safe way to exit."
+      ]
+    },
+    "script": "[SCRIPT FOR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 3, ~4 MIN.]\n\nTopic: How clinicians think — from personality organization to ICD-11.\n\n[Intro — 0:00–0:40]\nIn Module 3 we step into clinical diagnostics. A good diagnosis isn't a label — it's a map that guides treatment choice and stops us from missing medical pathology.\n\n[Block 1. Two Axes of Assessment — 0:40–1:50]\nIt helps to keep two distinct lenses in view. First, the nosological lens: the international ICD-11 standard. Its biggest shift is a dimensional approach to personality disorders — rating overall functional severity and trait profiles instead of rigid boxes. ICD-11 also formally recognizes Complex PTSD. Second, the structural lens from Nancy McWilliams: neurotic, borderline, and psychotic levels of personality organization, separated by reality testing, identity integration, and defense maturity.\n\n[Block 2. Differential Diagnosis in Action — 1:50–3:00]\nA classic mistake is confusing reactive mood shifts in a borderline pattern with bipolar disorder. In a borderline pattern, affect pivots within hours around fear of rejection; in bipolar disorder, autonomous multi-day episodes reshape energy and need for sleep.\n\n[Block 3. The Safety Rule — 3:00–4:00]\nEvery mental health presentation gets screened for organic and medication causes first: thyroid disease, nutrient deficiencies, substances, and drug side effects can impersonate anxiety or depression with startling accuracy."
+  },
+  {
+    "id": "m4",
+    "num": "Module 4",
+    "shortTitle": "Psychotherapy & Evidence-Based Modalities",
+    "title": "Foundations of Psychotherapy and Evidence-Based Modalities (CBT & Existential Approaches)",
+    "duration": "18–22 hours",
+    "languages": "EN / UA / RU",
+    "goal": "Master the cognitive model and core CBT protocols (case conceptualization, automatic thoughts, cognitive restructuring, behavioral activation, and exposure), and understand the clinical scope and limits of existential psychotherapy (Yalom, MCP).",
+    "sources": [
+      {
+        "title": "NCBI Bookshelf / StatPearls: Cognitive Behavior Therapy (NBK470241)",
+        "format": "Open peer-reviewed web reference",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470241/",
+        "note": "Open clinical alternative to Beck (CBT: Basics and Beyond) and evidence-based therapy reviews."
+      },
+      {
+        "title": "Judith Beck — Cognitive Behavior Therapy: Basics and Beyond (2nd ed.)",
+        "format": "Internet Archive / Open Library lending (copyrighted)",
+        "url": "https://archive.org/details/cognitivebehavio0000beck",
+        "note": "Reference guide: Ch. 1–10 (session structure, automatic thoughts, beliefs, homework)."
+      },
+      {
+        "title": "Irvin Yalom — Existential Psychotherapy",
+        "format": "Internet Archive / Open Library lending (copyrighted)",
+        "url": "https://archive.org/details/existentialpsych00yalorich",
+        "note": "Reference guide: Introduction, Ch. 1 (four ultimate concerns: death, freedom, isolation, meaninglessness)."
+      },
+      {
+        "title": "NCBI Bookshelf: Meaning-Centered Psychotherapy / Existential Therapy",
+        "format": "Open portal for clinical reviews",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "note": "Evidence-based adaptations of existential principles (MCP) and psychotherapy reviews."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m4_1",
+        "text": "StatPearls NBK470241 → Cognitive Model, History, and Indications for CBT",
+        "detail": "Links among situations, thoughts, emotions, physiology, and behavior in depression, anxiety, and somatic complaints."
+      },
+      {
+        "id": "m4_2",
+        "text": "Beck (or StatPearls) → Hierarchy of Cognitions",
+        "detail": "Automatic thoughts → intermediate beliefs (rules, assumptions) → core beliefs about self, world, and future."
+      },
+      {
+        "id": "m4_3",
+        "text": "Beck → Cognitive Restructuring and Behavioral Experiments",
+        "detail": "Socratic questioning, weighing alternative evidence, behavioral activation, and graded exposure."
+      },
+      {
+        "id": "m4_4",
+        "text": "Yalom / NCBI MCP → Existential Givens",
+        "detail": "Death, freedom and responsibility, existential isolation, search for meaning (Frankl's logotherapy & MCP)."
+      },
+      {
+        "id": "m4_5",
+        "text": "Comparative Analysis of Modalities and Common Factors",
+        "detail": "Therapeutic alliance, structure, measurable goals, and matching protocol to diagnosis."
+      },
+      {
+        "id": "m4_6",
+        "text": "Applied Workshop: DBT and ACT Skills for Acute Emotions",
+        "detail": "TIPP, STOP, Opposite Action, cognitive defusion, and values."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. The Cognitive Model (A. Beck & J. Beck)",
+        "body": "Emotional and behavioral reactions are driven not by the situation itself, but by its subjective interpretation. Clinical CBT distinguishes three levels of cognition:",
+        "bullets": [
+          "<strong>Automatic thoughts:</strong> rapid, involuntary evaluative thoughts in a specific moment (\"I'm going to blow this\").",
+          "<strong>Intermediate beliefs:</strong> conditional rules and assumptions (\"If I'm not perfect, people will reject me\").",
+          "<strong>Core beliefs (schemas):</strong> deep, global representations (typically centered on helplessness, unlovability, or worthlessness)."
+        ]
+      },
+      {
+        "heading": "2. Evidence-Based CBT Techniques and Mechanisms",
+        "body": "CBT's effectiveness relies on pairing cognitive and behavioral interventions tested in everyday life via structured homework.",
+        "bullets": [
+          "<strong>Cognitive restructuring:</strong> treating a thought as a testable hypothesis (evidence for and against, alternative explanations, probability and cost of the feared outcome).",
+          "<strong>Behavioral activation (for depression):</strong> breaking the cycle of \"anhedonia → passivity → even less reinforcement → worsening mood\" by scheduling small, manageable actions.",
+          "<strong>Exposure (for anxiety and OCD):</strong> systematic contact with a feared cue without avoidance or safety rituals (ERP) to build new inhibitory learning."
+        ]
+      },
+      {
+        "heading": "3. Existential Therapy and Meaning-Centered Psychotherapy (MCP)",
+        "body": "When distress stems from real, unchangeable limits of existence (bereavement, serious illness, life transitions, crisis of meaning), purely symptom-focused tools can fall short. Yalom identified 4 ultimate concerns: <strong>death</strong>, <strong>freedom (responsibility)</strong>, <strong>existential isolation</strong>, and <strong>meaninglessness (no pre-given meaning)</strong>. The modern evidence-based bridge from this tradition is structured <em>Meaning-Centered Psychotherapy (MCP)</em>, widely used in oncology and palliative care."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What fundamentally distinguishes a CBT behavioral experiment from simple positive self-talk?",
+        "options": [
+          "The experiment requires completely suppressing anxious emotions",
+          "A thought is treated as a testable hypothesis evaluated through real-world action and actual outcome data",
+          "Behavioral experiments only apply to childhood memories",
+          "Positive self-talk requires SUDS ratings"
+        ],
+        "correct": 1,
+        "explanation": "CBT doesn't teach people to \"think positively\"; it teaches realistic thinking and updates the brain's predictions using empirical evidence from lived experience."
+      },
+      {
+        "q": "Why do clinicians often start severe depression treatment with behavioral activation rather than complex cognitive restructuring?",
+        "options": [
+          "Because automatic thoughts do not occur in depression",
+          "Cognitive bandwidth and energy are depleted; restoring small sources of reward and activity interrupts the downward spiral faster and lifts motivation",
+          "Behavioral activation removes any need for a therapeutic alliance",
+          "It is the sole treatment for psychosis"
+        ],
+        "correct": 1,
+        "explanation": "In depression, withdrawal and inactivity starve the person of positive reinforcement; rebuilding daily structure and doable activity works even during heavy cognitive exhaustion."
+      },
+      {
+        "q": "In which clinical context is an existential framework (or MCP) especially valuable alongside CBT?",
+        "options": [
+          "Rapidly resolving an isolated insect phobia",
+          "Distress rooted in real, inescapable limits — serious illness, bereavement, crises of meaning, and mortality",
+          "Treating a bacterial infection",
+          "Replacing pharmacotherapy during an acute manic episode"
+        ],
+        "correct": 1,
+        "explanation": "A real loss or terminal diagnosis cannot be \"disputed as a cognitive distortion\" — here values, acceptance, freedom of stance, and meaning-making take center stage."
+      }
+    ],
+    "reflection": {
+      "title": "Practical Exercise: Automatic Thought Record (ABCDE)",
+      "prompt": "Walk through one distressing situation using five steps: (A) Activating event/trigger (facts only, no judgments). (B) Automatic thought + belief rating (0–100%). (C) Emotion and intensity (0–100%). (D) Hypothesis test: evidence for, evidence against, balanced alternative thought. (E) Updated emotion intensity and one concrete behavioral step."
+    },
+    "clinicalCase": {
+      "scenario": "A 42-year-old man in remission following cancer surgery reports losing interest in work, skipping follow-up checkups, and cycling on the thought: \"Life has no meaning anymore because the cancer will come back and wipe everything out.\"",
+      "question": "How would you combine evidence-based CBT and existential (MCP) interventions?",
+      "answer": "<strong>Model Answer:</strong> (1) <em>CBT track:</em> target avoidance of checkups (negative reinforcement) and catastrophizing (\"recurrence probability = 100%\"); separate controllable actions (scheduled screening, sleep routine) from uncontrollable uncertainty; initiate small behavioral activation steps. (2) <em>Existential track (MCP):</em> validate the real anxiety of finitude without minimizing it; explore present sources of meaning (relationships, values, creative contribution, chosen stance toward uncertainty)."
+    },
+    "readings": [
+      {
+        "title": "Clinical CBT Protocol: Conceptualization, Restructuring, and Exposure",
+        "source": "NCBI Bookshelf / StatPearls NBK470241",
+        "readTime": "6 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470241/",
+        "content": "\n<h5>Core Principles and Session Structure</h5>\n<p>Cognitive Behavioral Therapy (CBT), founded by Aaron Beck and operationalized in Judith Beck's manuals, is <strong>structured, time-limited, present-focused, and collaborative</strong> (collaborative empiricism). Therapist and client act as co-investigators examining which interpretations and behavioral habits maintain distress and how to shift them.</p>\n<p>A standard session follows a predictable arc: brief mood and safety check → agenda setting → homework review → working through 1–2 core topics (cognitive and/or behavioral technique) → designing next week's experiment → feedback.</p>\n<h5>Cognitive Distortions and Socratic Questioning</h5>\n<p>In anxiety and depression, thinking narrows and tilts systematically. Common patterns include <em>catastrophizing</em>, <em>all-or-nothing thinking</em>, <em>mind reading</em>, <em>overgeneralization</em>, and <em>emotional reasoning</em> (\"I feel scared, therefore I must be in real danger\"). Instead of lecturing, the therapist uses Socratic questions:</p>\n<ul>\n  <li>\"What objective facts support this thought, and what facts contradict it?\"</li>\n  <li>\"What is the most likely outcome — not just the worst possible one?\"</li>\n  <li>\"If a close friend were in this exact situation, what would you tell them?\"</li>\n  <li>\"Does believing this thought help me right now, and what small action could test it in reality?\"</li>\n</ul>\n<h5>Indications Beyond Psychiatry</h5>\n<p>According to StatPearls reviews (NCBI Bookshelf), CBT carries strong evidence not only for depression, GAD, panic disorder, OCD, and PTSD, but also for <strong>chronic pain, insomnia (CBT-I), irritable bowel syndrome, fibromyalgia, and migraines</strong> — by reducing symptom catastrophizing and breaking avoidance loops.</p>\n<blockquote>Study summary based on the open peer-reviewed StatPearls overview: Cognitive Behavior Therapy (NCBI Bookshelf, NBK470241).</blockquote>\n"
+      },
+      {
+        "title": "Existential Givens and Meaning-Centered Psychotherapy (MCP)",
+        "source": "NCBI Bookshelf (StatPearls MCP) & Yalom (reference)",
+        "readTime": "5 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "content": "\n<h5>From Philosophy to Evidence-Based Clinical Care</h5>\n<p>Beyond disorders driven by miscalculated probability or avoidant conditioning, clinicians encounter <strong>existential distress</strong>: demoralization, loss of meaning during severe illness, confrontation with mortality, or collapse of a central social role. Irvin Yalom organized four \"ultimate concerns\" generating foundational anxiety:</p>\n<ul>\n  <li><strong>Death:</strong> tension between awareness of inevitable mortality and the drive to keep living.</li>\n  <li><strong>Freedom:</strong> absence of an external guaranteed script and full responsibility for one's choices.</li>\n  <li><strong>Existential isolation:</strong> the irreducible separateness of one's own consciousness from others, even inside the closest bond.</li>\n  <li><strong>Meaninglessness:</strong> the task of actively creating meaning in a world that hands out no pre-written manual.</li>\n</ul>\n<h5>Meaning-Centered Psychotherapy (MCP)</h5>\n<p>To make existential concepts testable and clinically reproducible, W. Breitbart and colleagues developed <strong>MCP</strong> — a brief structured protocol grounded in Viktor Frankl's logotherapy. It explores four sources of meaning: <em>historical</em> (legacy and personal narrative), <em>attitudinal</em> (chosen stance toward unchangeable limits), <em>creative</em> (work, responsibility, contribution), and <em>experiential</em> (beauty, love, humor, authentic presence).</p>\n<p>MCP demonstrably reduces hopelessness, depression, and existential suffering among oncology and palliative-care patients, and is also adapted to help prevent clinician burnout.</p>\n<blockquote>Conceptual digest based on open NCBI Bookshelf publications (StatPearls: Meaning-Centered Psychotherapy) and I. Yalom's four-givens framework.</blockquote>\n"
+      },
+      {
+        "title": "Common Factors in Psychotherapy and Comparative Modality Selection",
+        "source": "NCBI Bookshelf / evidence-based psychotherapy reviews",
+        "readTime": "4 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "content": "\n<h5>Why Different Schools Work: The Common Factors Model</h5>\n<p>Outcome research shows that alongside specific protocols (such as ERP for OCD or behavioral activation for depression), a massive share of therapeutic change flows from <strong>common factors</strong>:</p>\n<ul>\n  <li><strong>Therapeutic alliance:</strong> agreement on goals, agreement on tasks/methods, and emotional bond (trust, empathy, safety).</li>\n  <li><strong>Structure and a plausible rationale:</strong> a clear map explaining why the symptom persists and how concrete steps drive recovery.</li>\n  <li><strong>Realistic expectations and active client engagement:</strong> regularly testing new behaviors outside the therapy room.</li>\n</ul>\n<h5>Matching Modality to Clinical Task</h5>\n<p>Evidence-based practice never forces one tool onto every job: first-line options include <strong>CBT / ERP / CBT-I</strong> for panic, phobias, OCD, insomnia, and depression; <strong>DBT</strong> (Dialectical Behavior Therapy) for borderline patterns and chronic emotion dysregulation; <strong>existential therapy and MCP</strong> for profound grief and illness-related crises of meaning; and <strong>psychodynamic or schema therapy</strong> for entrenched relational patterns. Selection hinges on diagnosis, measurable goals, and informed patient preference.</p>\n<blockquote>Comparative study summary based on NCBI Bookshelf clinical reviews.</blockquote>\n"
+      },
+      {
+        "title": "Applied Workshop: Acute Emotion Regulation and Acceptance (DBT & ACT Skills)",
+        "source": "Evidence-based third-wave CBT protocols (Linehan's DBT & Hayes's ACT)",
+        "readTime": "7 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470241/",
+        "content": "\n<h5>When CBT Logic Won't Land in the Moment</h5>\n<p>At the peak of acute panic, rage, or despair (subjective distress 8–10/10), cortical reasoning goes partly offline. First you have to <strong>dial down the physiological storm (DBT)</strong> or <strong>stop wrestling with the thought itself (ACT)</strong> — only then do rational decisions become accessible.</p>\n<h5>DBT Tools (Dialectical Behavior Therapy) for Acute States</h5>\n<ul>\n  <li><strong>TIPP (emergency ANS reset):</strong>\n    <em>T — Temperature:</em> cold water on the face/cheekbones and eye area with a 20–30 second breath hold (the mammalian dive reflex rapidly slows heart rate; use caution with cardiac conditions).\n    <em>I — Intense exercise:</em> 3–10 minutes of brisk walking or squats to metabolize adrenaline.\n    <em>P — Paced breathing:</em> inhale 4 sec, exhale longer — 6–8 sec (engages parasympathetic braking).\n    <em>P — Paired muscle relaxation:</em> briefly tense a muscle group on the inhale, then release fully on the exhale.\n  </li>\n  <li><strong>STOP (pause before impulsive action):</strong> Stop (freeze) → Take a step back (breathe/create space) → Observe (what am I feeling and what's actually happening?) → Proceed mindfully (act from values, not impulse).</li>\n  <li><strong>Opposite Action:</strong> when an emotion doesn't fit the facts or its intensity harms your life, do the opposite of its urge (with harmless anxiety-driven avoidance, take one tiny step toward the cue; with depressive withdrawal, initiate one brief outing or contact).</li>\n</ul>\n<h5>ACT Tools (Acceptance and Commitment Therapy)</h5>\n<ul>\n  <li><strong>Cognitive defusion:</strong> shift a thought from \"literal fact\" to \"mental event.\" Instead of <em>\"I'm a failure\"</em> → <em>\"I notice my mind is generating the thought: 'I'm a failure.'\"</em></li>\n  <li><strong>Values vs. Goals:</strong> a goal can be ticked off (\"run 5 km\"); a value is a compass guiding direction every day (caring for health, honesty, intimacy).</li>\n</ul>\n<h5>Choosing the Right Tool for the Moment</h5>\n<table class=\"diff-table\">\n  <thead>\n    <tr><th>State</th><th>What to Reach For First</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Acute emotional surge (8–10/10), urge to explode or flee</td><td><strong>DBT:</strong> TIPP → STOP</td></tr>\n    <tr><td>Persistent distorted beliefs (catastrophizing, mind reading)</td><td><strong>CBT:</strong> ABCDE thought record &amp; behavioral experiment</td></tr>\n    <tr><td>Intrusive thoughts, unchangeable pain/loss, anxiety of uncertainty</td><td><strong>ACT / MCP:</strong> cognitive defusion, acceptance, values-guided action</td></tr>\n  </tbody>\n</table>\n<blockquote>Workshop on evidence-based third-wave CBT skills (supplementing StatPearls NBK470241).</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Automatic Thoughts",
+          "simple": "Lightning-fast captions your brain slaps onto reality before your rational mind even gets a turn.",
+          "humor": "(Your inner tabloid: all caps, zero chill, and practically allergic to fact-checking.)"
+        },
+        {
+          "term": "Core Belief (Schema)",
+          "simple": "An old foundational lens (\"I'm not good enough,\" \"the world isn't safe\") that tints every incoming headline.",
+          "humor": "(Put on green sunglasses in childhood, then spend adulthood genuinely stunned that the whole city looks swampy.)"
+        },
+        {
+          "term": "Behavioral Activation",
+          "simple": "The rule \"tiny action first, motivation second\" — instead of waiting forever on the couch for inspiration to strike.",
+          "humor": "(Energy usually shows up at minute six of the walk, rarely before you tie your shoes.)"
+        },
+        {
+          "term": "Cognitive Defusion (ACT)",
+          "simple": "Learning to look <em>at</em> a thought rather than <em>through</em> it — like a pop-up banner you don't actually have to tap.",
+          "humor": "(Your brain runs \"Panic FM\" 24/7; you don't have to smash the radio — just stop treating every commercial as breaking news.)"
+        },
+        {
+          "term": "TIPP (DBT)",
+          "simple": "A physiological reset button for an overheated nervous system (cold water, movement, long exhales, muscle release).",
+          "humor": "(Cool the engine down first — debate who missed the exit afterward.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Example 1: Cognitive Restructuring on an Ordinary Work Typo",
+          "text": "You spot a typo in a client email. Automatic thought: \"They think I'm incompetent and I'm going to get fired\" (belief 85%). Evidence check: 40 successful projects this year; when I spot colleagues' typos, I forget them in two seconds. Realistic thought: \"Annoying tiny typo; I'll fix it, and it doesn't erase my competence\" (anxiety drops from 85% to 20%)."
+        },
+        {
+          "title": "Example 2: Why We Separate CBT, DBT, and ACT",
+          "text": "If panic has your hands shaking, don't try arguing yourself down with syllogisms — hit <strong>DBT</strong> (splash cool water, exhale twice as long as you inhale). Once your pulse drops, examine the thought with <strong>CBT</strong>. And when the problem can't be solved right now (serious illness, uncertainty), lean on <strong>ACT</strong> and values: what meaningful thing can I do today, even while scared? <span class=\"aside-humor\">(Hammer, screwdriver, and duct tape each shine on a different job.)</span>"
+        }
+      ],
+      "footnotes": [
+        "Common Mix-Up #1: CBT is NOT \"think positive and smile — everything will be amazing!\" It is \"think realistically and test scary predictions with real-world experiments.\"",
+        "Common Mix-Up #2: The therapeutic alliance (trust, shared plan, feeling like a team) drives a huge share of outcomes — even the slickest protocol stalls if a client doesn't feel heard."
+      ]
+    },
+    "script": "[SCRIPT FOR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 4, ~4 MIN.]\n\nTopic: How evidence-based psychotherapy works — CBT and the existential dimension.\n\n[Intro — 0:00–0:40]\nModule 4 explores two powerful yet distinct psychotherapy tools: the cognitive-behavioral protocol and the existential approach.\n\n[Block 1. CBT Architecture — 0:40–2:00]\nAt CBT's core sit three layers of cognition: split-second automatic thoughts, conditional \"if–then\" rules, and deep core beliefs about self and world. CBT isn't positive thinking. It tests thoughts like scientific hypotheses via Socratic questioning and real behavioral experiments. For depression, the key lever is behavioral activation; for anxiety, graded exposure without avoidance.\n\n[Block 2. Limits of Logic and Existential Concerns — 2:00–3:15]\nYet not all suffering is a cognitive error. When someone faces serious illness, grief, or mortality, Irvin Yalom points to four ultimate givens: death, freedom, isolation, and meaninglessness. Modern medicine has operationalized those ideas into evidence-based Meaning-Centered Psychotherapy.\n\n[Block 3. Integration — 3:15–4:00]\nA mature clinician matches the tool to the task: dismantling dysfunctional behavioral loops with CBT while holding space for deep questions of value and meaning whenever reality cannot be rewritten."
+  },
+  {
+    "id": "m5",
+    "num": "Module 5",
+    "shortTitle": "Psychosexual Development & Physiology",
+    "title": "Psychosexual Development and the Physiology of Sexual Response",
+    "duration": "18–22 hours",
+    "languages": "EN / RU",
+    "goal": "Master modern sexual response physiology (comparing the Masters & Johnson linear model, Kaplan's triphasic model, and Basson's circular model), along with core principles of context-dependent sexuality and the Dual Control Model (SES/SIS).",
+    "sources": [
+      {
+        "title": "LibreTexts: Introduction to Human Sexuality (Goerling & Wolfe)",
+        "format": "Open-access online textbook (CC BY-NC-SA 4.0)",
+        "url": "https://socialsci.libretexts.org/Bookshelves/Gender_Studies/Introduction_to_Human_Sexuality_(Goerling_and_Wolfe)",
+        "note": "Also listed in the UMN Open Textbook Library: https://open.umn.edu/textbooks/1082 (replacement for Kon and Masters & Johnson)."
+      },
+      {
+        "title": "Masters, Johnson, Kolodny — Human Sexuality (1985)",
+        "format": "Internet Archive lending (copyrighted)",
+        "url": "https://archive.org/details/humansexuality00mast",
+        "note": "Reference guide: Parts 1–3 (history, anatomy, sexual response cycle)."
+      },
+      {
+        "title": "PubMed Central (PMC): Dual Control Model (Bancroft & Janssen)",
+        "format": "Open database of peer-reviewed articles",
+        "url": "https://pmc.ncbi.nlm.nih.gov/",
+        "note": "Scientific primary source behind Emily Nagoski's book: Bancroft & Janssen (2000, 2009); Janssen & Bancroft (2023)."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m5_1",
+        "text": "Goerling & Wolfe (LibreTexts) → Part I: Sexology, Anatomy & Sex Differentiation",
+        "detail": "Biological sex, sex differentiation, pelvic floor anatomy, and the clitoral complex."
+      },
+      {
+        "id": "m5_2",
+        "text": "Masters & Johnson → 4-Phase Linear Model (EPOR)",
+        "detail": "Excitement, Plateau, Orgasm, Resolution; refractory period."
+      },
+      {
+        "id": "m5_3",
+        "text": "Evolution of Models: Kaplan (DEOR) and Basson (Circular Model)",
+        "detail": "Distinction between spontaneous and responsive desire in long-term relationships."
+      },
+      {
+        "id": "m5_4",
+        "text": "Bancroft & Janssen → Dual Control Model (SES / SIS)",
+        "detail": "Individual sensitivity of the Sexual Excitation System (\"gas\") and Sexual Inhibition System (\"brake\")."
+      },
+      {
+        "id": "m5_5",
+        "text": "Psychosexual Development and Context",
+        "detail": "Sexual socialization and arousal non-concordance between genital and subjective arousal."
+      },
+      {
+        "id": "m5_6",
+        "text": "Applied Workshop: Trauma, Shame, and the Window of Tolerance",
+        "detail": "5–4–3–2–1 grounding, orienting, self-compassion, and FRIES consent."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. Evolution of Sexual Response Models",
+        "body": "No single universal trajectory captures every sexual response; clinicians rely on three historically successive models:",
+        "bullets": [
+          "<strong>Masters &amp; Johnson (1966, EPOR):</strong> Excitement → Plateau → Orgasm → Resolution. First mapped vasocongestion and myotonia as the core physiological mechanisms.",
+          "<strong>Helen Singer Kaplan (1974–1979):</strong> introduced a distinct <strong>Desire</strong> phase (Desire → Excitement → Orgasm), showing that impaired desire, erection, and orgasm involve different neurophysiological circuits.",
+          "<strong>Rosemary Basson (2000, circular model):</strong> particularly vital for long-term relationships — desire is frequently <em>responsive</em> (emerging only after suitable stimulation and emotional closeness begin), rather than solely spontaneous."
+        ]
+      },
+      {
+        "heading": "2. The Dual Control Model (SES / SIS, Bancroft & Janssen)",
+        "body": "Sexual response reflects a dynamic balance between two relatively independent central systems:",
+        "bullets": [
+          "<strong>SES (Sexual Excitation System — \"gas pedal\"):</strong> propensity to activate arousal in response to erotically relevant cues.",
+          "<strong>SIS (Sexual Inhibition System — \"brake pedal\"):</strong> propensity to suppress arousal when threat is perceived. Researchers distinguish <strong>SIS1</strong> (fear of performance failure, performance anxiety, perfectionism) and <strong>SIS2</strong> (threat of external consequences: pregnancy, STIs, moral/social norms, lack of safety).",
+          "<strong>Clinical takeaway:</strong> low arousal is often driven not by a \"weak gas pedal\" (low SES), but by a \"pressed brake\" (high SIS from stress, fatigue, or evaluative anxiety)."
+        ]
+      },
+      {
+        "heading": "3. Arousal Non-Concordance",
+        "body": "Subjective feelings of sexual arousal and objective genital response (blood flow, lubrication, erection) do not correlate one-to-one — this is a normal feature of autonomic regulation. Understanding it is essential for reducing anxiety and shame across all genders (especially under stress or after trauma)."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the key difference between responsive desire (Basson's model) and spontaneous desire?",
+        "options": [
+          "Responsive desire occurs only during hormone therapy",
+          "Responsive desire awakens in response to suitable stimulation already underway in a supportive context, and is completely normal — especially in long-term relationships",
+          "Responsive desire is classified as a disorder in ICD-11",
+          "It occurs only with high SIS2 scores"
+        ],
+        "correct": 1,
+        "explanation": "Many healthy couples mistakenly label absent spontaneous desire pathological, when responsive desire is a common, normal engine of sexual motivation."
+      },
+      {
+        "q": "How does SIS1 differ from SIS2 in Bancroft and Janssen's Dual Control Model?",
+        "options": [
+          "SIS1 governs testosterone, SIS2 governs estrogen",
+          "SIS1 reflects inhibition from fear of performance failure/evaluation, whereas SIS2 reflects inhibition from threat of external consequences (STIs, unwanted pregnancy, social risk)",
+          "SIS1 occurs only in men, SIS2 only in women",
+          "Both factors amplify excitation"
+        ],
+        "correct": 1,
+        "explanation": "Distinguishing SIS1 (performance anxiety / distraction) from SIS2 (threat of consequences) helps target the psychotherapeutic intervention precisely."
+      },
+      {
+        "q": "What practical conclusion follows from arousal non-concordance?",
+        "options": [
+          "A genital response always proves subjective desire or consent",
+          "Absence of lubrication or erection despite desire (or conversely, a genital reflex during stress) reflects an autonomic reflex and does not equal subjective experience",
+          "Testosterone levels always determine arousal linearly",
+          "Subjective arousal is controlled entirely by the cortex without ANS involvement"
+        ],
+        "correct": 1,
+        "explanation": "Genital vasocongestion can fire reflexively; therefore, neither \"lack of love\" nor \"consent\" can ever be inferred from a physiological marker alone."
+      }
+    ],
+    "reflection": {
+      "title": "Practical Exercise: Your Personal \"Gas\" (SES) and \"Brake\" (SIS) Map",
+      "prompt": "Build two columns: (1) Which contexts, bodily states, and safety cues most reliably activate your \"gas\" (SES)? (2) Which factors (stress, exhaustion, spectatoring, fear of consequences) press your \"brake\" (SIS1 and SIS2)? Identify 2 realistic environmental shifts that remove unnecessary braking instead of trying to \"force\" desire."
+    },
+    "clinicalCase": {
+      "scenario": "A couple, married 7 years. The 34-year-old woman worries she \"no longer wants sex out of the blue\" and feels \"broken.\" On inquiry, once intimacy begins with unhurried connection and touch without pressure, she quickly engages, enjoys it, and reaches orgasm.",
+      "question": "Does this meet criteria for a sexual dysfunction? Which models anchor your psychoeducation?",
+      "answer": "<strong>Model Answer:</strong> Under ICD-11 criteria, there is no desire disorder here — this is normal <em>responsive desire</em> (Basson's circular model), common in stable relationships. Her self-criticism (\"I'm broken\") elevates <em>SIS1</em> and triggers anxious self-monitoring. Intervention: normalize responsive desire, lift pressure to feel \"spontaneous,\" and plan supportive contexts with adequate warm-up and foreplay."
+    },
+    "readings": [
+      {
+        "title": "Anatomy, Neurophysiology of Arousal, and Sexual Response Models",
+        "source": "LibreTexts: Introduction to Human Sexuality (Goerling & Wolfe)",
+        "readTime": "6 min",
+        "url": "https://socialsci.libretexts.org/Bookshelves/Gender_Studies/Introduction_to_Human_Sexuality_(Goerling_and_Wolfe)",
+        "content": "\n<h5>Core Physiology: Vasocongestion and Myotonia</h5>\n<p>Regardless of sex, the physiological sexual response cycle relies on two universal processes: <strong>vasocongestion</strong> (increased arterial inflow paired with slowed venous outflow, driving penile erection, engorgement of the internal clitoral complex, and vaginal transudation/lubrication) and <strong>myotonia</strong> (progressive rise in muscle tension culminating in rhythmic pelvic floor contractions during orgasm).</p>\n<p>A cornerstone anatomical fact of modern sexology: the visible glans clitoris is only the tip of a large erectile organ whose crura and vestibular bulbs wrap around the vagina and urethra. Indirect stimulation and layered sensory input therefore play a central role in arousal and orgasm.</p>\n<h5>Comparing Three Response Cycle Models</h5>\n<ul>\n  <li><strong>Masters &amp; Johnson linear model (EPOR):</strong> maps bodily mechanics cleanly from baseline to resolution, yet assumes all healthy people move sequentially through identical stages.</li>\n  <li><strong>Helen Singer Kaplan's triphasic model (DEOR):</strong> demonstrated the clinical independence of the <em>desire</em> phase. A sexual difficulty may sit at the level of desire, vascular arousal, or orgasmic reflex — each calling for distinct interventions.</li>\n  <li><strong>Rosemary Basson's circular model:</strong> captures nonlinearity and context. Motivation to begin intimacy may not be \"sexual hunger\" (spontaneous desire), but seeking closeness, tenderness, or stress relief; when stimulation and setting feel safe and pleasurable, <em>arousal precedes desire</em> and awakens responsive desire.</li>\n</ul>\n<h5>Why a Trauma-Informed Lens Matters</h5>\n<p>The open textbook by Goerling &amp; Wolfe emphasizes that sexual health is inseparable from informed consent, bodily autonomy, and felt safety. Having control and the freedom to slow down or say \"stop\" at any point lowers defensive ANS activation and directly improves physiological response.</p>\n<blockquote>Study summary based on the open-access textbook Introduction to Human Sexuality (Goerling &amp; Wolfe, LibreTexts, CC BY-NC-SA 4.0).</blockquote>\n"
+      },
+      {
+        "title": "The Dual Control Model (SES/SIS) and Arousal Non-Concordance",
+        "source": "PubMed Central / Bancroft & Janssen reviews (2000, 2009, 2023)",
+        "readTime": "5 min",
+        "url": "https://pmc.ncbi.nlm.nih.gov/",
+        "content": "\n<h5>Excitation–Inhibition Balance as an Individual Trait</h5>\n<p>Formulated by John Bancroft and Erick Janssen and synthesized in their <em>Journal of Sex Research</em> reviews, the Dual Control Model holds that sexual behavior is governed by two relatively independent neural systems:</p>\n<ul>\n  <li><strong>SES (Sexual Excitation System — \"gas\"):</strong> sensitivity to internal (fantasies, hormones) and external erotic cues.</li>\n  <li><strong>SIS (Sexual Inhibition System — \"brake\"):</strong> an evolutionarily adaptive safety mechanism suppressing arousal whenever pursuing sex feels unsafe, ill-timed, or risky. Psychometric scales separate two inhibition subfactors: <strong>SIS1</strong> (fear of performance failure, evaluative anxiety, distractibility) and <strong>SIS2</strong> (fear of unwanted consequences: STIs, pregnancy, violating personal or social norms).</li>\n</ul>\n<p>These traits follow normal distributions across the population — people naturally vary in gas and brake sensitivity. Clinically, trouble most often arises at extreme imbalances: high SIS1 drives situational erectile dysfunction and orgasmic difficulty, while high SES combined with low SIS2 statistically elevates impulsive or risky sexual behavior.</p>\n<h5>Non-Concordance: Why Body and Mind Aren't Always Synchronized</h5>\n<p>Meta-analyses show that the correlation between subjective feelings of arousal and objective genital response falls far short of 1.0 (most prominently in women, though present across all genders). Genital vasocongestion is largely an automatic reflex to a <em>sexually relevant stimulus</em> — not a guaranteed marker of desire, pleasure, or consent. The reverse holds true too: heavy stress, sleep loss, or medications can blunt erection or lubrication even when emotional desire for a partner is completely intact.</p>\n<blockquote>Study digest based on peer-reviewed papers by Bancroft &amp; Janssen (2000, 2009) and Janssen &amp; Bancroft (2023), indexed in PubMed / PMC.</blockquote>\n"
+      },
+      {
+        "title": "Sex Differentiation, the Refractory Period, and Sexual Socialization",
+        "source": "LibreTexts: Introduction to Human Sexuality (Goerling & Wolfe)",
+        "readTime": "4 min",
+        "url": "https://socialsci.libretexts.org/Bookshelves/Gender_Studies/Introduction_to_Human_Sexuality_(Goerling_and_Wolfe)",
+        "content": "\n<h5>Multilevel Biological Sex Differentiation</h5>\n<p>Biological sex differentiation during embryogenesis and puberty unfolds across sequential layers: <strong>chromosomal sex</strong> (XX, XY, and rarer variations) → <strong>gonadal sex</strong> (testes driven by the SRY gene, or ovaries) → <strong>hormonal sex</strong> (relative androgen vs. estrogen/progesterone profiles) → <strong>anatomical (internal and external) sex</strong>. Variations at any step produce intersex traits, underscoring the true complexity of biological norms.</p>\n<h5>The Refractory Period in Resolution</h5>\n<p>In Masters &amp; Johnson's <em>Resolution</em> phase, vasocongestion subsides and muscle tone drops. Most men experience a <strong>refractory period</strong> after ejaculation — a physiological interval during which another erection and orgasm are temporarily inhibited (ranging from minutes in youth to hours or days with age; modern neurobiology views post-orgasmic prolactin release as one correlate/contributor alongside central neural and autonomic inhibitory mechanisms). Most women lack a pronounced physiological refractory period, permitting multiple orgasms when stimulation remains comfortable and clitoral hypersensitivity does not intervene.</p>\n<h5>Sexual Socialization</h5>\n<p>Beyond biology, sexual experience is shaped through <strong>sexual scripts</strong> (cultural, interpersonal, and intrapsychic levels — Gagnon &amp; Simon): notions of \"proper\" pacing, roles, shame, and consent absorbed from family, education, religion, and media. Recognizing learned scripts helps clinicians separate biological norm from socially manufactured anxiety.</p>\n<blockquote>Study summary based on the open textbook Introduction to Human Sexuality (Goerling &amp; Wolfe, LibreTexts).</blockquote>\n"
+      },
+      {
+        "title": "Applied Workshop: Trauma, Toxic Shame, and the \"Window of Tolerance\"",
+        "source": "Window of Tolerance model (D. Siegel) & trauma-informed principles",
+        "readTime": "6 min",
+        "url": "https://socialsci.libretexts.org/Bookshelves/Gender_Studies/Introduction_to_Human_Sexuality_(Goerling_and_Wolfe)",
+        "content": "\n<h5>The \"Window of Tolerance\" (Dan Siegel)</h5>\n<p>Every person has a zone of nervous-system arousal inside which they can think clearly, feel emotions, and stay grounded in reality — the <strong>Window of Tolerance</strong>. Chronic stress or trauma narrows this window, pushing people more readily into two extremes:</p>\n<ul>\n  <li><strong>Hyperarousal (sympathetic surge):</strong> panic, racing heart, rage, muscular armoring, insomnia, feeling threatened \"right now.\"</li>\n  <li><strong>Hypoarousal (defensive shutdown):</strong> numbness, freeze, brain fog, unreality (derealization/depersonalization), exhaustion, urge to \"disappear.\"</li>\n</ul>\n<h5>Practices for Returning to the Window of Tolerance</h5>\n<ul>\n  <li><strong>5–4–3–2–1 sensory grounding:</strong> name aloud or silently 5 things you see, 4 physical textures you feel (feet on floor, fabric), 3 sounds, 2 scents, 1 taste. This pulls attention out of flashbacks or catastrophic forecasts back into present physical space.</li>\n  <li><strong>Orienting:</strong> slowly turn your head, scan the corners of the room, notice doors and windows — letting subcortical circuits register that no physical threat is present right now.</li>\n  <li><strong>Dual awareness when triggered:</strong> \"Part of me remembers that old danger, and another part sees today's date, this room, and that I am an adult who is safe here.\"</li>\n</ul>\n<h5>Shame vs. Guilt and Self-Compassion (K. Neff)</h5>\n<p><strong>Adaptive guilt</strong> targets a <em>behavior</em> (\"I made a mistake — how do I repair it?\"). <strong>Toxic shame</strong> attacks <em>identity</em> (\"I am defective/broken\") and freezes change, especially around sexuality and intimacy. Evidence-based self-compassion has three parts: (1) mindful awareness of pain without minimizing or dramatizing, (2) common humanity (everyone stumbles and suffers), and (3) self-kindness in the tone you'd offer a close friend — which <em>increases</em> accountability and motivation to change rather than lowering it.</p>\n<h5>Informed Consent Principles (FRIES)</h5>\n<p>Healthy consent in intimacy must be: <strong>F</strong>reely given (zero pressure), <strong>R</strong>eversible (withdrawable at any time), <strong>I</strong>nformed, <strong>E</strong>nthusiastic, and <strong>S</strong>pecific (for this specific act, never \"by default\").</p>\n<blockquote>Workshop based on trauma-informed sections of LibreTexts (Introduction to Human Sexuality) and clinical regulation models for stress and trauma.</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Vasocongestion",
+          "simple": "Simply extra blood flowing into tissues (that's what creates erection, clitoral engorgement, and natural lubrication).",
+          "humor": "(Biological hydraulics — and like all hydraulics, it hates freezing temperatures, panic, and rushing.)"
+        },
+        {
+          "term": "Responsive Desire (Basson)",
+          "simple": "When desire doesn't strike randomly in the bakery line, but wakes up after warm, unhurried, safe touch has already started.",
+          "humor": "(Like appetite before a great dinner: you swore you weren't hungry, then the garlic bread hit the table — and suddenly you're all in.)"
+        },
+        {
+          "term": "SES and SIS (\"Gas\" and \"Brake\")",
+          "simple": "Two separate pedals steering sexual response: SES presses go on arousal; SIS (fear of failing or consequences) slams the brake.",
+          "humor": "(Flooring the gas while the parking brake is yanked sky-high won't get you moving faster — it just burns out the clutch.)"
+        },
+        {
+          "term": "Arousal Non-Concordance",
+          "simple": "The totally normal mismatch when what your body does and what your mind feels don't line up 100%.",
+          "humor": "(Like tearing up while chopping onions without being heartbroken: a reflex is not an emotion, and definitely not consent.)"
+        },
+        {
+          "term": "Window of Tolerance",
+          "simple": "Your comfortable arousal lane — not panicking (\"everything is on fire!\") and not shutting down (\"nobody's home\").",
+          "humor": "(Inside the window we can talk and learn; outside it, land the plane first and philosophize later.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Example 1: \"I Don't Want Sex Anymore — I Must Be Broken\"",
+          "text": "Together 6 years, both working full time, evening routine is dishes and a show. The spontaneous desire of month two faded — panic kicks in (\"has the spark died?\"). Yet on a laptop-free vacation beginning with an unhurried massage and zero expectations, desire suddenly strolls right back in. Nothing is \"broken\" — it's an exhausted context (high SIS) meeting completely normal responsive desire."
+        },
+        {
+          "title": "Example 2: Shame vs. Guilt in Plain English",
+          "text": "Guilt says: \"I snapped and spoke sharply — I need to apologize and repair.\" Shame screams: \"I'm a terrible, unfixable person!\" Shame adores sexuality and intimacy because it drives people to hide and stop talking. <span class=\"aside-humor\">(Unlike a healthy conscience, shame fixes nothing — it just kills the lights and bolts the door from the inside.)</span>"
+        }
+      ],
+      "footnotes": [
+        "Common Mix-Up #1: The visible external glans of the clitoris is only the tip of the iceberg; most of the erectile organ sits internally, wrapping closely alongside the vaginal walls.",
+        "Common Mix-Up #2: The male refractory period isn't purely \"a prolactin thing\" — it reflects an entire orchestra of central neural and autonomic inhibitory mechanisms."
+      ]
+    },
+    "script": "[SCRIPT FOR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 5, ~4 MIN.]\n\nTopic: Three models of sexual response and the \"gas–brake\" system.\n\n[Intro — 0:00–0:40]\nIn Module 5 we examine sexual physiology without the myths. Modern sexology's headline insight is simple: sexuality is not a linear light switch, but a context-sensitive regulation system.\n\n[Block 1. From EPOR to Basson — 0:40–1:55]\nMasters & Johnson mapped the bodily core — excitement, plateau, orgasm, and resolution. Helen Kaplan added a separate desire phase. And Rosemary Basson showed that for many people — especially in long-term relationships — desire runs responsively rather than spontaneously: it wakes up after a safe, pleasurable context has already begun.\n\n[Block 2. Dual Control: SES/SIS — 1:55–3:05]\nJohn Bancroft and Erick Janssen compare arousal to a car. The gas pedal is the Sexual Excitation System, SES. The brake pedal is the Sexual Inhibition System, SIS: fear of performance failure (SIS1) and threat of consequences (SIS2). When the car won't move, flooring the gas rarely helps — most of the time, you have to take your foot off the brake first.\n\n[Block 3. Non-Concordance — 3:05–4:00]\nFinally, genital response and subjective desire do not have to match one hundred percent. Knowing that law lifts an enormous weight of anxiety and self-blame — and sets up the clinical tour of dysfunctions in Module 6."
+  },
+  {
+    "id": "m6",
+    "num": "Module 6",
+    "shortTitle": "Dysfunctions & Sex Therapy",
+    "title": "Sexual Dysfunctions, Differential Diagnosis, and Sex Therapy",
+    "duration": "22–26 hours",
+    "languages": "EN / RU / UA",
+    "goal": "Master evidence-based differentiation between organic/medication-induced and psychogenic causes of sexual dysfunctions, operationalize the SES/SIS model in therapy, and learn the Sensate Focus protocol (I–II) alongside the foundational PLISSIT sex-therapy framework.",
+    "sources": [
+      {
+        "title": "NCBI Bookshelf / StatPearls: Erectile Dysfunction, PE, FSIAD, GPPPD",
+        "format": "Open peer-reviewed medical reference",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "note": "Medical diagnosis and pharmacology. Note: StatPearls often uses DSM-5 terminology (FSIAD, GPPPD); ICD-11 (Chapter 17) separates desire/arousal diagnoses and uses code HA20."
+      },
+      {
+        "title": "WHO: ICD-11 Browser (Conditions related to sexual health)",
+        "format": "Official WHO web reference",
+        "url": "https://icd.who.int/browse11",
+        "note": "Current diagnostic criteria for sexual dysfunctions (ICD-11 Chapter 17)."
+      },
+      {
+        "title": "Helen Singer Kaplan — The New Sex Therapy",
+        "format": "Internet Archive lending (copyrighted)",
+        "url": "https://archive.org/details/newsextherapyact00kapl",
+        "note": "Reference guide: Parts I–III (triphasic model, immediate vs. deeper causes, active protocols)."
+      },
+      {
+        "title": "Binik & Hall — Principles and Practice of Sex Therapy",
+        "format": "Limited Internet Archive lending (copyrighted)",
+        "url": "https://archive.org/details/principlespracti0000unse_k9z5",
+        "note": "Modern clinical reference encyclopedia for sex therapy (complements StatPearls and PMC Sensate Focus reviews)."
+      }
+    ],
+    "checklist": [
+      {
+        "id": "m6_1",
+        "text": "ICD-11 (Chapter 17) → Criteria for Sexual Dysfunctions",
+        "detail": "Duration, regularity, clinically significant distress, lifelong vs. acquired, and generalized vs. situational specifiers."
+      },
+      {
+        "id": "m6_2",
+        "text": "StatPearls (NCBI Bookshelf) → Organic and Medication-Induced Causes",
+        "detail": "Endothelial dysfunction, diabetes, hypogonadism, hyperprolactinemia, SSRIs, antihypertensives (beta-blockers)."
+      },
+      {
+        "id": "m6_3",
+        "text": "Psychogenic Differentiation and SES/SIS in Therapy",
+        "detail": "Performance anxiety (spectatoring), SIS1/SIS2, couple conflict, avoidance, trauma history."
+      },
+      {
+        "id": "m6_4",
+        "text": "Sensate Focus Protocol (Masters & Johnson; updated by Weiner & Avery-Clark)",
+        "detail": "Sensate Focus 1 (neutralizing anxiety, focusing on one's own sensations) → Sensate Focus 2 (mutual exchange and feedback)."
+      },
+      {
+        "id": "m6_5",
+        "text": "Behavioral Techniques for Specific Dysfunctions",
+        "detail": "Start–stop and squeeze (PE), graded desensitization and pelvic floor therapy (HA20/GPPPD [vaginismus]), PLISSIT model."
+      },
+      {
+        "id": "m6_6",
+        "text": "Applied Workshop: Talking to a Partner and Pre-Visit Doctor Checklist",
+        "detail": "Shame-free conversation scripts and a 5-point prep checklist for your medical appointment."
+      }
+    ],
+    "theory": [
+      {
+        "heading": "1. Differential Diagnosis: Organic, Medication-Induced, and Psychogenic Causes",
+        "body": "Every sexual complaint is evaluated within a <strong>biopsychosocial framework</strong>. Missing an organic or iatrogenic cause is a serious clinical error (for instance, erectile dysfunction frequently acts as an early sentinel marker of cardiovascular disease 3–5 years before cardiac events).",
+        "tableHtml": "\n              <table class=\"diff-table\">\n                <thead>\n                  <tr>\n                    <th>Criterion</th>\n                    <th>Primarily Organic / Medication-Induced</th>\n                    <th>Primarily Psychogenic</th>\n                  </tr>\n                </thead>\n                <tbody>\n                  <tr>\n                    <td><strong>Onset &amp; course</strong></td>\n                    <td>Usually gradual, progressive (or tightly timed to starting a new medication).</td>\n                    <td>Usually acute/situational, tied to stress, new partner, conflict, or anxiety.</td>\n                  </tr>\n                  <tr>\n                    <td><strong>Selectivity</strong></td>\n                    <td><em>Generalized</em>: appears across all settings, including masturbation.</td>\n                    <td><em>Situational</em>: intact with another partner, during masturbation, or outside stressful contexts.</td>\n                  </tr>\n                  <tr>\n                    <td><strong>Morning/nocturnal erections</strong></td>\n                    <td>Reduced or absent (diminished nocturnal penile tumescence in ED).</td>\n                    <td>Typically preserved — a key marker of intact vascular and neurogenic pathways.</td>\n                  </tr>\n                  <tr>\n                    <td><strong>Key risk factors</strong></td>\n                    <td>Diabetes mellitus, hypertension, atherosclerosis, smoking, obesity, hypogonadism, hyperprolactinemia, neuropathies, pelvic surgery.</td>\n                    <td>High SIS1 (evaluative anxiety, spectatoring), high SIS2, depression, trauma, unresolved couple conflict, avoidance.</td>\n                  </tr>\n                  <tr>\n                    <td><strong>Medication contribution</strong></td>\n                    <td><strong>SSRIs/SNRIs</strong> (reduced libido, delayed orgasm/anorgasmia), <strong>antiandrogens</strong>, <strong>beta-blockers / thiazides</strong> (ED), antipsychotics (prolactin), opioids.</td>\n                    <td>Secondary fear of repeating a drug-triggered glitch (mixed etiology).</td>\n                  </tr>\n                </tbody>\n              </table>\n            "
+      },
+      {
+        "heading": "2. The Dual Control Model (SES/SIS) in Clinical Practice",
+        "body": "When planning sex therapy, a dysfunction is formulated as an imbalance between excitation (SES) and inhibition (SIS):",
+        "bullets": [
+          "<strong>Erectile dysfunction with high performance anxiety:</strong> elevated <strong>SIS1</strong> + <em>spectatoring</em> (self-monitoring from the sidelines). Instead of sensory immersion, attention grades the body → sympathetic surge → loss of erection → reinforced fear.",
+          "<strong>Low desire/arousal:</strong> often pairs low stimulation (insufficient SES in routine contexts) with chronically elevated braking (stress, fatigue, pain, medications).",
+          "<strong>Impulsive/risky sexual behavior:</strong> high SES combined with low SIS2."
+        ]
+      },
+      {
+        "heading": "3. The Sensate Focus Protocol",
+        "body": "Developed by Masters &amp; Johnson and refined by L. Weiner and C. Avery-Clark as a <strong>mindfulness-based, non-demand touching practice</strong>. Its goal is removing outcome pressure (orgasm, penetration) and lowering SIS1.",
+        "bullets": [
+          "<strong>Sensate Focus 1 (non-genital phase):</strong> temporary moratorium on intercourse and touching breasts/genitals. Partners alternate as \"giver\" and \"receiver.\" The giver focuses <em>on their own tactile sensations</em> (temperature, texture, pressure) to interrupt partner-grading; the receiver offers feedback strictly for boundaries (\"comfortable / too firm / stop\").",
+          "<strong>Sensate Focus 2 (integrating genital touch):</strong> once anxiety subsides, breasts and genitals are gradually included, still without demanding arousal or orgasm.",
+          "<strong>Graded escalation:</strong> mutual touch, simulated containment, and gradual return to penetration only when comfort stays steady."
+        ]
+      },
+      {
+        "heading": "4. Additional Evidence-Based Sex Therapy Elements",
+        "body": "For initial counseling, the <strong>PLISSIT</strong> model provides clear structure (Permission — normalizing; Limited Information — psychoeducation; Specific Suggestions — targeted tools like Sensate Focus or start–stop; Intensive Therapy — deeper individual or couples therapy). For <em>Sexual pain-penetration disorder (ICD-11: HA20; DSM-5: GPPPD)</em>, a multidisciplinary approach is indicated: gynecologist/urologist, pelvic floor physical therapist, CBT, and graded desensitization."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A 51-year-old man with type 2 diabetes and hypertension reports erectile dysfunction worsening gradually over 2 years. Morning erections are gone, and difficulties persist during masturbation. What first clinical step is mandatory?",
+        "options": [
+          "Immediately schedule 12 sessions of psychodynamic childhood therapy",
+          "Refer for medical evaluation (vascular, cardiometabolic, and endocrine workup + medication audit), as the picture points to probable organic etiology",
+          "Diagnose purely psychogenic ED",
+          "Use the start–stop technique alone"
+        ],
+        "correct": 1,
+        "explanation": "Gradual onset, generalization (including masturbation), absent morning erections, and diabetes/hypertension are classic markers of organic involvement; ED also serves as an early predictor of cardiovascular risk."
+      },
+      {
+        "q": "What is the primary therapeutic target of Sensate Focus 1 (SF1)?",
+        "options": [
+          "Achieving orgasm as fast as possible",
+          "Removing goal pressure (penetration/orgasm) and lowering evaluative self-monitoring (SIS1 / spectatoring) through mindful attention to sensory input",
+          "Testing temperament compatibility during arguments",
+          "Increasing weekly frequency of intercourse"
+        ],
+        "correct": 1,
+        "explanation": "Temporarily lifting the \"performance demand\" interrupts the sympathetic self-grading loop and restores parasympathetic access to bodily sensation."
+      },
+      {
+        "q": "Which antidepressant class most commonly causes iatrogenic delayed orgasm and decreased sexual desire?",
+        "options": [
+          "PDE-5 inhibitors (sildenafil)",
+          "Selective serotonin reuptake inhibitors / SNRIs (SSRIs / SNRIs)",
+          "First-generation antihistamines exclusively",
+          "Vitamin D3"
+        ],
+        "correct": 1,
+        "explanation": "SSRIs/SNRIs increase serotonergic inhibition of sexual response — always check timing against medication start dates (any adjustment must be made with the prescribing psychiatrist)."
+      },
+      {
+        "q": "Which etiology is most common in everyday clinical practice after an initial one-off sexual glitch?",
+        "options": [
+          "Exclusively genetic defects",
+          "Mixed etiology: an initial organic, drug-related, or fatigue factor triggers secondary psychogenic SIS1 (fear of recurrence)",
+          "Always pure hormone excess",
+          "Solely adolescent sleep loss"
+        ],
+        "correct": 1,
+        "explanation": "Even when the first episode stemmed from fatigue, alcohol, or medication, anticipating another failure quickly locks in a self-sustaining psychogenic \"brake\" (SIS1)."
+      }
+    ],
+    "reflection": {
+      "title": "Practical Exercise: Factor Separation and Attentional Anchoring",
+      "prompt": "Recall any situation where you slipped into \"spectatoring\" (grading yourself from the sidelines instead of staying inside the moment — e.g., a presentation, exam, or intimacy). Note: (1) which thought pulled attention away, (2) which bodily signal you tried to force-control, and (3) one concrete sensory anchor (temperature, texture, breath rhythm) that brings attention back from your head into your body."
+    },
+    "clinicalCase": {
+      "scenario": "A healthy 33-year-old man on no regular medications presents with 4 months of losing erections during attempted penetration with a new partner. Morning erections are regular, and erections during masturbation are full. During sex he constantly checks \"am I firm enough?\" and dreads \"embarrassing himself,\" leading him to avoid initiating intimacy.",
+      "question": "Perform a differential diagnosis (organic vs. psychogenic), map the SES/SIS mechanism, and outline a stepped evidence-based intervention plan.",
+      "answer": "<strong>Model Answer:</strong> (1) <em>Differentiation:</em> regular morning erections, intact function during masturbation, young age, and situational onset point to <strong>primarily psychogenic (situational) ED</strong>. (A basic medical checkup remains reasonable if risk factors or doubts exist.) (2) <em>SES/SIS mechanism:</em> elevated <strong>SIS1</strong> (evaluative anxiety) and <em>spectatoring</em> → sympathetic surge suppresses parasympathetically mediated erection → avoidance reinforces the cycle (negative reinforcement). (3) <em>Plan (PLISSIT):</em> psychoeducation on anxiety, the ANS, and SES/SIS; cognitive work targeting perfectionism (\"sex = exam\"); stepped <strong>Sensate Focus 1 → 2</strong> with his partner, temporarily removing penetration demands and reintroducing penetration only after performance anxiety fades."
+    },
+    "readings": [
+      {
+        "title": "Clinical Screening of Dysfunctions: Medical, Medication, and Psychogenic Pathways",
+        "source": "NCBI Bookshelf (StatPearls) & ICD-11 (Chapter 17)",
+        "readTime": "6 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "content": "\n<h5>Key ICD-11 Diagnostic Criteria</h5>\n<p>ICD-11 places sexual dysfunctions in a dedicated chapter (Chapter 17 — <em>Conditions related to sexual health</em>), signaling a shift from a strictly psychiatric lens to an integrative biopsychosocial model. Diagnosis generally requires: (1) persistence and regularity (at least several months in ICD-11; roughly 6 months in DSM-5), (2) <strong>clinically significant distress</strong>, and (3) ruling out inadequate stimulation, severe relationship conflict, or normal age-related changes as the sole explanation.</p>\n<h5>Major Organic and Iatrogenic Factors</h5>\n<ul>\n  <li><strong>Male erectile dysfunction (ED):</strong> normal erection requires intact vascular endothelium (nitric oxide / cGMP pathway), innervation, endocrine status (testosterone), and psychological safety. Diabetes, hypertension, dyslipidemia, obesity, and smoking damage small penile arteries earlier than coronary arteries — making ED an early cardiovascular marker. Medications: beta-blockers, thiazide diuretics, antiandrogens, opioids, and certain antidepressants.</li>\n  <li><strong>Premature ejaculation (PE):</strong> distinguished into lifelong/primary (short IELT from first sexual experience, often involving serotonergic neurobiology) and acquired/secondary (sometimes linked to prostatitis, hyperthyroidism, or latent ED where a man rushes before losing erection).</li>\n  <li><strong>Low desire and arousal difficulties (separated in ICD-11 as <em>Hypoactive sexual desire dysfunction</em> and <em>Female sexual arousal dysfunction</em>; combined in DSM-5 as <em>FSIAD</em>):</strong> frequently tied to the menopausal transition (falling estrogens and androgens), hypothyroidism, hyperprolactinemia, postpartum exhaustion, and <strong>SSRIs/SNRIs</strong>, which dose-dependently dampen desire and delay orgasm.</li>\n  <li><strong>Sexual pain / penetration difficulty (<strong>ICD-11: Sexual pain-penetration disorder, code HA20</strong>; <strong>DSM-5 equivalent: GPPPD</strong>):</strong> requires ruling out infection, endometriosis, vulvar dermatoses, atrophic vaginitis, and pelvic floor hypertonicity. Standalone talk therapy without a gynecologist or pelvic floor physical therapist is often insufficient.</li>\n</ul>\n<h5>When Mixed Etiology Dominates</h5>\n<p>In real-world clinics, \"purely organic\" and \"purely psychogenic\" cases are rarer than mixed presentations. For instance, someone starts an SSRI and experiences delayed orgasm or softer erections for the first time. Even after physiological adaptation or a medication adjustment, the newly learned fear of failure (<em>SIS1</em>) can keep the symptom running on its own.</p>\n<blockquote>Study summary based on StatPearls (NCBI Bookshelf: Erectile Dysfunction, Premature Ejaculation, FSIAD, GPPPD) and ICD-11.</blockquote>\n"
+      },
+      {
+        "title": "Sensate Focus and the PLISSIT Model: A Step-by-Step Sex Therapy Protocol",
+        "source": "Weiner & Avery-Clark (2014, 2019 — PubMed) & Kaplan (reference)",
+        "readTime": "6 min",
+        "url": "https://archive.org/details/newsextherapyact00kapl",
+        "content": "\n<h5>Reframing Sensate Focus as Mindfulness Practice</h5>\n<p>Originally introduced by Masters &amp; Johnson, <strong>Sensate Focus</strong> was systematically refined by Linda Weiner and Constance Avery-Clark (2014, 2017, 2019). The #1 clinical mistake is treating SF as \"slow foreplay\" or an attempt to \"get turned on.\" In truth, it is <em>mindful sensory exposure</em> built to break the habit of self-grading (<em>spectatoring</em>) and dial down performance anxiety (<em>SIS1</em>).</p>\n<h5>Step-by-Step Structure</h5>\n<ol>\n  <li><strong>Ground-rule agreement:</strong> temporary moratorium on intercourse (typically 2–4 weeks depending on progress). Drop all demands for erection, lubrication, or orgasm. Schedule calm, alcohol-free sessions without rushing (15–20 minutes per partner).</li>\n  <li><strong>Sensate Focus 1 (SF1 — neutralizing anxiety, self-focused sensation):</strong> touch initially covers the whole body <em>excluding breasts and genitals</em> (added gently in later SF1 steps under the same non-demand rule). The \"giver\" focuses <strong>strictly on sensations in their own palms and fingertips</strong>: warmth, coolness, smoothness, roughness, firmness. Whenever thoughts wander (\"does she like this?\", \"am I getting hard?\"), gently escort attention back to temperature and texture. The \"receiver\" owes no reaction — their sole job is noticing sensations silently and saying \"stop / softer / different\" only if discomfort arises.</li>\n  <li><strong>Sensate Focus 2 (SF2 — mutual exchange and feedback):</strong> once performance anxiety subsides, focus widens from neutral self-observation to active communication about preferences (pace, pressure, pleasure) and a safe return to full intimacy.</li>\n  <li><strong>Gradual containment and return to penetration:</strong> progress to mutual touch, quiet genital contact without immediate thrusting, and only then a stepwise return to penetration — staying anchored in bodily sensation with full permission to step back at any point.</li>\n</ol>\n<h5>Levels of Intervention in the PLISSIT Model (Jack Annon)</h5>\n<ul>\n  <li><strong>P — Permission:</strong> validating the normality of feelings, fantasies, and pacing.</li>\n  <li><strong>LI — Limited Information:</strong> dispelling myths (e.g., spontaneous desire, non-concordance, ANS effects).</li>\n  <li><strong>SS — Specific Suggestions:</strong> Sensate Focus, start–stop / squeeze for PE, lubricants, breathwork, and pelvic floor relaxation.</li>\n  <li><strong>IT — Intensive Therapy:</strong> addressing deep trauma, depression, chronic couple conflict, or psychiatric comorbidity.</li>\n</ul>\n<blockquote>Conceptual digest based on Weiner &amp; Avery-Clark (PubMed / Current Sexual Health Reports, 2019), the PLISSIT model, and H. S. Kaplan's classic manual (The New Sex Therapy).</blockquote>\n"
+      },
+      {
+        "title": "Techniques for PE (Start–Stop / Squeeze) and Treating GPPPD (Vaginismus & Dyspareunia)",
+        "source": "NCBI Bookshelf (StatPearls: PE & GPPPD) & Binik & Hall (reference)",
+        "readTime": "4 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "content": "\n<h5>Behavioral Protocols for Premature Ejaculation (PE)</h5>\n<p>After secondary causes are ruled out (prostatitis, hyperthyroidism, comorbid ED), evidence-based behavioral tools train recognition of the <em>point of ejaculatory inevitability</em> while calming sympathetic escalation:</p>\n<ul>\n  <li><strong>Start–stop technique (Semans / Kaplan):</strong> pause stimulation near subjective arousal 7–8/10 (before the point of no return); once arousal subsides, repeat the cycle 3–4 times solo first, then with a partner.</li>\n  <li><strong>Squeeze technique (Masters &amp; Johnson):</strong> as orgasm approaches, the man or partner applies firm, steady pressure below the glans for 10–20 seconds, reflexively dampening the ejaculatory urge.</li>\n  <li>When clinically indicated, physicians may add topical anesthetics, pharmacotherapy (SSRIs/dapoxetine), and psychoeducation on realistic IELT norms.</li>\n</ul>\n<h5>Sexual Pain-Penetration Disorder (ICD-11: HA20 / DSM-5: GPPPD — Vaginismus &amp; Dyspareunia)</h5>\n<p>Modern classifications unify <em>dyspareunia</em> (pain during penetration) and <em>vaginismus</em> (involuntary spasm of the outer third of the vaginal musculature hindering or preventing penetration) into a single category: <strong>ICD-11</strong> labels it <em>Sexual pain-penetration disorder (HA20)</em>, and <strong>DSM-5</strong> calls it <em>GPPPD</em>. Persistent pain locks in a classic fear cycle: expecting pain → protective pelvic floor guarding and lower lubrication → sharper pain → avoidance.</p>\n<p>Evidence-based care is <strong>multidisciplinary</strong>: (1) gynecological exclusion of organic pathology, (2) pelvic floor physical therapy (training <em>down-regulation/relaxation</em>, not merely tightening), (3) <strong>graded desensitization</strong> (stepwise use of dilators fully under the patient's control, pain-free), and (4) CBT/sex therapy targeting pain catastrophizing and anticipatory anxiety.</p>\n<blockquote>Study summary based on StatPearls (NCBI Bookshelf: Premature Ejaculation; Genitopelvic Pain-Penetration Disorder) and modern clinical sex-therapy protocols.</blockquote>\n"
+      },
+      {
+        "title": "Applied Workshop: Talking to a Partner Without Shame & Pre-Visit Doctor Checklist",
+        "source": "PLISSIT clinical recommendations & biopsychosocial visit prep",
+        "readTime": "6 min",
+        "url": "https://www.ncbi.nlm.nih.gov/books/",
+        "content": "\n<h5>How to Start a Tough Conversation About Sex (Not in Bed, Not After a Glitch)</h5>\n<p>The #1 mistake is talking about a problem right when it happens, when both people feel exposed and <strong>SIS1</strong> is blazing. Choose a calm, neutral daytime moment — clothed, zero blame:</p>\n<ul>\n  <li><em>Lowering anxiety — teammates instead of exam room:</em> \"You mean a lot to me and I love being close with you. I've noticed I've been getting tense and putting pressure on myself lately. I'd love for us to calmly look at what takes the pressure off — no rush, no blame.\"</li>\n  <li><em>Proposing a temporary Sensate Focus pause:</em> \"For a couple of weeks, let's drop the goal of 'finishing' and stick to enjoyable touch and closeness so things feel light again instead of performance-focused.\"</li>\n  <li><em>Talking through desire discrepancy:</em> discuss <strong>context conditions</strong>, not \"who's right or wrong\": \"What helps you shift out of work mode and feel safe?\" and \"What kinds of closeness feel good when one of us has energy for sex and the other only has energy to cuddle?\"</li>\n</ul>\n<h5>5-Point Prep Checklist Before Seeing a Urologist / Gynecologist / Psychiatrist</h5>\n<p>Jot down 5 points before your visit — it saves time and dramatically sharpens diagnostic accuracy:</p>\n<ol>\n  <li><strong>Timeline:</strong> did the difficulty start gradually or abruptly, and is it constant (every setting, including masturbation) or situational?</li>\n  <li><strong>Physiological markers:</strong> are morning/nocturnal erections intact (for men); is there dryness, burning, or pain rated 0–10, and exactly where is it felt (for women)?</li>\n  <li><strong>Full list of meds and supplements:</strong> especially antidepressants (SSRIs/SNRIs), blood pressure meds (beta-blockers, diuretics), hormonal contraceptives, antipsychotics, opioids, fitness supplements, alcohol, and nicotine.</li>\n  <li><strong>Chronic conditions and labs:</strong> blood pressure, glucose/HbA1c, lipid panel, TSH (thyroid), prolactin, total/free testosterone (drawn strictly fasting in the morning when hypogonadism is suspected — not \"just in case\").</li>\n  <li><strong>Distress level and goal:</strong> \"What specifically do I want to change, and which side effects or trade-offs are dealbreakers for me?\"</li>\n</ol>\n<p><em>Important:</em> never stop or change the dose of prescribed antidepressants or cardiac medications on your own — when sexual side effects occur, your doctor can discuss dose adjustments, switching agents, add-on options, or timing strategies.</p>\n<blockquote>Practical handout grounded in the PLISSIT model and clinical history-taking algorithms (NCBI Bookshelf / StatPearls).</blockquote>\n"
+      }
+    ],
+    "plainGuide": {
+      "glossary": [
+        {
+          "term": "Spectatoring",
+          "simple": "When you mentally exit your body mid-intimacy, pull up a judge's chair, and grade your own \"technique\" and \"firmness\" in real time.",
+          "humor": "(An unpaid Olympic referee inside your bedroom — zero salary, yet reliably ruins the entire broadcast.)"
+        },
+        {
+          "term": "Sensate Focus (SF1 → SF2)",
+          "simple": "A practice where you temporarily drop the \"finish line\" and simply notice warmth, pressure, and skin texture — giving anxiety nowhere to stand.",
+          "humor": "(Basically reprogramming a \"final exam\" back into a walk with no stopwatch.)"
+        },
+        {
+          "term": "PLISSIT Model",
+          "simple": "Four steps of help: (1) reassure you're normal, (2) share accurate facts, (3) offer a specific tool, (4) deeper therapy if needed.",
+          "humor": "(A good clinician doesn't wheel out major soul surgery when all someone needed was lube and one honest conversation.)"
+        },
+        {
+          "term": "Lifelong vs. Acquired Dysfunction",
+          "simple": "Lifelong (primary) has been present since your very first experience; acquired (secondary) showed up later after normal functioning — which almost always drops a huge clue!",
+          "humor": "(If a car ran smoothly for 10 years and stalled right after a fill-up, inspect the new gas before blaming the factory blueprints.)"
+        },
+        {
+          "term": "HA20 (ICD-11) vs. GPPPD (DSM-5)",
+          "simple": "Two official names for the same cluster: pain, spasm, or intense fear of pain with penetration (combining older terms \"vaginismus\" and \"dyspareunia\").",
+          "humor": "(Clinicians on opposite sides of the Atlantic love minting fresh acronyms — what actually matters is the triangle of muscle tension, pain, and anticipatory fear.)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Example 1: Why \"Just Relax and Stop Thinking About It\" Backfires",
+          "text": "Try spending the next 30 seconds <em>not thinking about a pink elephant</em>. Erection and orgasm behave the exact same way: barking \"get aroused right now, deliver results!\" slams SIS1 and the sympathetic nervous system on — and the body shuts down. Sensate Focus 1 doesn't ban \"trying\"; it bans <strong>chasing an outcome</strong>, parking attention straight in your fingertips (warm, smooth, soft)."
+        },
+        {
+          "title": "Example 2: A 30-Second Home Check — Medical vs. Psychological Clue",
+          "text": "A quick rule of thumb (never replaces a doctor!): if the issue crept up gradually, shows up everywhere (even solo), morning erections vanished, or diabetes/hypertension/new meds are in play — <strong>first stop: a physician</strong> (urologist, gynecologist, endocrinologist, psychiatrist). If everything works fine in one context and cuts out under fear and self-monitoring in another — your main lever is almost certainly psychogenic (SIS1)."
+        }
+      ],
+      "footnotes": [
+        "Common Mix-Up #1: ICD-11 splits low desire and arousal into separate diagnoses, whereas DSM-5 merges them for women into FSIAD. When comparing papers across countries, always check which manual the author is using.",
+        "Common Mix-Up #2: Never quit a prescribed antidepressant or blood pressure drug on your own to rescue your libido — physicians almost always have safe ways to adjust the regimen without derailing your primary treatment."
+      ]
+    },
+    "script": "[SCRIPT FOR NOTEBOOKLM / AUDIO & VIDEO OVERVIEW — MODULE 6, ~4.5 MIN.]\n\nTopic: Sexual dysfunctions — sorting out causes and the sex-therapy algorithm.\n\n[Intro — 0:00–0:40]\nIn our sixth and final module, we pull everything together: how to tell biological or medication-induced causes from psychological ones, and how one of sex therapy's best-supported protocols — Sensate Focus — actually works.\n\n[Block 1. Organic, Medication, or Psychogenic? — 0:40–1:55]\nSafety rule number one is biopsychosocial differentiation. Gradual onset, generalization (even during masturbation), loss of morning erections, and diabetes, hypertension, or smoking point to organic factors — erectile dysfunction can even flag cardiovascular risk years early. Always audit medications, especially SSRIs and beta-blockers. If difficulties are situational and morning erections stay intact, psychogenic factors move to center stage.\n\n[Block 2. The Spectatoring and SIS1 Trap — 1:55–3:05]\nIn the psychogenic cycle, high SIS1 — evaluative anxiety — drives the bus. The person turns into a critic grading their own body from the sidelines. That triggers a sympathetic defense surge, literally blocking arousal and reinforcing dread for next time.\n\n[Block 3. Sensate Focus — 3:05–4:30]\nThe classic way out is Masters & Johnson's Sensate Focus in Weiner and Avery-Clark's modern mindfulness formulation. Stage one temporarily takes penetration and genital touch off the table: partners alternate offering non-demand touch while focusing strictly on their own tactile sensations — temperature, texture, pressure. Once the pressure to \"perform\" drops, the brake lifts, and stage two gradually reintroduces genital touch and full intimacy. It is physiology, cognitive science, and mindfulness working hand in hand."
+  }
+]
