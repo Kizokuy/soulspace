@@ -1872,6 +1872,131 @@
       body, body.dark { background-attachment: scroll; }
       .ss-stag { width: 38px; height: 38px; border-radius: 11px; }
     }
+    /* === Warm Words Sanctuary (Support) === */
+    .drawer-support-card {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid rgba(184, 135, 44, 0.34);
+      background: rgba(184, 135, 44, 0.14);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    body.dark .drawer-support-card {
+      background: rgba(223, 176, 87, 0.14);
+      border-color: rgba(223, 176, 87, 0.34);
+      color: #f0ca7d;
+    }
+    .drawer-support-card span.sub { font-size: 0.73rem; font-weight: 500; opacity: 0.85; display: block; color: var(--text-muted); }
+    .warm-mood-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 14px;
+    }
+    .warm-mood-pill {
+      border: 1px solid var(--border);
+      background: var(--surface-solid);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 650;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+    }
+    .warm-mood-pill:hover { border-color: var(--accent); }
+    .warm-mood-pill.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .warm-mood-pill.crisis-pill.active {
+      background: var(--err-soft);
+      border-color: var(--err);
+      color: var(--err);
+    }
+    .warm-card-stage {
+      min-height: 196px;
+      border-radius: 20px;
+      padding: 26px 24px;
+      background:
+        url("./grain_soft.png?v=334"),
+        radial-gradient(ellipse 68% 92% at 12% 0%, rgba(184, 135, 44, 0.18), transparent 62%),
+        radial-gradient(ellipse 64% 88% at 92% 100%, rgba(56, 118, 82, 0.18), transparent 62%),
+        var(--surface-solid);
+      background-size: 165px 165px, auto, auto, auto;
+      border: 1px solid rgba(184, 135, 44, 0.24);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 12px;
+      text-align: center;
+    }
+    .warm-quote {
+      font-size: 1.12rem;
+      line-height: 1.62;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0;
+    }
+    .warm-prompt {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-style: italic;
+      margin: 0;
+    }
+    .warm-stream {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 360px;
+      overflow-y: auto;
+      padding: 12px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      -webkit-overflow-scrolling: touch;
+    }
+    .warm-bubble {
+      max-width: 90%;
+      padding: 12px 15px;
+      border-radius: 16px 16px 16px 4px;
+      background: var(--surface-solid);
+      border: 1px solid rgba(46, 108, 76, 0.18);
+      font-size: 0.92rem;
+      line-height: 1.56;
+      animation: fadeSlide 0.22s ease;
+    }
+    .warm-bubble.ask {
+      align-self: flex-end;
+      border-radius: 16px 16px 4px 16px;
+      background: rgba(184, 135, 44, 0.14);
+      border-color: rgba(184, 135, 44, 0.28);
+      font-size: 0.84rem;
+      font-style: italic;
+      color: var(--text-muted);
+    }
+    .warm-fav-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      background: var(--surface-alt);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.9rem;
+      line-height: 1.52;
+    }
   </style>
 </head>
 <body>
@@ -1929,6 +2054,13 @@
           <span style="display:flex;align-items:center;gap:9px;text-align:left;">
             <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
             <span><strong id="drawerPlaybookTitle">Самопомощь</strong><span class="sub">23 протокола · ЧС · дыхание · ABCDE</span></span>
+          </span>
+          <span>→</span>
+        </button>
+        <button class="drawer-support-card" type="button" data-dgo="support">
+          <span style="display:flex;align-items:center;gap:9px;text-align:left;">
+            <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.3l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+            <span><strong id="drawerSupportTitle">Опора</strong><span class="sub" id="drawerSupportSub">Тёплые слова · тихий поток · без ИИ</span></span>
           </span>
           <span>→</span>
         </button>
@@ -3738,6 +3870,7 @@
         <button type="button" class="nav-item ${state.view === "glossary" ? "active" : ""}" data-go="glossary"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>${t("glossaryFull")}</span></button>
         <button type="button" class="nav-item ${state.view === "library" ? "active" : ""}" data-go="library"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>${t("libraryFull")}</span></button>
         <button type="button" class="nav-item ${state.view === "playbook" ? "active" : ""}" data-go="playbook"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>${playbookLabel()}</span></button>
+        <button type="button" class="nav-item ${state.view === "support" ? "active" : ""}" data-go="support"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.3l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span>${supportLabel()}</span></button>
         <button type="button" class="nav-item ${state.view === "about" ? "active" : ""}" data-go="about"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg><span>${t("aboutFull")}</span></button>
         <div class="sidebar-label" style="margin-top:8px;">${t("modsLabel")}</div>
         ${MODULES.map((m, idx) => {
@@ -5636,7 +5769,7 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.4.3)",
+        aboutLogSum: "История изменений (v3.5.0)",
         aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)"
       },
       uk: {
@@ -5724,7 +5857,7 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.4.3)",
+        aboutLogSum: "Історія змін (v3.5.0)",
         aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)"
       },
       en: {
@@ -5812,7 +5945,7 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.4.3)",
+        aboutLogSum: "Changelog (v3.5.0)",
         aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)"
       },
       ko: {
@@ -5900,7 +6033,7 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.4.3)",
+        aboutLogSum: "변경 이력 (v3.5.0)",
         aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)"
       },
       fr: {
@@ -5988,7 +6121,7 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.4.3)",
+        aboutLogSum: "Historique des versions (v3.5.0)",
         aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)"
       }
     };
@@ -6287,12 +6420,430 @@
       }));
     }
 
+
+    const supportLabel = () => ({ ru: "Опора", uk: "Опора", en: "Comfort", ko: "위로", fr: "Réconfort" }[state.lang] || "Опора");
+    const WARM_DATA = {
+      ru: {
+        title: "Опора — тёплые слова",
+        sub: "Тихое офлайн-пространство без ИИ и без токсичного позитива. Честная поддержка и самосострадание (Neff · DBT · ACT) — локально и приватно.",
+        drawerSub: "Тёплые слова · тихий поток · без ИИ",
+        modeCards: "Карточки",
+        modeStream: "Тихий поток",
+        modeFavs: "Избранное",
+        nextBtn: "Ещё одно слово",
+        saveBtn: "В избранное",
+        savedBtn: "Сохранено",
+        dropBtn: "Добавить слово",
+        emptyFavs: "Здесь будут слова, которые вам откликнулись. Нажмите «В избранное» на любой карточке.",
+        streamHint: "Выберите состояние выше — в поток мягко придёт тёплая фраза и один тихий вопрос для себя. Это готовые бережные тексты, без сервера и ИИ.",
+        crisisNote: "Если сейчас есть реальная угроза жизни — сначала перейдите в безопасное место и свяжитесь с экстренными службами (103 / 112 или локальный номер).",
+        cats: {
+          pain: { label: "Когда больно", prompt: "Какое одно маленькое тепло ты можешь дать себе прямо сейчас (плед, вода, тишина)?", items: [
+            "Я знаю, сейчас правда больно. Ты не обязан(а) справляться идеально — достаточно просто прожить этот вечер.",
+            "То, что тебе тяжело, не делает тебя слабым человеком. Это значит, что тебе было по-настоящему важно.",
+            "Эта боль сейчас огромная, но она не навсегда. Позволь себе просто дышать рядом с ней, не воюя.",
+            "Иногда самый смелый шаг дня — лечь пораньше, выпить воды и не требовать от себя подвигов.",
+            "Ты живой человек, а не машина для продуктивности. Плакать, злиться и уставать — абсолютно нормально."
+          ]},
+          anxious: { label: "Когда тревожно", prompt: "Назови 3 спокойных предмета вокруг — ты здесь, в этой минуте.", items: [
+            "Сердце бьётся быстрее, потому что тело хочет тебя защитить. Поблагодари его и сделай один длинный выдох.",
+            "Мысль «всё рухнет» — это просто шум тревоги, а не прогноз. Не обязательно верить каждому сценарию в голове.",
+            "Тебе не нужно решать всю следующую неделю сегодня. Достаточно одного простого шага на ближайшие 10 минут.",
+            "Тревога всегда поднимается волной и всегда спадает. Твоя задача — не остановить океан, а спокойно дождаться спада.",
+            "Прямо сейчас в этой секунде ничего непоправимого не происходит. Ты справлялся раньше — справишься и сейчас."
+          ]},
+          shame: { label: "Самокритика / стыд", prompt: "Что бы ты мягко сказал(а) близкому другу на своём месте?", items: [
+            "Ошибка не перечёркивает твою ценность. Ты больше, чем один неудачный день или сказанная сгоряча фраза.",
+            "Стыд шепчет «ты плохой», а реальность говорит: «ты сделал(а) что смог(ла) с теми силами, которые тогда были».",
+            "Самобичевание не исправляет прошлое — оно лишь забирает силы на завтра. Попробуй поговорить с собой чуть мягче.",
+            "Даже если сегодня вышло некрасиво, ты имеешь право на второй шаг и бережное отношение к себе.",
+            "Идеальных людей не бывает. Уметь признать слабость и остаться на своей стороне — настоящая зрелость."
+          ]},
+          tired: { label: "Когда нет сил", prompt: "Что из дел можно честно отложить до завтра без чувства вины?", items: [
+            "Усталость — не лень и не поломка. Это честный сигнал, что твоя батарейка почти пуста.",
+            "Сегодня достаточно 20% ресурса. Почистить зубы и поесть — уже полноценная победа в тяжёлый день.",
+            "Ты имеешь право ничего не доказывать и просто побыть в тишине, не зарабатывая право на отдых.",
+            "Силы не возвращаются через пинки — они возвращаются через сон, тепло, еду и снятие лишних требований.",
+            "Можно замедлиться. Мир не развалится, если ты поставишь паузу на один вечер."
+          ]},
+          lonely: { label: "Когда одиноко", prompt: "Кому можно написать короткое «привет» или просто побыть рядом с собой?", items: [
+            "Чувствовать одиночество тяжело — даже когда вокруг люди. Это не значит, что с тобой что-то не так.",
+            "Твоя потребность в тепле и контакте абсолютно здорова. Ты достоин(на) места, где тебя слышат без условий.",
+            "Прямо сейчас в мире тысячи людей проживают похожее чувство — ты не один(одна) в этом опыте.",
+            "Маленький шаг к связи считается: сообщение старому знакомому, тёплый разговор с бариста, объятие.",
+            "Даже в тихие вечера ты сам(а) можешь стать для себя самой надёжной и доброй компанией."
+          ]},
+          crisis: { label: "В кризисе / ЧС", prompt: "Ты сейчас в максимально защищённом месте? Какой один следующий шаг?", items: [
+            "Сначала безопасность, вода и укрытие — всё остальное подождёт. Страх в опасности делает тебя внимательным и живым.",
+            "Тебе не нужно быть бесстрашным героем. Достаточно держаться рядом с опорой и делать по одному короткому действию.",
+            "Если накрывает оцепенение — сожми твёрдый предмет, почувствуй стопы на полу и выдохни чуть длиннее обычного.",
+            "Ты не обязан(а) нести чужую тревогу и новости на своих плечах каждую секунду. Беречь свои силы сейчас — тоже помощь.",
+            "Даже самая длинная и тёмная ночь заканчивается. Пока достаточно дотянуться до следующего спокойного часа."
+          ]}
+        }
+      },
+      uk: {
+        title: "Опора — теплі слова",
+        sub: "Тихий офлайн-простір без ШІ й без токсичного позитиву. Чесна підтримка та самоспівчуття (Neff · DBT · ACT) — локально й приватно.",
+        drawerSub: "Теплі слова · тихий потік · без ШІ",
+        modeCards: "Картки",
+        modeStream: "Тихий потік",
+        modeFavs: "Обране",
+        nextBtn: "Ще одне слово",
+        saveBtn: "В обране",
+        savedBtn: "Збережено",
+        dropBtn: "Додати слово",
+        emptyFavs: "Тут будуть слова, які вам відгукнулися. Натисніть «В обране» на будь-якій картці.",
+        streamHint: "Оберіть стан вище — у потік м’яко прийде тепла фраза та одне тихе запитання для себе. Без сервера і ШІ.",
+        crisisNote: "Якщо зараз є реальна загроза життю — спершу перейдіть у безпечне місце й зверніться до екстрених служб (103 / 112 або локальний номер).",
+        cats: {
+          pain: { label: "Коли боляче", prompt: "Яке маленьке тепло ти можеш дати собі просто зараз (плед, вода, тиша)?", items: [
+            "Я знаю, зараз справді боляче. Ти не зобов’язаний(а) справлятися ідеально — достатньо просто прожити цей вечір.",
+            "Те, що тобі важко, не робить тебе слабким. Це означає, що тобі було по-справжньому важливо.",
+            "Цей біль зараз великий, але він не назавжди. Дозволь собі просто дихати поруч із ним, не воюючи.",
+            "Іноді найсміливіший крок дня — лягти раніше, випити води й не вимагати від себе подвигів.",
+            "Ти жива людина, а не машина. Плакати, злитися й втомлюватися — абсолютно нормально."
+          ]},
+          anxious: { label: "Коли тривожно", prompt: "Назви 3 спокійні предмети поруч — ти тут, у цій хвилині.", items: [
+            "Серце б’ється швидше, бо тіло хоче тебе захистити. Подякуй йому й зроби один довгий видих.",
+            "Думка «усе зруйнується» — це просто шум тривоги, а не прогноз. Не обов’язково вірити кожному сценарію.",
+            "Тобі не потрібно вирішувати весь наступний тиждень сьогодні. Достатньо одного кроку на 10 хвилин.",
+            "Тривога завжди приходить хвилею й завжди спадає. Просто дочекайся спаду.",
+            "Просто зараз у цю секунду нічого непоправного не стається. Ти справлявся раніше — справишся і зараз."
+          ]},
+          shame: { label: "Самокритика / сором", prompt: "Що б ти м’яко сказав(ла) близькому другу на своєму місці?", items: [
+            "Помилка не перекреслює твою цінність. Ти більший(а), ніж один невдалий день.",
+            "Сором шепоче «ти поганий», а реальність каже: «ти зробив(ла) що зміг(ла) з тими силами, які були».",
+            "Самобичування не змінює минулого — воно забирає сили на завтра. Будь до себе трохи м’якшим(ою).",
+            "Ти маєш право на другий крок і дбайливе ставлення до себе.",
+            "Ідеальних людей не існує. Залишатися на своєму боці — справжня зрілість."
+          ]},
+          tired: { label: "Коли немає сил", prompt: "Що зі справ можна чесно відкласти до завтра без провини?", items: [
+            "Втома — не лінь. Це чесний сигнал, що батарейка майже порожня.",
+            "Сьогодні достатньо 20% ресурсу. Поїсти й почистити зуби — вже перемога в тяжкий день.",
+            "Ти маєш право нічого не доводити й просто побути в тиші.",
+            "Сили повертаються через сон, тепло, їжу та зняття зайвих вимог.",
+            "Можна сповільнитися. Світ не розвалиться від однієї паузи."
+          ]},
+          lonely: { label: "Коли самотньо", prompt: "Кому можна написати коротке «привіт» або просто побути поруч із собою?", items: [
+            "Відчувати самотність важко — навіть серед людей. Це не означає, що з тобою щось не так.",
+            "Твоя потреба в теплі абсолютно здорова. Ти заслуговуєш на місце, де тебе чують.",
+            "Тисячі людей просто зараз проживають подібне — ти не сам(а) у цьому досвіді.",
+            "Навіть маленький крок до зв’язку рахується: коротке повідомлення або тепле слово.",
+            "Ти можеш стати для себе найнадійнішою і найдобрішою підтримкою."
+          ]},
+          crisis: { label: "У кризі / НС", prompt: "Ти зараз у максимально захищеному місці? Який один наступний крок?", items: [
+            "Спершу безпека, вода й укриття — решта зачекає.",
+            "Не потрібно бути безстрашним героєм. Достатньо робити по одній простій дії.",
+            "Стисни твердий предмет, відчуй стопи на підлозі й видихни повільніше.",
+            "Берегти свої сили зараз — це теж турбота й допомога близьким.",
+            "Навіть найдовша ніч минає. Поки достатньо дійти до наступної спокійної години."
+          ]}
+        }
+      },
+      en: {
+        title: "Comfort — warm words",
+        sub: "A quiet offline space with no AI illusion and no toxic positivity. Honest validation and self-compassion (Neff · DBT · ACT) — fully private.",
+        drawerSub: "Warm words · quiet stream · no AI",
+        modeCards: "Cards",
+        modeStream: "Quiet stream",
+        modeFavs: "Saved",
+        nextBtn: "Another word",
+        saveBtn: "Save",
+        savedBtn: "Saved",
+        dropBtn: "Send a note",
+        emptyFavs: "Words that resonate will appear here. Tap Save on any card.",
+        streamHint: "Pick how you feel above — a gentle note and one small question will softly appear. All texts are curated locally with no AI or server.",
+        crisisNote: "If you are in immediate physical danger, get to shelter first and contact emergency services (112 / 911 or your local number).",
+        cats: {
+          pain: { label: "When it hurts", prompt: "What one tiny comfort can you offer yourself right now (water, warmth, quiet)?", items: [
+            "I know it truly hurts right now. You don’t have to handle it perfectly — getting through this evening is enough.",
+            "Struggling doesn’t make you weak. It means something mattered deeply to you.",
+            "This pain feels enormous right now, yet it isn’t permanent. Let yourself breathe beside it without fighting.",
+            "Sometimes the bravest thing today is drinking water, resting early, and asking less of yourself.",
+            "You are a living person, not a productivity machine. Crying, anger, and exhaustion are human."
+          ]},
+          anxious: { label: "When anxious", prompt: "Name 3 calm objects around you — you are here, in this exact minute.", items: [
+            "Your heart beats faster because your body wants to protect you. Thank it and take one slow exhale.",
+            "The thought “everything will collapse” is anxiety noise, not a forecast.",
+            "You don’t have to solve the entire week today. One small step for the next 10 minutes is enough.",
+            "Anxiety always rises like a wave and always falls again. Just wait gently for the ebb.",
+            "Right now, in this exact second, nothing irreversible is happening. You have survived before."
+          ]},
+          shame: { label: "Shame / self-critic", prompt: "What would you gently say to a close friend in your shoes?", items: [
+            "One mistake does not erase your worth. You are far bigger than one bad day.",
+            "Shame whispers “you are bad”; reality says “you did what you could with the energy you had.”",
+            "Self-punishment never fixes the past — it only drains tomorrow. Try speaking to yourself one notch kinder.",
+            "You are allowed a second step and gentle care even when things looked messy.",
+            "No one is flawless. Staying on your own side after slipping is quiet maturity."
+          ]},
+          tired: { label: "Low energy", prompt: "What task can honestly wait until tomorrow without guilt?", items: [
+            "Exhaustion is not laziness. It is an honest signal that your battery is nearly empty.",
+            "Twenty percent is enough today. Eating and resting are real wins on a heavy day.",
+            "You don’t have to earn the right to sit quietly and rest.",
+            "Energy comes back through sleep, warmth, food, and lowering extra demands.",
+            "You can slow down. The world will not fall apart if you pause tonight."
+          ]},
+          lonely: { label: "Feeling lonely", prompt: "Who could get a short “hi” — or how can you be kind company to yourself?", items: [
+            "Loneliness aches even in crowded rooms. It doesn’t mean anything is broken in you.",
+            "Wanting warmth and closeness is healthy. You deserve spaces where you are heard.",
+            "Thousands of people are feeling this exact ache tonight — you are not alone in the experience.",
+            "Even a tiny reach counts: a quick text to an old friend or a warm word to someone nearby.",
+            "Even on quiet nights, you can become steady, gentle company for yourself."
+          ]},
+          crisis: { label: "Crisis / danger", prompt: "Are you in the safest spot available? What is your one next step?", items: [
+            "Safety, water, and shelter first — everything else waits. Fear in danger keeps you alert and alive.",
+            "You don’t need to be a fearless hero. Just stay grounded and take one concrete step at a time.",
+            "If you feel frozen, grip something solid, feel your feet on the floor, and exhale slowly.",
+            "You don’t have to carry constant news every second. Protecting your strength helps others too.",
+            "Even the longest dark night ends. For now, reaching the next calm hour is enough."
+          ]}
+        }
+      },
+      ko: {
+        title: "위로 — 따뜻한 말",
+        sub: "AI나 억지 긍정 없이 조용히 쉬어가는 오프라인 공간입니다. 진심 어린 공감과 자기연민(Neff · DBT · ACT) 문구를 로컬에서만 보여드립니다.",
+        drawerSub: "따뜻한 말 · 조용한 흐름 · AI 없음",
+        modeCards: "카드",
+        modeStream: "조용한 흐름",
+        modeFavs: "저장함",
+        nextBtn: "다른 말 보기",
+        saveBtn: "저장",
+        savedBtn: "저장됨",
+        dropBtn: "문구 받기",
+        emptyFavs: "마음에 닿은 문구가 여기에 모입니다. 카드에서 ‘저장’을 눌러 보세요.",
+        streamHint: "지금 상태를 고르면 따뜻한 문구와 작은 질문 하나가 조용히 올라옵니다. 서버나 AI 없이 기기 안에만 있습니다.",
+        crisisNote: "실제 신체적 위험이 있다면 먼저 안전한 곳으로 대피하고 긴급 구조 서비스(112 / 119 또는 현지 번호)에 연락하세요.",
+        cats: {
+          pain: { label: "힘들고 아플 때", prompt: "지금 당장 나에게 줄 수 있는 작은 온기 하나는 무엇인가요(물, 담요, 조용함)?", items: [
+            "지금 정말 아프다는 걸 알아요. 완벽하게 버텨내지 않아도 돼요 — 오늘 저녁을 지나가는 것만으로 충분합니다.",
+            "힘든 건 약해서가 아닙니다. 그만큼 소중했기 때문입니다.",
+            "이 아픔이 지금은 크게 느껴져도 영원하지는 않아요. 싸우지 말고 옆에서 천천히 숨만 쉬어 보세요.",
+            "어쩌면 오늘 가장 용기 있는 일은 일찍 눕고 물을 마시며 스스로를 몰아세우지 않는 것입니다.",
+            "당신은 생산성 기계가 아니라 살아 있는 사람입니다. 울고 지치는 건 당연합니다."
+          ]},
+          anxious: { label: "불안할 때", prompt: "주변의 차분한 물건 3가지를 떠올려 보세요 — 당신은 지금 이 순간에 있습니다.", items: [
+            "심장이 빨라지는 건 몸이 당신을 지키려 하기 때문입니다. 고마워하며 길게 한 번 내쉬어 보세요.",
+            "‘다 망할 거야’라는 생각은 예언이 아니라 불안의 소음일 뿐입니다.",
+            "오늘 다음 주 전체를 해결할 필요는 없습니다. 앞으로 10분의 작은 한 걸음이면 충분합니다.",
+            "불안은 언제나 파도처럼 올라왔다가 반드시 내려갑니다. 잠시 잠잠해지길 기다려 보세요.",
+            "바로 지금 이 순간, 돌이킬 수 없는 일은 일어나지 않고 있습니다. 전에도 버텨냈으니 이번에도 괜찮습니다."
+          ]},
+          shame: { label: "자책 / 수치심", prompt: "가장 친한 친구가 같은 상황이라면 어떤 말을 건넬까요?", items: [
+            "한 번의 실수가 당신의 가치를 지우지는 못합니다. 당신은 힘든 하루 하나보다 훨씬 큰 사람입니다.",
+            "수치심은 ‘너는 나쁘다’고 속삭이지만, 사실은 ‘그때 가진 힘으로 할 수 있는 만큼 했다’입니다.",
+            "자책은 과거를 고치지 못하고 내일의 힘만 뺍니다. 조금만 부드럽게 말해 주세요.",
+            "서툴렀더라도 다시 한 걸음 내딛고 다정함을 받을 자격이 있습니다.",
+            "완벽한 사람은 없습니다. 실수 뒤에도 내 편에 남는 것이 성숙함입니다."
+          ]},
+          tired: { label: "기운이 없을 때", prompt: "죄책감 없이 내일로 미룰 수 있는 일 하나는 무엇인가요?", items: [
+            "지침은 게으름이 아니라 배터리가 거의 닳았다는 정직한 신호입니다.",
+            "오늘은 20%면 충분합니다. 밥을 챙겨 먹고 쉬는 것도 큰 승리입니다.",
+            "아무것도 증명하지 않고 조용히 쉴 권리가 있습니다.",
+            "힘은 채찍질이 아니라 수면, 온기, 식사, 부담 내려놓기에서 돌아옵니다.",
+            "조금 천천히 가도 괜찮습니다. 오늘 하루 쉰다고 세상은 무너지지 않습니다."
+          ]},
+          lonely: { label: "외로울 때", prompt: "짧은 ‘안녕’을 보낼 수 있는 사람, 또는 나를 챙길 작은 방법은 무엇인가요?", items: [
+            "사람들 속에서도 외로울 수 있습니다. 당신에게 문제가 있어서가 아닙니다.",
+            "따뜻함과 연결을 바라는 마음은 아주 건강합니다.",
+            "지금 이 순간 수많은 사람도 비슷한 외로움을 지나고 있습니다.",
+            "작은 연결도 충분합니다: 오랜 친구에게 짧은 안부 하나 보내기.",
+            "조용한 밤에도 당신은 스스로에게 가장 든든한 동반자가 될 수 있습니다."
+          ]},
+          crisis: { label: "위기 / 위험", prompt: "지금 가능한 가장 안전한 곳에 있나요? 다음 한 걸음은 무엇인가요?", items: [
+            "안전, 물, 대피처가 최우선입니다. 위험 앞에서 두려운 건 살아남기 위한 자연스러운 반응입니다.",
+            "두려움 없는 영웅일 필요는 없습니다. 한 번에 작은 행동 하나씩만 하세요.",
+            "몸이 굳는다면 단단한 물건을 쥐고 발바닥을 바닥에 붙인 채 길게 내쉬세요.",
+            "계속 뉴스를 붙들고 있지 않아도 됩니다. 힘을 아끼는 것도 도움입니다.",
+            "가장 긴 밤도 결국 끝납니다. 지금은 다음 평온한 한 시간까지만 닿으면 됩니다."
+          ]}
+        }
+      },
+      fr: {
+        title: "Réconfort — mots doux",
+        sub: "Un espace hors ligne calme, sans illusion d’IA ni positivité toxique. Validation sincère et autocompassion (Neff · TCD · ACT) — entièrement privé.",
+        drawerSub: "Mots doux · fil calme · sans IA",
+        modeCards: "Cartes",
+        modeStream: "Fil calme",
+        modeFavs: "Favoris",
+        nextBtn: "Un autre mot",
+        saveBtn: "Garder",
+        savedBtn: "Enregistré",
+        dropBtn: "Ajouter un mot",
+        emptyFavs: "Les mots qui vous touchent apparaîtront ici. Touchez « Garder » sur une carte.",
+        streamHint: "Choisissez comment vous vous sentez : un mot doux et une petite question apparaîtront. Textes préparés localement, sans IA ni serveur.",
+        crisisNote: "En cas de danger physique immédiat, mettez-vous d’abord à l’abri et appelez les secours (112 / 15 ou numéro local).",
+        cats: {
+          pain: { label: "Quand ça fait mal", prompt: "Quelle petite douceur pouvez-vous vous offrir là, maintenant (eau, plaid, silence) ?", items: [
+            "Je sais que ça fait vraiment mal. Vous n’avez pas à gérer parfaitement — traverser cette soirée suffit.",
+            "Souffrir ne fait pas de vous quelqu’un de faible. Cela veut simplement dire que c’était important.",
+            "Cette douleur semble immense, mais elle ne durera pas toujours. Respirez à côté d’elle sans lutter.",
+            "Parfois le geste le plus courageux du jour est de boire un verre d’eau et se reposer tôt.",
+            "Vous êtes un être humain vivant, pas une machine. Pleurer et fatiguer est normal."
+          ]},
+          anxious: { label: "Anxiété / peur", prompt: "Nommez 3 objets calmes autour de vous — vous êtes ici, dans cette minute.", items: [
+            "Votre cœur accélère pour vous protéger. Remerciez-le et expirez lentement.",
+            "La pensée « tout va s’effondrer » est un bruit d’anxiété, pas une prédiction.",
+            "Pas besoin de résoudre toute la semaine aujourd’hui. Un petit pas pour 10 minutes suffit.",
+            "L’anxiété monte comme une vague et redescend toujours. Laissez-la passer.",
+            "En cette seconde exacte, rien d’irréversible ne se produit. Vous avez déjà traversé des tempêtes."
+          ]},
+          shame: { label: "Honte / autocritique", prompt: "Que diriez-vous doucement à un ami cher à votre place ?", items: [
+            "Une erreur n’efface pas votre valeur. Vous êtes bien plus qu’une mauvaise journée.",
+            "La honte dit « tu es nul », la réalité dit « tu as fait ce que tu pouvais avec les forces du moment ».",
+            "Se punir ne répare pas le passé — cela vide demain. Parlez-vous un peu plus doucement.",
+            "Vous avez le droit à un second pas et à de la bienveillance.",
+            "Personne n’est parfait. Rester de son propre côté est une vraie maturité."
+          ]},
+          tired: { label: "Plus d’énergie", prompt: "Quelle tâche peut honnêtement attendre demain sans culpabilité ?", items: [
+            "L’épuisement n’est pas de la paresse : c’est le signal honnête d’une batterie presque vide.",
+            "Aujourd’hui, 20 % suffisent. Manger et se reposer sont de vraies victoires.",
+            "Vous n’avez pas à mériter le droit de rester tranquillement en pause.",
+            "L’énergie revient par le sommeil, la chaleur, les repas et moins d’exigences.",
+            "Ralentir est permis. Le monde ne s’écroulera pas ce soir."
+          ]},
+          lonely: { label: "Solitude", prompt: "À qui envoyer un simple « bonjour » — ou comment rester bon avec soi ?", items: [
+            "La solitude pèse même entouré. Cela ne veut rien dire de négatif sur vous.",
+            "Votre besoin de chaleur et de lien est parfaitement sain.",
+            "Des milliers de personnes traversent le même ressenti ce soir.",
+            "Un tout petit pas compte : un court message à un proche ou une parole aimable.",
+            "Même les soirs calmes, vous pouvez être une compagnie fiable et douce pour vous-même."
+          ]},
+          crisis: { label: "Crise / danger", prompt: "Êtes-vous dans l’endroit le plus sûr possible ? Quel est le prochain pas ?", items: [
+            "Sécurité, eau et abri d’abord — tout le reste attend.",
+            "Pas besoin d’être un héros sans peur. Un seul geste concret à la fois suffit.",
+            "Si vous êtes figé, serrez un objet solide, sentez vos pieds au sol et expirez lentement.",
+            "Préserver vos forces maintenant aide aussi les autres.",
+            "Même la nuit la plus longue finit par passer. Tenez juste jusqu’à la prochaine heure calme."
+          ]}
+        }
+      }
+    };
+
+    function renderSupport(container) {
+      stopPacer();
+      const wd = WARM_DATA[state.lang] || WARM_DATA.ru;
+      const cat = state.warmCat && wd.cats[state.warmCat] ? state.warmCat : "pain";
+      const mode = state.warmMode || "cards";
+      const favs = Array.isArray(state.favWords) ? state.favWords : [];
+      const stream = Array.isArray(state.warmStream) ? state.warmStream : [];
+      const catObj = wd.cats[cat];
+      const idx = (typeof state.warmIdx === "number" ? state.warmIdx : 0) % catObj.items.length;
+      const currentText = catObj.items[idx];
+      const isFav = favs.some(f => f.text === currentText);
+
+      container.innerHTML = `
+        <section class="card fade-in">
+          <h2 style="margin:0 0 6px;font-size:1.35rem;">${wd.title}</h2>
+          <p style="margin:0 0 14px;font-size:0.88rem;color:var(--text-muted);">${wd.sub}</p>
+          <div class="segmented-tabs" style="grid-template-columns:repeat(3,1fr);">
+            <button type="button" class="seg-tab ${mode==="cards"?"active":""}" data-wmode="cards"><span>${wd.modeCards}</span></button>
+            <button type="button" class="seg-tab ${mode==="stream"?"active":""}" data-wmode="stream"><span>${wd.modeStream}</span></button>
+            <button type="button" class="seg-tab ${mode==="favs"?"active":""}" data-wmode="favs"><span>${wd.modeFavs}</span><span class="sub">${favs.length}</span></button>
+          </div>
+        </section>
+
+        ${mode !== "favs" ? `
+          <section class="card fade-in">
+            <div class="warm-mood-grid">
+              ${Object.entries(wd.cats).map(([k, v]) => `
+                <button type="button" class="warm-mood-pill ${k==="crisis"?"crisis-pill":""} ${cat===k?"active":""}" data-wcat="${k}">${v.label}</button>
+              `).join("")}
+            </div>
+            ${cat === "crisis" ? `<div class="pb-safety-first" style="margin-bottom:12px;">${wd.crisisNote}</div>` : ""}
+            ${mode === "cards" ? `
+              <div class="warm-card-stage">
+                <p class="warm-quote">«${currentText}»</p>
+                <p class="warm-prompt">${catObj.prompt}</p>
+              </div>
+              <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px;">
+                <button type="button" class="btn btn-primary" id="warmNextBtn">${wd.nextBtn}</button>
+                <button type="button" class="btn ${isFav?"pacer-pill-on":""}" id="warmFavBtn">${isFav ? "★ " + wd.savedBtn : "☆ " + wd.saveBtn}</button>
+              </div>
+            ` : `
+              <div class="warm-stream" id="warmStreamBox">
+                ${stream.length ? stream.map(m => `
+                  <div class="warm-bubble ${m.kind==="ask"?"ask":""}">${escHtml(m.text)}</div>
+                `).join("") : `<div style="font-size:0.86rem;color:var(--text-muted);text-align:center;padding:18px 8px;">${wd.streamHint}</div>`}
+              </div>
+              <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px;">
+                <button type="button" class="btn btn-primary btn-sm" id="warmDropBtn">${wd.dropBtn}</button>
+                ${stream.length ? `<button type="button" class="btn btn-sm" id="warmClearStreamBtn">✕</button>` : ""}
+              </div>
+            `}
+          </section>
+        ` : `
+          <section class="card fade-in">
+            ${favs.length ? `<div style="display:flex;flex-direction:column;gap:8px;">
+              ${favs.map((f, i) => `
+                <div class="warm-fav-item">
+                  <span>«${escHtml(f.text)}»</span>
+                  <button type="button" class="btn btn-sm" style="padding:2px 8px;font-size:0.74rem;" data-del-fav="${i}">✕</button>
+                </div>
+              `).join("")}
+            </div>` : `<p style="margin:0;color:var(--text-muted);font-size:0.9rem;">${wd.emptyFavs}</p>`}
+          </section>
+        `}
+      `;
+
+      container.querySelectorAll("[data-wmode]").forEach(b => b.addEventListener("click", () => {
+        state.warmMode = b.dataset.wmode; saveState(); renderSupport(container);
+      }));
+      container.querySelectorAll("[data-wcat]").forEach(b => b.addEventListener("click", () => {
+        const nc = b.dataset.wcat;
+        state.warmCat = nc;
+        state.warmIdx = Math.floor(Math.random() * wd.cats[nc].items.length);
+        if (state.warmMode === "stream") {
+          if (!Array.isArray(state.warmStream)) state.warmStream = [];
+          const picked = wd.cats[nc].items[state.warmIdx];
+          state.warmStream.push({ kind: "msg", text: picked });
+          state.warmStream.push({ kind: "ask", text: wd.cats[nc].prompt });
+          if (state.warmStream.length > 24) state.warmStream = state.warmStream.slice(-24);
+        }
+        saveState();
+        renderSupport(container);
+        const sb = document.getElementById("warmStreamBox"); if (sb) sb.scrollTop = sb.scrollHeight;
+      }));
+      const nextBtn = document.getElementById("warmNextBtn");
+      if (nextBtn) nextBtn.addEventListener("click", () => {
+        const len = catObj.items.length;
+        state.warmIdx = (idx + 1 + Math.floor(Math.random() * Math.max(1, len - 1))) % len;
+        saveState(); renderSupport(container);
+      });
+      const favBtn = document.getElementById("warmFavBtn");
+      if (favBtn) favBtn.addEventListener("click", () => {
+        if (!Array.isArray(state.favWords)) state.favWords = [];
+        const existing = state.favWords.findIndex(f => f.text === currentText);
+        if (existing >= 0) state.favWords.splice(existing, 1);
+        else state.favWords.unshift({ cat, text: currentText });
+        saveState(); renderSupport(container);
+      });
+      const dropBtn = document.getElementById("warmDropBtn");
+      if (dropBtn) dropBtn.addEventListener("click", () => {
+        if (!Array.isArray(state.warmStream)) state.warmStream = [];
+        const len = catObj.items.length;
+        state.warmIdx = (idx + 1 + Math.floor(Math.random() * Math.max(1, len - 1))) % len;
+        state.warmStream.push({ kind: "msg", text: catObj.items[state.warmIdx] });
+        state.warmStream.push({ kind: "ask", text: catObj.prompt });
+        if (state.warmStream.length > 24) state.warmStream = state.warmStream.slice(-24);
+        saveState(); renderSupport(container);
+        const sb = document.getElementById("warmStreamBox"); if (sb) sb.scrollTop = sb.scrollHeight;
+      });
+      const clrBtn = document.getElementById("warmClearStreamBtn");
+      if (clrBtn) clrBtn.addEventListener("click", () => {
+        state.warmStream = []; saveState(); renderSupport(container);
+      });
+      container.querySelectorAll("[data-del-fav]").forEach(btn => btn.addEventListener("click", () => {
+        state.favWords.splice(Number(btn.dataset.delFav), 1); saveState(); renderSupport(container);
+      }));
+    }
+
     function renderAbout(container) {
       container.innerHTML = `
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.4.3 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.5.0 · 27.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -6315,13 +6866,14 @@
           </div>
 
           <div class="theory-block" style="margin-top:12px;">
-            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.4.3:</strong> исправлена громкость и мгновенный запуск фонового звука на iPhone (слышимый тёплый аккорд <code>Cmaj9/Am9</code> с мягким колокольчиком-подтверждением сразу по нажатию «Звук: вкл» даже без старта таймера + режим <code>playback</code>); цветок переведён в мягкую пастельную технику с эффектом мелка (без толстых линий).</p>
+            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.5.0:</strong> добавлен отдельный спокойный раздел <strong>«Опора»</strong> с 150 тёплыми поддерживающими фразами на 5 языках (6 состояний, режимы «Карточки», «Тихий поток» и локальное «Избранное», 100% офлайн и без ИИ), а также автоматическое обновление Service Worker.</p>
           </div>
 
           <details class="about-details">
             <summary>${tx("aboutLogSum")} — прошлые обновления</summary>
             <div class="about-details-body about-history-scroll">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.4.3</strong> — слышимый мгновенный эмбиент Cmaj9/Am9 на iPhone и мягкий пастельный цветок.</li>
                 <li><strong>v3.4.2</strong> — непрерывный звук при включении и асимметричный цветок.</li>
                 <li><strong>v3.4.1</strong> — плоская ботаническая розетка вместо 3D-шара.</li>
                 <li><strong>v3.4.0</strong> — переработан дыхательный тренажёр: центровка, отсчёт секунд, точные тайминги, вибрация и офлайн-эмбиент (Web Audio API).</li>
@@ -6364,6 +6916,7 @@
       else if (state.view === "library") renderLibrary(c);
       else if (state.view === "playbook") renderPlaybook(c);
       else if (state.view === "playbookDetail") renderPlaybookDetail(c, state.activePlaybook);
+      else if (state.view === "support") renderSupport(c);
       else if (state.view === "about") renderAbout(c);
       else renderModule(c, state.activeModule || "m1");
     }
@@ -6398,6 +6951,8 @@
       const dtc = document.getElementById("drawerTabChLbl"); if (dtc) dtc.textContent = { ru: "Главы", uk: "Глави", en: "Chapters", ko: "챕터", fr: "Chapitres" }[state.lang] || "Главы";
       const dts = document.getElementById("drawerTabSetLbl"); if (dts) dts.textContent = t("drawerSettings");
       const dpt = document.getElementById("drawerPlaybookTitle"); if (dpt) dpt.textContent = playbookLabel();
+      const dst = document.getElementById("drawerSupportTitle"); if (dst) dst.textContent = supportLabel();
+      const dss = document.getElementById("drawerSupportSub"); if (dss) dss.textContent = (WARM_DATA[state.lang] || WARM_DATA.ru).drawerSub;
       const dps = document.querySelector(".drawer-playbook-card span.sub"); if (dps) dps.textContent = tx("drawerSubPb");
       const labels = document.querySelectorAll(".drawer-section-label");
       if (labels[0]) labels[0].textContent = t("drawerMods");
@@ -6410,7 +6965,7 @@
       });
       document.querySelectorAll("[data-dgo]").forEach(b => {
         const v = b.dataset.dgo;
-        if (v === "playbook") return;
+        if (v === "playbook" || v === "support") return;
         const svg = b.querySelector("svg");
         if (svg && mapViewLbl[v]) b.innerHTML = svg.outerHTML + mapViewLbl[v];
       });
@@ -6540,7 +7095,12 @@
     }
 
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.protocol === "http:")) {
-      window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+      const hadSwController = !!navigator.serviceWorker.controller;
+      let swReloaded = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (hadSwController && !swReloaded) { swReloaded = true; location.reload(); }
+      });
+      window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" }).then(r => r.update()).catch(() => {}));
     }
 
     // Keep body top padding synced exactly with the fixed iOS-safe header height
