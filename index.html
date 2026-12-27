@@ -17,10 +17,10 @@
   <style>
     :root {
       color-scheme: light;
-      --bg: #c3d0c1;
-      --surface: rgba(212, 222, 209, 0.84);
-      --surface-solid: #cdd8ca;
-      --surface-alt: rgba(190, 204, 188, 0.82);
+      --bg: #a7b8a4;
+      --surface: rgba(202, 214, 198, 0.86);
+      --surface-solid: #c5d1c1;
+      --surface-alt: rgba(182, 196, 178, 0.84);
       --text: #15211a;
       --text-muted: #394d42;
       --border: rgba(28, 52, 38, 0.18);
@@ -46,10 +46,10 @@
 
     body.dark {
       color-scheme: dark;
-      --bg: #0b120e;
-      --surface: rgba(20, 31, 25, 0.85);
-      --surface-solid: #16221b;
-      --surface-alt: rgba(28, 42, 34, 0.82);
+      --bg: #070d0a;
+      --surface: rgba(18, 28, 22, 0.86);
+      --surface-solid: #131d17;
+      --surface-alt: rgba(24, 36, 29, 0.84);
       --text: #dce5dc;
       --text-muted: #95aa9b;
       --border: rgba(182, 210, 188, 0.12);
@@ -93,19 +93,35 @@
       background-attachment: fixed;
     }
 
-    /* === Top App Bar === */
+    /* === Top App Bar (fixed flush on iOS Safari, dark grounded forest surface) === */
     header.app-header {
-      position: sticky;
+      position: fixed;
       top: 0;
-      z-index: 50;
+      left: 0;
+      right: 0;
+      z-index: 60;
       padding-top: env(safe-area-inset-top, 0px);
-      background: rgba(255, 255, 255, 0.72);
-      backdrop-filter: blur(22px) saturate(165%);
-      -webkit-backdrop-filter: blur(22px) saturate(165%);
-      border-bottom: 1px solid var(--border);
-      transition: padding 0.2s ease, box-shadow 0.2s ease;
+      background: rgba(24, 54, 41, 0.94);
+      backdrop-filter: blur(22px) saturate(160%);
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      border-bottom: 1px solid rgba(223, 176, 87, 0.24);
+      transition: box-shadow 0.2s ease, background 0.2s ease;
     }
-    body.dark header.app-header { background: rgba(11, 17, 29, 0.76); }
+    header.app-header::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: -80px;
+      height: 80px;
+      background: inherit;
+      pointer-events: none;
+    }
+    body.dark header.app-header {
+      background: rgba(10, 18, 14, 0.95);
+      border-bottom: 1px solid rgba(182, 210, 188, 0.14);
+    }
+    body { padding-top: var(--header-h, 114px); }
     .header-inner {
       max-width: 1300px;
       margin: 0 auto;
@@ -1539,10 +1555,10 @@
     /* === SoulSpace v3.2: Deep Lifesum-Inspired Green + Warm Honey-Gold + Visible Grain === */
     body {
       background:
-        radial-gradient(ellipse 72% 52% at 10% 0%, rgba(56, 118, 82, 0.28), transparent 62%),
-        radial-gradient(ellipse 68% 50% at 92% 6%, rgba(196, 152, 62, 0.24), transparent 60%),
-        radial-gradient(ellipse 62% 48% at 48% 100%, rgba(102, 134, 78, 0.22), transparent 62%),
-        #c3d0c1;
+        radial-gradient(ellipse 72% 52% at 10% 0%, rgba(44, 102, 70, 0.34), transparent 62%),
+        radial-gradient(ellipse 68% 50% at 92% 6%, rgba(176, 134, 48, 0.24), transparent 60%),
+        radial-gradient(ellipse 62% 48% at 48% 100%, rgba(84, 114, 62, 0.28), transparent 62%),
+        #a7b8a4;
       background-attachment: fixed;
     }
     body::after {
@@ -1551,37 +1567,74 @@
       inset: 0;
       z-index: 9999;
       pointer-events: none;
-      opacity: 0.105;
-      mix-blend-mode: multiply;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      opacity: 0.78;
+      background-image: url("./grain.png?v=332");
+      background-repeat: repeat;
+      background-size: 165px 165px;
     }
     body.dark {
       background:
-        radial-gradient(ellipse 72% 52% at 10% 0%, rgba(38, 96, 68, 0.30), transparent 62%),
-        radial-gradient(ellipse 64% 48% at 92% 6%, rgba(176, 134, 48, 0.18), transparent 60%),
-        radial-gradient(ellipse 58% 46% at 50% 100%, rgba(72, 102, 58, 0.20), transparent 62%),
-        #0b120e;
+        radial-gradient(ellipse 72% 52% at 10% 0%, rgba(30, 82, 56, 0.34), transparent 62%),
+        radial-gradient(ellipse 64% 48% at 92% 6%, rgba(154, 116, 40, 0.19), transparent 60%),
+        radial-gradient(ellipse 58% 46% at 50% 100%, rgba(56, 86, 46, 0.22), transparent 62%),
+        #070d0a;
       background-attachment: fixed;
     }
     body.dark::after {
-      opacity: 0.125;
-      mix-blend-mode: overlay;
+      opacity: 0.68;
     }
     header.app-header {
-      background: rgba(198, 211, 195, 0.84);
-      backdrop-filter: blur(22px) saturate(150%);
-      -webkit-backdrop-filter: blur(22px) saturate(150%);
-      border-bottom: 1px solid rgba(28, 52, 38, 0.16);
-      box-shadow: 0 4px 18px rgba(16, 32, 22, 0.09);
+      background: rgba(24, 54, 41, 0.94);
+      backdrop-filter: blur(22px) saturate(155%);
+      -webkit-backdrop-filter: blur(22px) saturate(155%);
+      border-bottom: 1px solid rgba(223, 176, 87, 0.24);
+      box-shadow: 0 6px 22px rgba(10, 22, 16, 0.24);
+      color: #edf3ec;
     }
     body.dark header.app-header {
-      background: rgba(12, 19, 15, 0.84);
-      border-bottom: 1px solid rgba(182, 210, 188, 0.10);
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.38);
+      background: rgba(9, 16, 12, 0.95);
+      border-bottom: 1px solid rgba(182, 210, 188, 0.12);
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.44);
+    }
+    header.app-header .brand-title { color: #f2f6ef; }
+    header.app-header .brand-sub { color: rgba(220, 232, 220, 0.78); }
+    header.app-header .tiny-top-note {
+      color: rgba(214, 228, 214, 0.72);
+      border-top-color: rgba(255, 255, 255, 0.08);
+    }
+    header.app-header nav.bottom-tabs { border-top-color: rgba(255, 255, 255, 0.09); }
+    header.app-header .btab { color: rgba(222, 234, 222, 0.80); }
+    header.app-header .btab.active {
+      color: #f4dca1;
+      background: rgba(223, 176, 87, 0.18);
+      border-color: rgba(223, 176, 87, 0.36);
+    }
+    header.app-header #menuToggleBtn,
+    header.app-header .desktop-actions .btn:not(.btn-primary),
+    header.app-header .lang-select {
+      background: rgba(255, 255, 255, 0.10);
+      color: #edf3ec;
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+    header.app-header #menuToggleBtn:hover,
+    header.app-header .desktop-actions .btn:not(.btn-primary):hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(223, 176, 87, 0.44);
+    }
+    header.app-header .desktop-actions .btn-primary {
+      background: #c99a3e;
+      color: #14221b;
+      border-color: rgba(255, 240, 200, 0.35);
+    }
+    .about-history-scroll {
+      max-height: 210px;
+      overflow-y: auto;
+      padding-right: 6px;
+      -webkit-overflow-scrolling: touch;
     }
     .card, nav.sidebar {
       border-radius: 22px;
-      background: rgba(212, 222, 209, 0.84);
+      background: rgba(202, 214, 198, 0.86);
       backdrop-filter: blur(20px) saturate(145%);
       -webkit-backdrop-filter: blur(20px) saturate(145%);
       border: 1px solid rgba(232, 240, 228, 0.56);
@@ -1590,7 +1643,7 @@
         0 1px 0 rgba(238, 245, 234, 0.55) inset;
     }
     body.dark .card, body.dark nav.sidebar {
-      background: rgba(20, 31, 25, 0.84);
+      background: rgba(18, 28, 22, 0.86);
       border: 1px solid rgba(182, 210, 188, 0.10);
       box-shadow:
         0 14px 36px rgba(0, 0, 0, 0.42),
@@ -1633,7 +1686,7 @@
     }
     .stat-tile, .mod-card, .pb-section, .glossary-card {
       border-radius: 18px;
-      background: rgba(208, 219, 205, 0.85);
+      background: rgba(198, 211, 194, 0.88);
       border: 1px solid rgba(28, 52, 38, 0.13);
       box-shadow:
         0 4px 14px rgba(16, 32, 22, 0.07),
@@ -1647,7 +1700,7 @@
         0 1px 0 rgba(212, 232, 216, 0.05) inset;
     }
     .theory-block, .reader-item, .pb-tech-card, .abcde-entry, .source-card, .script-box, .plain-card, .drawer-mod-box, .drawer-settings-group {
-      background: rgba(214, 224, 211, 0.82);
+      background: rgba(204, 216, 200, 0.85);
     }
     body.dark .theory-block, body.dark .reader-item, body.dark .pb-tech-card, body.dark .abcde-entry, body.dark .source-card, body.dark .script-box, body.dark .plain-card, body.dark .drawer-mod-box, body.dark .drawer-settings-group {
       background: rgba(26, 38, 31, 0.82);
@@ -5309,7 +5362,7 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.3.0)",
+        aboutLogSum: "История изменений (v3.3.2)",
         aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)"
       },
       uk: {
@@ -5393,7 +5446,7 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.3.0)",
+        aboutLogSum: "Історія змін (v3.3.2)",
         aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)"
       },
       en: {
@@ -5477,7 +5530,7 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.3.0)",
+        aboutLogSum: "Changelog (v3.3.2)",
         aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)"
       },
       ko: {
@@ -5561,7 +5614,7 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.3.0)",
+        aboutLogSum: "변경 이력 (v3.3.2)",
         aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)"
       },
       fr: {
@@ -5645,7 +5698,7 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.3.0)",
+        aboutLogSum: "Historique des versions (v3.3.2)",
         aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)"
       }
     };
@@ -5868,7 +5921,7 @@
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.3.0 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.3.2 · 27.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -5890,10 +5943,15 @@
             </div>
           </div>
 
+          <div class="theory-block" style="margin-top:12px;">
+            <p style="margin:0;font-size:0.87rem;"><strong>Последнее обновление — v3.3.2:</strong> настоящий монохромный плёночный шум (<code>grain.png</code>) вместо ряби SVG, ещё более глубокий и спокойный фон в обеих темах, плюс исправлено прилипание тёмной шапки на iPhone и компактный прокручиваемый архив прошлых версий.</p>
+          </div>
+
           <details class="about-details">
-            <summary>${tx("aboutLogSum")}</summary>
-            <div class="about-details-body">
+            <summary>${tx("aboutLogSum")} — прошлые обновления</summary>
+            <div class="about-details-body about-history-scroll">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.3.1</strong> — затемнена шапка, исправлено смещение фиксированной шапки на iPhone (flush + safe-area), прошлые обновления вынесены в прокручиваемый блок.</li>
                 <li><strong>v3.3.0</strong> — новый благородный мифический маскот <strong>лесной дух-олень</strong> с золотистыми рогами и полумесяцем (в стиле книжной гравюры) во всех иконках, ярлыке и главном блоке; текущая глубокая зелёно-золотая палитра и зернистость сохранены без изменений.</li>
                 <li><strong>v3.2.0</strong> — более глубокая и тёмная зелёно-золотая палитра (вдохновлена мягким зелёным оттенком с тёплым медово-жёлтым акцентом), заметная тактильная зернистость и новый спокойный маскот-совёнок в иконке и главном блоке.</li>
                 <li><strong>v3.1.0</strong> — приглушённая, тёмная и мягкая для глаз палитра тёплого шалфея (и в светлой, и в тёмной темах), новый лаконичный логотип-лотос вместо облачка, обновлённый репозиторий и ссылка GitHub Pages (<code>kizokuy.github.io/soulspace</code>).</li>
@@ -6095,6 +6153,18 @@
 
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.protocol === "http:")) {
       window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+    }
+
+    // Keep body top padding synced exactly with the fixed iOS-safe header height
+    const syncHeaderOffset = () => {
+      const hdr = document.getElementById("appHeader");
+      if (hdr) document.documentElement.style.setProperty("--header-h", hdr.getBoundingClientRect().height + "px");
+    };
+    syncHeaderOffset();
+    window.addEventListener("resize", syncHeaderOffset);
+    window.addEventListener("orientationchange", syncHeaderOffset);
+    if (window.ResizeObserver) {
+      new ResizeObserver(syncHeaderOffset).observe(document.getElementById("appHeader"));
     }
 
     syncButtons();
