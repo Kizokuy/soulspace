@@ -1324,6 +1324,27 @@
       vertical-align: middle;
       flex-shrink: 0;
     }
+    .ui-ico-sm {
+      width: 14px;
+      height: 14px;
+      display: inline-block;
+      vertical-align: -2px;
+      flex-shrink: 0;
+    }
+    .ui-ico-stat {
+      width: 21px;
+      height: 21px;
+      display: inline-block;
+      vertical-align: -3px;
+      flex-shrink: 0;
+      color: var(--accent);
+      margin-right: 4px;
+    }
+    .stat-tile .val {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+    }
     .site-disclaimer {
       max-width: 1300px;
       margin: 0 auto;
@@ -2319,7 +2340,7 @@
           <button class="btn btn-sm" id="importProgressBtn" type="button">Импорт</button>
           <button class="btn btn-sm" id="resetProgressBtn" type="button">Сброс</button>
         </div>
-        <button class="btn btn-sm" id="menuToggleBtn" type="button" aria-label="Меню">☰</button>
+        <button class="btn btn-sm" id="menuToggleBtn" type="button" aria-label="Меню"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button>
       </div>
     </div>
     <div class="tiny-top-note">Ознакомительный материал (подготовлен с участием ИИ) · Не заменяет консультацию врача или психотерапевта</div>
@@ -2335,7 +2356,7 @@
   <aside class="chapter-drawer" id="chapterDrawer" aria-label="Быстрая навигация по модулям и главам">
     <div class="drawer-head">
       <strong id="drawerMainTitle">Меню</strong>
-      <button class="btn btn-sm" id="closeDrawerBtn" type="button" aria-label="Закрыть меню">✕</button>
+      <button class="btn btn-sm" id="closeDrawerBtn" type="button" aria-label="Закрыть меню"><svg class="ui-ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
     </div>
     <div class="drawer-tabs-bar">
       <div class="segmented-tabs" style="grid-template-columns:1fr 1fr;">
@@ -2413,7 +2434,7 @@
           <span id="zoomLabel" style="font-size:0.8rem;font-weight:700;min-width:44px;text-align:center;">100%</span>
           <button type="button" class="btn btn-sm" id="zoomInBtn">+</button>
           <button type="button" class="btn btn-sm" id="zoomResetBtn">Сброс</button>
-          <button type="button" class="btn btn-primary btn-sm" id="closeLightboxBtn">✕ Закрыть</button>
+          <button type="button" class="btn btn-primary btn-sm" id="closeLightboxBtn"><svg class="ui-ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Закрыть</button>
         </div>
       </div>
       <div class="lightbox-stage">
@@ -2427,7 +2448,7 @@
     <div class="modal-panel">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;">
         <h3 id="installModalTitle" style="margin:0;font-size:1.15rem;">Установка как приложение (PWA)</h3>
-        <button type="button" class="btn btn-sm" id="closeInstallModalBtn">✕</button>
+        <button type="button" class="btn btn-sm" id="closeInstallModalBtn" aria-label="Закрыть"><svg class="ui-ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
       </div>
       <div class="install-step-box">
         <strong>iPhone / iPad (Safari)</strong>
@@ -4859,7 +4880,7 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "btn btn-sm";
-        btn.textContent = "⛶ " + tx("visFull");
+        btn.innerHTML = '<svg class="ui-ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg> ' + tx("visFull");
         btn.addEventListener("click", () => openSvgLightbox(svgWrap.querySelector("svg"), titleEl ? titleEl.textContent : "Схема"));
         header.appendChild(left);
         header.appendChild(btn);
@@ -4935,7 +4956,7 @@
           <div class="stat-tile"><div class="val">${g.readsDone}/${g.readsTotal}</div><div class="lbl">${t("statReads")}</div></div>
           <div class="stat-tile"><div class="val">${g.quizCorrect}/${g.quizDone || 0}</div><div class="lbl">${t("statQuiz")}</div></div>
           <div class="stat-tile"><div class="val">${g.modsComplete}/${MODULES.length}</div><div class="lbl">${t("statMods")}</div></div>
-          <div class="stat-tile"><div class="val">🔥 ${state.streak.count || 1}</div><div class="lbl">${t("statStreak")}</div></div>
+          <div class="stat-tile"><div class="val"><svg class="ui-ico-stat" viewBox="0 0 24 24" fill="rgba(184,135,44,0.18)" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8c.5 3.1-2 4.8-2 7.4a2.4 2.4 0 0 0 4.5 1.1c.9 1.6 1.5 3.2 1.5 4.7a4 4 0 1 1-8 0c0-2.6 1.7-5 4-13.2Z"/><path d="M12 20a2 2 0 0 0 2-2c0-1.1-.9-2-2-3.4-1.1 1.4-2 2.3-2 3.4a2 2 0 0 0 2 2Z"/></svg><span>${state.streak.count || 1}</span></div><div class="lbl">${t("statStreak")}</div></div>
         </section>
 
         <section class="fade-in">
@@ -8727,7 +8748,7 @@
         aboutSrcP: "Материалы опираются на верифицированные открытые ресурсы: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВОЗ МКБ-11 (MMS и CDDR), ВОЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC и репозиторий МЕГУ.",
         aboutDiscH: "Отказ от ответственности",
         aboutDiscP: "Справочник подготовлен с участием ИИ в информационно-ознакомительных целях. Он <strong>не является</strong> официальной учебной программой, медицинской диагностикой, психотерапией или заменой консультации врача / сертифицированного специалиста.",
-        aboutLogSum: "История изменений (v3.11.0)",
+        aboutLogSum: "История изменений (v3.11.1)",
         aboutVerSum: "Схема версионирования (MAJOR.MINOR.PATCH)",
         modBackHome: "← Главная",
         modNext: "Далее:",
@@ -8863,7 +8884,7 @@
         aboutSrcP: "Матеріали спираються на перевірені відкриті ресурси: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), ВООЗ МКХ-11 (MMS і CDDR), ВООЗ PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC та репозитарій МЕГУ.",
         aboutDiscH: "Відмова від відповідальності",
         aboutDiscP: "Довідник підготовлено за участі ШІ в інформаційно-ознайомчих цілях. Він <strong>не є</strong> офіційною навчальною програмою, медичною діагностикою, психотерапією чи заміною консультації лікаря / сертифікованого спеціаліста.",
-        aboutLogSum: "Історія змін (v3.11.0)",
+        aboutLogSum: "Історія змін (v3.11.1)",
         aboutVerSum: "Схема версіонування (MAJOR.MINOR.PATCH)",
         modBackHome: "← Головна",
         modNext: "Далі:",
@@ -8999,7 +9020,7 @@
         aboutSrcP: "Built on verified open resources: OpenStax (Psychology 2e, Lifespan Development), UTHealth Neuroscience Online, BCcampus Principles of Social Psychology, LibreTexts (Personality Theory, Introduction to Human Sexuality), WHO ICD-11 (MMS & CDDR), WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, and MEGU repository.",
         aboutDiscH: "Disclaimer",
         aboutDiscP: "Prepared with AI assistance strictly for general educational reference. This app is <strong>not</strong> an accredited curriculum, medical diagnosis, psychotherapy, or substitute for a qualified clinician.",
-        aboutLogSum: "Changelog (v3.11.0)",
+        aboutLogSum: "Changelog (v3.11.1)",
         aboutVerSum: "Versioning scheme (MAJOR.MINOR.PATCH)",
         modBackHome: "← Home",
         modNext: "Next:",
@@ -9135,7 +9156,7 @@
         aboutSrcP: "검증된 공개 학술 자료를 기반으로 합니다: OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, WHO ICD-11, WHO PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC, MEGU 저장소.",
         aboutDiscH: "면책 조항",
         aboutDiscP: "AI의 도움을 받아 제작된 일반 참고용 자료입니다. 공식 교육과정, 의학적 진단, 심리치료 또는 전문의 상담을 <strong>대체하지 않습니다</strong>.",
-        aboutLogSum: "변경 이력 (v3.11.0)",
+        aboutLogSum: "변경 이력 (v3.11.1)",
         aboutVerSum: "버전 체계 (MAJOR.MINOR.PATCH)",
         modBackHome: "← 홈",
         modNext: "다음:",
@@ -9271,7 +9292,7 @@
         aboutSrcP: "Ressources vérifiées : OpenStax, UTHealth Neuroscience Online, BCcampus, LibreTexts, OMS CIM-11, OMS PFA (2011), Hobfoll et al. (2007), NCBI Bookshelf / StatPearls, PubMed/PMC et dépôt MEGU.",
         aboutDiscH: "Avertissement",
         aboutDiscP: "Contenu préparé avec l’aide de l’IA à titre informatif uniquement. Cette application <strong>n’est pas</strong> un programme officiel, un diagnostic médical ni un substitut à un spécialiste.",
-        aboutLogSum: "Historique des versions (v3.11.0)",
+        aboutLogSum: "Historique des versions (v3.11.1)",
         aboutVerSum: "Système de versions (MAJOR.MINOR.PATCH)",
         modBackHome: "← Accueil",
         modNext: "Suivant :",
@@ -9533,8 +9554,8 @@
           </div>
           <span class="pb-count-pill" id="pbCountPill">${filtered.length} ${tx("pbCountLbl")}</span>
           <div class="pb-view-toggle" role="group" aria-label="View mode">
-            <button type="button" class="pb-view-btn ${viewMode==="compact"?"active":""}" data-pview="compact">≡ ${tx("pbViewCompact")}</button>
-            <button type="button" class="pb-view-btn ${viewMode==="grid"?"active":""}" data-pview="grid">⊞ ${tx("pbViewGrid")}</button>
+            <button type="button" class="pb-view-btn ${viewMode==="compact"?"active":""}" data-pview="compact"><svg class="ui-ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h12"/><path d="M8 12h12"/><path d="M8 18h12"/><circle cx="4" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1" fill="currentColor" stroke="none"/></svg> ${tx("pbViewCompact")}</button>
+            <button type="button" class="pb-view-btn ${viewMode==="grid"?"active":""}" data-pview="grid"><svg class="ui-ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg> ${tx("pbViewGrid")}</button>
           </div>
         </div>
 
@@ -9558,7 +9579,7 @@
               <div class="abcde-entry">
                 <div style="display:flex;justify-content:space-between;gap:8px;margin-bottom:4px;">
                   <strong>${escHtml(e.date)}</strong>
-                  <button type="button" class="btn btn-sm" style="padding:1px 7px;font-size:0.72rem;" data-del-abc="${i}">✕</button>
+                  <button type="button" class="btn btn-sm" style="padding:3px 7px;font-size:0.72rem;" data-del-abc="${i}" aria-label="Delete"><svg class="ui-ico-sm" style="width:12px;height:12px;vertical-align:-1px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
                 </div>
                 <div><strong>A:</strong> ${escHtml(e.a)} | <strong>B:</strong> ${escHtml(e.b)}</div>
                 <div><strong>C:</strong> ${escHtml(e.c)} → <strong>D:</strong> ${escHtml(e.d)}</div>
@@ -10146,7 +10167,7 @@
               </div>
               <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px;">
                 <button type="button" class="btn btn-primary" id="warmNextBtn">${wd.nextBtn}</button>
-                <button type="button" class="btn ${isFav?"pacer-pill-on":""}" id="warmFavBtn">${isFav ? "★ " + wd.savedBtn : "☆ " + wd.saveBtn}</button>
+                <button type="button" class="btn ${isFav?"pacer-pill-on":""}" id="warmFavBtn">${isFav ? '<svg class="ui-ico-sm" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.2 2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.1 6.6 20l1-6.1-4.4-4.3 6.1-.9L12 3.2Z"/></svg> ' + wd.savedBtn : '<svg class="ui-ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.2 2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.1 6.6 20l1-6.1-4.4-4.3 6.1-.9L12 3.2Z"/></svg> ' + wd.saveBtn}</button>
               </div>
               <details class="about-details" style="margin-top:14px;">
                 <summary>${tx("warmCustomBtn")}</summary>
@@ -10163,7 +10184,7 @@
               </div>
               <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px;">
                 <button type="button" class="btn btn-primary btn-sm" id="warmDropBtn">${wd.dropBtn}</button>
-                ${stream.length ? `<button type="button" class="btn btn-sm" id="warmClearStreamBtn">✕</button>` : ""}
+                ${stream.length ? `<button type="button" class="btn btn-sm" id="warmClearStreamBtn" aria-label="Clear"><svg class="ui-ico-sm" style="width:12px;height:12px;vertical-align:-1px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>` : ""}
               </div>
             `}
           </section>
@@ -10173,7 +10194,7 @@
               ${favs.map((f, i) => `
                 <div class="warm-fav-item">
                   <span>«${escHtml(f.text)}»</span>
-                  <button type="button" class="btn btn-sm" style="padding:2px 8px;font-size:0.74rem;" data-del-fav="${i}">✕</button>
+                  <button type="button" class="btn btn-sm" style="padding:3px 8px;font-size:0.74rem;" data-del-fav="${i}" aria-label="Delete"><svg class="ui-ico-sm" style="width:12px;height:12px;vertical-align:-1px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
                 </div>
               `).join("")}
             </div>` : `<p style="margin:0;color:var(--text-muted);font-size:0.9rem;">${wd.emptyFavs}</p>`}
@@ -10271,7 +10292,7 @@
         <section class="card fade-in">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
             <h2 style="margin:0;font-size:1.38rem;">${tx("aboutTitle")}</h2>
-            <span class="badge badge-ok">v3.11.0 · 27.12.2026</span>
+            <span class="badge badge-ok">v3.11.1 · 29.12.2026</span>
           </div>
           <p style="margin:0 0 14px;color:var(--text-muted);font-size:0.93rem;">${tx("aboutIntro")}</p>
           <div class="theory-grid">
@@ -10294,14 +10315,15 @@
           </div>
 
           <div class="theory-block" style="margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
-            <p style="margin:0;font-size:0.87rem;flex:1;min-width:220px;"><strong>Последнее обновление — v3.11.0:</strong> переработан генератор <strong>«Опора — тёплые слова»</strong> — словари расширены вдвое (<strong>12×12×12</strong> + цельные фразы, <strong>51 840+ комбинаций</strong>), внедрена <strong>честная колода без повторов</strong> для каждого отдельного предложения (до 12–17 нажатий подряд без повторения ни одной строки) и живой разный ритм карточек (2 и 3 предложения).</p>
-            <button type="button" class="btn btn-sm" id="checkUpdateBtn">↻ Проверить</button>
+            <p style="margin:0;font-size:0.87rem;flex:1;min-width:220px;"><strong>Последнее обновление — v3.11.1:</strong> полностью убраны все эмодзи и текстовые значки интерфейса (огонёк, звёзды, крестики, бургер, обновление, переключатели вида и полноэкранного режима) — заменены на единый набор аккуратных монохромных векторных <strong>SVG-пиктограмм</strong>.</p>
+            <button type="button" class="btn btn-sm" id="checkUpdateBtn"><svg class="ui-ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg> Проверить</button>
           </div>
 
           <details class="about-details">
             <summary>${tx("aboutLogSum")} — прошлые обновления</summary>
             <div class="about-details-body about-history-scroll">
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
+                <li><strong>v3.11.0</strong> — переработан генератор «Опора — тёплые слова» (12×12×12 = 51 840+ комбинаций, честная колода без повторов и разный ритм карточек).</li>
                 <li><strong>v3.10.2</strong> — исправлены счётчики модулей <code>0/6</code> → <code>0/7</code> и подписи на всех 5 языках.</li>
                 <li><strong>v3.10.1</strong> — полный перевод Модуля 7 и его SVG-схемы на украинский, английский, корейский и французский.</li>
                 <li><strong>v3.10.0</strong> — добавлен Модуль 7 «Психодинамика и глубинная психология» (SVG-схема защит и переноса, 4 главы, тест, кейс, алгоритм самоанализа).</li>
